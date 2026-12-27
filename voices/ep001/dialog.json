@@ -1,0 +1,32 @@
+[
+ {
+  "id": "X1",
+  "voice": "ZGBaL8WVOi4DAUrc3Lgh",
+  "text": "[alarmed] Unde sunt lacătele?"
+ },
+ {
+  "id": "X2",
+  "voice": "xHIzJ4zBhlGcvJscsdON",
+  "text": "[suspicious] Și unde le duci?"
+ },
+ {
+  "id": "X3",
+  "voice": "2oBd4LIqqX6f8Wg1fXX2",
+  "text": "[calm, quiet] În Spania. Mai mult nu te interesează."
+ },
+ {
+  "id": "X4",
+  "voice": "Z1I8XGyUmANP9h72LN2z",
+  "text": "[whispering, tense] Nu interveniți. Repet: nu interveniți."
+ },
+ {
+  "id": "X5",
+  "voice": "2oBd4LIqqX6f8Wg1fXX2",
+  "text": "[cold] Asta nu. N-am cui s-o dau."
+ },
+ {
+  "id": "X7",
+  "voice": "Z1I8XGyUmANP9h72LN2z",
+  "text": "[shouting] Poliția! Deschideți!"
+ }
+]
