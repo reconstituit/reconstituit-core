@@ -14,7 +14,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 ## 2. Stadiu
 - [x] 27 dec 2026: canal existent redenumit, golit, țara România, limba implicită română
 - [ ] descriere (propusă, așteaptă acordul), poză de profil, banner, cuvinte-cheie
-- [ ] voce românească: licență comercială, cost zero, ascultată de proprietar înainte de alegere
+- [ ] voce românească: **ElevenLabs preferat de proprietar față de Google Chirp 3 HD (27 dec)**; de ales vocea anume (cu preaviz lung, fără tarif mărit), de citit termenii pentru UE; abonamentul îl face proprietarul
 - [ ] probă 3D de 20 s (bloc, 4 martie 1977), Blender pe CPU
 - [ ] subiectul ep. 001: a doua citire a vitezei, Google Trends România, sugestii YouTube
 
@@ -51,3 +51,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-27 | Proprietarul: „românii sunt pasionați de cancan”. Măsurat: formatul „De unde are X banii” merge și la canale mici (La Vinclu). Direcție propusă, neconfirmată: averi și căderi, reconstituite din documente |
 | 2026-12-27 | Proprietarul propune cazul Caracal. Unghi propus: „cele 19 ore”; de măsurat cererea pe YouTube înainte de confirmare |
 | 2026-12-27 | Caracal măsurat: nerecomandat ca ep. 001 (canalele mici fac 8–7.400, „19 ore” deja folosit). Recomandare: averea lui Becali; așteaptă decizia proprietarului |
+| 2026-12-27 | Voce: proprietarul preferă ElevenLabs. Starter: 1 $ prima lună, apoi 6 $/lună, 30.000 de caractere (~2–3 episoade), licență comercială; audio din demo/planul gratuit nu se publică. Anii, sumele și prescurtările se scriu în cuvinte |
