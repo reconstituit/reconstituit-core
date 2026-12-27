@@ -46,3 +46,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | Data | Ce |
 |---|---|
 | 2026-12-27 | Direcția: canal românesc despre România, grafică de documentar. Numele ales: Reconstituit. Repo pornit |
+| 2026-12-27 | Organizația GitHub `reconstituit` creată de proprietar; repo-uri publice: `reconstituit-core` și `reconstituit-ep001`–`ep020` (goale) |
