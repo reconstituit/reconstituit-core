@@ -292,4 +292,18 @@ R = S.render; R.engine = "CYCLES"; C = S.cycles; C.device = "CPU"; C.samples = S
 C.use_denoising = True; C.max_bounces = 6; C.volume_bounces = 0; C.sample_clamp_indirect = 3; C.caustics_reflective = C.caustics_refractive = False
 R.resolution_x = W; R.resolution_y = W * 9 // 16; R.filepath = OUT; R.image_settings.file_format = "PNG"
 S.view_settings.view_transform = "AgX"; S.view_settings.look = "AgX - Medium High Contrast"; S.view_settings.exposure = .35 if M else .75
-bpy.ops.render.render(write_still=True)
+# ---------- animatie: ANIM="total primul pas" -> OUT e un folder; altfel un singur cadru
+import os
+if os.environ.get("ANIM"):
+    N, F0, STEP = map(int, os.environ["ANIM"].split()); os.makedirs(OUT, exist_ok=True); R.use_persistent_data = True
+    A, B, TA, TB = (((17.5, -21, 17), (8.2, -17.5, 9.6), (.35, 2.6, .5), (.2, 2.6, 1.5)) if M else ((10.6, -8.6, 1.9), (7.2, -6.9, 1.5), (-.6, 3.0, 1.75), (-.5, 3.0, 1.6)))
+    pl = [o for o in S.objects if o.type == "LIGHT" and o.data.type == "POINT"][0].data; e0 = pl.energy
+    em = MT["lit"].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; m0 = em.default_value
+    ce = [m for m in bpy.data.materials if m.name == "curt"][0].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; c0 = ce.default_value
+    for f in range(F0, N, STEP):
+        t = f / (N - 1); u = t * t * (3 - 2 * t); k = max(0, min(1, (t - .38) / .03))      # lumina din casa se aprinde
+        look(Vector(A).lerp(Vector(B), u), Vector(TA).lerp(Vector(TB), u), cam.lens, cam.dof.aperture_fstop, (0, 1.9, .9))
+        pl.energy = e0 * k; em.default_value = m0 * k; ce.default_value = c0 * k; C.seed = f
+        R.filepath = os.path.join(OUT, f"{f:04d}.png"); bpy.ops.render.render(write_still=True)
+else:
+    bpy.ops.render.render(write_still=True)
