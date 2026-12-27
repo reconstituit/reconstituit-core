@@ -9,7 +9,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 | Limba | română (conținut și lucru cu proprietarul) |
 | Promisiunea | ce s-a întâmplat, cum și de ce: momente din România reconstituite în 3D, din documente și surse verificate |
 | Organizare | `reconstituit-core` = unelte comune, research, brand; câte un repo per episod (`reconstituit-ep001` …) |
-| Primul episod | **propus, neconfirmat:** cutremurul din 1977, „De ce au căzut tocmai blocurile alea?” |
+| Primul episod | **propus, neconfirmat:** Salina Praid (`research/ep001-topic-2026-12-27.md`); cutremurul din 1977 respins de proprietar, prea aglomerat |
 
 ## 2. Stadiu
 - [x] 27 dec 2026: canal existent redenumit, golit, țara România, limba implicită română
@@ -47,3 +47,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 |---|---|
 | 2026-12-27 | Direcția: canal românesc despre România, grafică de documentar. Numele ales: Reconstituit. Repo pornit |
 | 2026-12-27 | Organizația GitHub `reconstituit` creată de proprietar; repo-uri publice: `reconstituit-core` și `reconstituit-ep001`–`ep020` (goale) |
+| 2026-12-27 | Cutremurul din 1977 respins (proprietarul): prea multe videouri. Regulă: cererea nu ajunge, se numără și câte videouri mari există deja pe subiect. Propus: Salina Praid |
