@@ -28,7 +28,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 7. Fiecare cadru se verifică mărit înainte de a fi arătat: proporții, mâini, umbre, nimic în aer, niciun ecran gol, text în cadru.
 8. Subiectul se alege după cererea măsurată acum (vizualizări recente, viteză, căutări), iar titlul și thumbnail-ul se stabilesc înainte de script.
 9. Upload unlisted sau public, niciodată privat; 4K doar cu acord. Ecran de final cu abonare + video.
-11. Material real în video: (a) liber: textul hotărârilor și comunicatelor (Legea 8/1996, art. 9), refăcut în grafica noastră, fără date personale; (b) cu atribuire pe ecran: Google Earth (nu în thumbnail sau reclamă); (c) doar cu acord scris care permite monetizarea: imagini DIICOT, Poliție, MApN, televiziuni, agenții; (d) citat scurt din TV: excepțional, câteva secunde, comentat, cu sursa; risc de revendicare. Fețele militarilor achitați: niciodată.
+11. Material real în video (proprietarul, 27 dec 2026, 23:58: „îmi asum riscul, folosim imagini și filmări publice”): permise. Ordinea: originalul instituției (DIICOT, Poliție, MApN) → fotografii de presă → TV doar dacă nu există altundeva. Fragmente de 3–5 s, comentate, cu sursa pe ecran; fețele blurate. Google Earth cu atribuire, nu în thumbnail. Fiecare material se trece în `episodes/surse-imagini.md` (link, autor, durată folosită). Militarii achitați: niciodată cu față sau nume.
 10. Fără date personale și fără secrete în fișiere, loguri sau istoric.
 
 ## 4. Unelte
@@ -59,3 +59,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-27 | Research furturi (`research/furturi-romania-2026-12-27.md`): propus Ciorogârla 2009, neconfirmat. nesom publică acum în română despre România = concurent direct; se verifică lista lui înainte de orice subiect |
 | 2026-12-27 | Ciorogârla: proprietarul a cerut documentele („da”). Găsită decizia ICCJ 4013/2013 (text integral); fișa: `research/ciorogarla-fapte-2026-12-27.md`. Unghi propus: nevinovații condamnați întâi, ADN-ul necunoscut. Neconfirmat ca ep. 001 |
 | 2026-12-27 | **Ep. 001 confirmat: Ciorogârla** (proprietarul, 23:49). Întreabă dacă putem folosi imagini și videouri reale |
+| 2026-12-27 | **Imagini și filmări reale: aprobate** (proprietarul, 23:58, își asumă riscul de drepturi). Vezi regula 11 |
