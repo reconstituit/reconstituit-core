@@ -4,7 +4,7 @@ name: voce ElevenLabs
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: "check | gen", default: check, type: choice, options: [check, gen]}
+      mode: {description: "check | gen", default: check, type: choice, options: [check, gen, sfx]}
       search: {description: "check: voci căutate, separate prin virgulă", default: ""}
       lines: {description: "gen: calea către lines.json", default: ""}
       name: {description: "gen: numele folderului", default: ""}
@@ -39,4 +39,12 @@ jobs:
           set +e; python3 scripts/tts_eleven.py gen "$LINES" "/tmp/r/voice/$NAME" "$VOICE"; RC=$?; set -e
           cd /tmp/r && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A voice && (git diff --cached --quiet || (git commit -qm "voce $NAME run $GITHUB_RUN_NUMBER" && git push -q origin HEAD:renders))
+          exit $RC
+      - if: inputs.mode == 'sfx'
+        run: |
+          [[ "$NAME" =~ ^[a-z0-9_-]+$ ]] || { echo "nume invalid"; exit 1; }
+          git fetch -q --depth 1 origin renders && git worktree add -q /tmp/r FETCH_HEAD
+          set +e; python3 scripts/sfx_eleven.py "$LINES" "/tmp/r/sfx/$NAME"; RC=$?; set -e
+          cd /tmp/r && git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add -A sfx && (git diff --cached --quiet || (git commit -qm "efecte $NAME" && git push -q origin HEAD:renders))
           exit $RC

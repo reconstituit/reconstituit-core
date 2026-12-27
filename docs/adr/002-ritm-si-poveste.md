@@ -4,3 +4,4 @@
 - Text captivant, fără greșeli, scris pentru ureche. Minimum două rescrieri.
 - Muzica: piesele din `sound/heist_tracks.py` (Siphon Files), discret, doar în momentele de intensitate.
 - Documentare din surse primare; ce nu e sigur se spune ca nesigur.
+- Efecte sonore extrem de discrete, doar unde scena le cere (vânt, sârmă, ușă, pași); generate pe ElevenLabs sau Hugging Face (proprietarul, 28 dec, 00:43).
