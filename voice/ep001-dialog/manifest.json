@@ -1,0 +1,38 @@
+{
+ "X1": {
+  "hash": "a9c2105918bbebd5",
+  "text": "[alarmed] Unde sunt lacătele?",
+  "voice": "ZGBaL8WVOi4DAUrc3Lgh",
+  "model": "eleven_v4"
+ },
+ "X2": {
+  "hash": "52366613416069eb",
+  "text": "[suspicious] Și unde le duci?",
+  "voice": "xHIzJ4zBhlGcvJscsdON",
+  "model": "eleven_v4"
+ },
+ "X3": {
+  "hash": "747fdb3a6e95eb86",
+  "text": "[calm, quiet] În Spania. Mai mult nu te interesează.",
+  "voice": "2oBd4LIqqX6f8Wg1fXX2",
+  "model": "eleven_v4"
+ },
+ "X4": {
+  "hash": "50af25ba5e8b364c",
+  "text": "[whispering, tense] Nu interveniți. Repet: nu interveniți.",
+  "voice": "Z1I8XGyUmANP9h72LN2z",
+  "model": "eleven_v4"
+ },
+ "X5": {
+  "hash": "4b83c160e2ba121b",
+  "text": "[cold] Asta nu. N-am cui s-o dau.",
+  "voice": "2oBd4LIqqX6f8Wg1fXX2",
+  "model": "eleven_v4"
+ },
+ "X7": {
+  "hash": "c72502002bf759c9",
+  "text": "[shouting] Poliția! Deschideți!",
+  "voice": "Z1I8XGyUmANP9h72LN2z",
+  "model": "eleven_v4"
+ }
+}
