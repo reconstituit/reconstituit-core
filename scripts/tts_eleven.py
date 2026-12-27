@@ -37,9 +37,9 @@ def check(q):
             print(name, "->", e)
     for s in [x.strip() for x in q.split(",") if x.strip()]:
         try:
-            d = json.loads(call("/v1/shared-voices?" + urllib.parse.urlencode({"search": s, "language": "ro", "page_size": 5})))
+            d = json.loads(call("/v1/shared-voices?" + urllib.parse.urlencode({"search": s, "language": "ro", "page_size": 25})))
             for v in d.get("voices", []):
-                print("voce:", v["name"], "| id", v["voice_id"], "| preaviz", v.get("notice_period"), "| tarif", v.get("rate"),
+                print("voce:", v["name"], "| id", v["voice_id"], "|", v.get("gender"), v.get("age"), v.get("descriptive"), v.get("use_case"), "|", (v.get("description") or "")[:110], "| preaviz", v.get("notice_period"), "| tarif", v.get("rate"),
                       "| gratuit prin API:", v.get("free_users_allowed"))
         except SystemExit as e:
             print("voci ->", e)
@@ -51,17 +51,18 @@ def gen(lines, out, voice):
     if len({l["id"] for l in L}) != len(L): raise SystemExit("id-uri duplicate")
     todo = []
     for l in L:
-        h = hashlib.sha256(f"{voice}|{MODEL}|{l['text']}".encode()).hexdigest()[:16]
+        vo = l.get("voice", voice); h = hashlib.sha256(f"{vo}|{MODEL}|{l['text']}".encode()).hexdigest()[:16]
         if l["id"] in ONLY or M.get(l["id"], {}).get("hash") != h or not (out / f"{l['id']}.mp3").exists():
             todo.append((l, h))
     n = sum(len(l["text"]) for l, _ in todo)
     print(f"{len(todo)} din {len(L)} replici, {n} caractere, plafon {MAX}")
     if n > MAX: raise SystemExit("Peste plafon: nu am generat nimic.")
     for l, h in todo:
-        a = call(f"/v1/text-to-speech/{urllib.parse.quote(voice)}?output_format=mp3_44100_128",
+        vo = l.get("voice", voice)
+        a = call(f"/v1/text-to-speech/{urllib.parse.quote(vo)}?output_format=mp3_44100_128",
                  {"text": l["text"], "model_id": MODEL, "language_code": "ro"})
         (out / f"{l['id']}.mp3").write_bytes(a)
-        M[l["id"]] = {"hash": h, "text": l["text"], "voice": voice, "model": MODEL}
+        M[l["id"]] = {"hash": h, "text": l["text"], "voice": vo, "model": MODEL}
         man.write_text(json.dumps(M, ensure_ascii=False, indent=1)); print("ok", l["id"], len(a) // 1024, "KB")
 
 
