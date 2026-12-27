@@ -15,7 +15,7 @@ jobs:
         with: {ref: renders, path: r}
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
-      - run: pip install -q faster-whisper
+      - run: pip install -q faster-whisper "av<17"
       - env: {L: "${{ inputs.lines }}", N: "${{ inputs.name }}"}
         run: |
           python scripts/asr_ro.py "$L" "r/voice/$N" asr.json
