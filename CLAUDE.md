@@ -35,6 +35,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 |---|---|
 | `.github/workflows/blender.yml` | Blender 4.2 pe CPU: cadre de probă sau clip pe 20 de joburi. Cere branch-ul `renders` |
 | `graphics/motion/engine.py` | motor 2D (Cairo + ffmpeg) pentru hărți, cifre, cronologii |
+| `.github/workflows/tts-eleven.yml` + `scripts/tts_eleven.py` | vocea ElevenLabs pe replici: refolosește ce există, reface doar ce s-a schimbat, plafon de credite pe rulare; rezultat pe `renders:voice/<nume>/`. Secretul `ELEVENLABS_API_KEY` se pune pe fiecare repo care generează (pus în core) |
 | `scripts/depth_maps.py` | hărți de adâncime (Depth Anything V2 Small) pentru fotografii în parallax |
 | `sound/` | muzică și efecte sintetizate, mix la -14 LUFS, lanț de voce |
 | `scripts/asr_check.py`, `cut_mix_lines.py` | verificarea vocii prin transcriere; de adaptat pentru română |
