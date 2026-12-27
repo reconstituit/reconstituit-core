@@ -9,14 +9,14 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 | Limba | română (conținut și lucru cu proprietarul) |
 | Promisiunea | ce s-a întâmplat, cum și de ce: momente din România reconstituite în 3D, din documente și surse verificate |
 | Organizare | `reconstituit-core` = unelte comune, research, brand; câte un repo per episod (`reconstituit-ep001` …) |
-| Primul episod | **nehotărât** (decide proprietarul); măsurători în `research/ep001-topic-2026-12-27.md` |
+| Primul episod | **Furtul de arme de la Ciorogârla, 2009** (confirmat de proprietar, 27 dec 2026, 23:49); fapte: `research/ciorogarla-fapte-2026-12-27.md` |
 
 ## 2. Stadiu
 - [x] 27 dec 2026: canal existent redenumit, golit, țara România, limba implicită română
 - [ ] descriere (propusă, așteaptă acordul), poză de profil, banner, cuvinte-cheie
 - [x] voce românească: **Andrei - Audiobook Narrator** (ElevenLabs, `voices/narrator.json`), aleasă de proprietar 27 dec; planul ElevenLabs e plătit de proprietar
 - [ ] stilul grafic: aceeași scenă randată „macheta” și „realist” (`blender/style_test/scene.py`), alege proprietarul
-- [ ] subiectul ep. 001: a doua citire a vitezei, Google Trends România, sugestii YouTube
+- [x] subiectul ep. 001: Ciorogârla 2009; urmează citirea integrală a deciziei ICCJ, titlul și schițele de thumbnail
 
 ## 3. Reguli
 1. Fiecare afirmație are sursă; surse primare întâi (documente, rapoarte tehnice, dosare). Fără vinovăție afirmată fără condamnare; fără speculații prezentate ca fapte.
@@ -57,3 +57,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-27 | Probă de stil: aceeași scenă (casă, stradă, mașină, om) în „macheta anchetei” și realist, 1600x900, ~3–4 min/cadru pe 2 nuclee CPU. Așteaptă alegerea proprietarului |
 | 2026-12-27 | Research furturi (`research/furturi-romania-2026-12-27.md`): propus Ciorogârla 2009, neconfirmat. nesom publică acum în română despre România = concurent direct; se verifică lista lui înainte de orice subiect |
 | 2026-12-27 | Ciorogârla: proprietarul a cerut documentele („da”). Găsită decizia ICCJ 4013/2013 (text integral); fișa: `research/ciorogarla-fapte-2026-12-27.md`. Unghi propus: nevinovații condamnați întâi, ADN-ul necunoscut. Neconfirmat ca ep. 001 |
+| 2026-12-27 | **Ep. 001 confirmat: Ciorogârla** (proprietarul, 23:49). Întreabă dacă putem folosi imagini și videouri reale |
