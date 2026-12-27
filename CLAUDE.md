@@ -28,6 +28,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 7. Fiecare cadru se verifică mărit înainte de a fi arătat: proporții, mâini, umbre, nimic în aer, niciun ecran gol, text în cadru.
 8. Subiectul se alege după cererea măsurată acum (vizualizări recente, viteză, căutări), iar titlul și thumbnail-ul se stabilesc înainte de script.
 9. Upload unlisted sau public, niciodată privat; 4K doar cu acord. Ecran de final cu abonare + video.
+11. Material real în video: (a) liber: textul hotărârilor și comunicatelor (Legea 8/1996, art. 9), refăcut în grafica noastră, fără date personale; (b) cu atribuire pe ecran: Google Earth (nu în thumbnail sau reclamă); (c) doar cu acord scris care permite monetizarea: imagini DIICOT, Poliție, MApN, televiziuni, agenții; (d) citat scurt din TV: excepțional, câteva secunde, comentat, cu sursa; risc de revendicare. Fețele militarilor achitați: niciodată.
 10. Fără date personale și fără secrete în fișiere, loguri sau istoric.
 
 ## 4. Unelte
