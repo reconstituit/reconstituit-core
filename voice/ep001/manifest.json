@@ -1,0 +1,464 @@
+{
+ "a1": {
+  "hash": "e994f88136540002",
+  "text": "Ianuarie, două mii nouă. O noapte rece, într-o pădure de lângă București.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a2": {
+  "hash": "e97dd136b463ff11",
+  "text": "Un soldat își ia postul în primire. Undeva, în spatele lui, e o clădire de beton plină cu arme.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a3": {
+  "hash": "b4537d41d639959f",
+  "text": "Nu se aude nimic. Nicio alarmă. Niciun foc de armă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a4": {
+  "hash": "3620c3c488823b81",
+  "text": "Dar gardul e tăiat. Lacătele au dispărut. Și, odată cu ele, șaizeci și două de arme.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a5": {
+  "hash": "273550b9f4a36db0",
+  "text": "Statul trimite pe urmele lor șaptezeci și șase de mii de polițiști.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a6": {
+  "hash": "b2bcb2fb631c04dc",
+  "text": "Trei militari sunt condamnați pentru furt. Unul dintre ei e fochistul unității.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a7": {
+  "hash": "1b7444e59e14426f",
+  "text": "Doar că armele nu erau la ei.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a8": {
+  "hash": "b0e64f1dd63e8cec",
+  "text": "Ca să le găsească, un om al poliției a trebuit să pretindă că lucrează pentru teroriști.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b1": {
+  "hash": "08027dd76d2da202",
+  "text": "Ca să înțelegi jaful, trebuie mai întâi să vezi locul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b2": {
+  "hash": "eb4118df41f3dfa9",
+  "text": "Unitatea militară de la Ciorogârla e ascunsă în mijlocul pădurii, la un kilometru de șoseaua de centură.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b3": {
+  "hash": "d25e34090e322616",
+  "text": "Se ajunge acolo pe o alee pietruită, închisă cu două bariere. De jur împrejur, gard și sârmă ghimpată.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b4": {
+  "hash": "02e9d10a52b48e3c",
+  "text": "Depozitul de arme e la șaptezeci de metri de poartă. Primul post de santinelă, la două sute de metri.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b5": {
+  "hash": "fdaac3dbff15592f",
+  "text": "Dar până la gard sunt numai treizeci.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b6": {
+  "hash": "e07710bf3cc98012",
+  "text": "Iar lângă depozit e un singur stâlp cu bec. Când ajung anchetatorii, becul e ars.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c1": {
+  "hash": "2be6cc0a4f6a0b3d",
+  "text": "Ce s-a întâmplat în noaptea aceea știm din urme.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c2": {
+  "hash": "06b5315993ed278a",
+  "text": "În pădure, dincolo de gard, rămân urme de pneuri. Mai aproape, în pământul ud, o urmă de încălțăminte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c3": {
+  "hash": "b472e8862cb25361",
+  "text": "Hoții taie sârma ghimpată și o îndoaie. Deschizătura are un metru și treizeci înălțime și un metru lățime.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c4": {
+  "hash": "a7853fedc9a592cf",
+  "text": "Mai sunt treizeci de metri, prin întuneric.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c5": {
+  "hash": "5563edaecaf4e68f",
+  "text": "La ușa de metal apare prima ciudățenie. Lacătele lipsesc, dar nu se vede nicio urmă de forțare.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c6": {
+  "hash": "88007d13f6d315c5",
+  "text": "Iar sigiliul e întreg. Cineva a tăiat doar sfoara.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c7": {
+  "hash": "615ad9e1950d0cc6",
+  "text": "Înăuntru se umblă prin dulapuri și prin lăzi. Dispar douăzeci de pistoale-mitralieră. Patruzeci și unu de pistoale. Și o mitralieră.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c8": {
+  "hash": "c1a7ace9bf51b39c",
+  "text": "Hoții par grăbiți. Un pistol rămâne pe podea. Două baionete cad lângă gard. De partea cealaltă, rămân peste douăzeci de încărcătoare.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c9": {
+  "hash": "d8501e747318e286",
+  "text": "Un experiment făcut mai târziu arată că totul putea dura douăzeci, treizeci de minute.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d1": {
+  "hash": "2603a27cc3bf21d0",
+  "text": "Douăzeci și opt ianuarie. Zece și jumătate dimineața. Comandantul gărzii se uită la ușa depozitului. Nu mai are lacăte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d2": {
+  "hash": "2a1cb8d67a2d66d4",
+  "text": "Un plutonier face câțiva pași înăuntru. Vede că lipsesc arme și iese imediat.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d3": {
+  "hash": "b75ef55231bbff44",
+  "text": "Și mai e o problemă. Nimeni nu poate spune sigur când au dispărut.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d4": {
+  "hash": "d66cb45c0fd387e8",
+  "text": "Gestionarul încuiase depozitul pe douăzeci și trei ianuarie. Cu cinci zile înainte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d5": {
+  "hash": "6091800d18563904",
+  "text": "România intră în alertă. Poliția ridică peste douăzeci și două de mii de filtre și verifică aproape șase sute cincizeci de mii de oameni.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d6": {
+  "hash": "e3ad895651dbee11",
+  "text": "În armată cad capete. Cel puțin paisprezece ofițeri și subofițeri sunt demiși, în frunte cu șeful Statului Major al Forțelor Aeriene.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d7": {
+  "hash": "f506b5cff18c8900",
+  "text": "Dar armele nu apar nicăieri.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d8": {
+  "hash": "57874b7a8939e438",
+  "text": "Așa că anchetatorii încep să se uite în interiorul unității.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e1": {
+  "hash": "5d3e3be6b311b688",
+  "text": "Procurorii cred că numai cineva familiarizat cu locul putea să umble așa la sigiliu.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e2": {
+  "hash": "a60fa9207cf82913",
+  "text": "După două săptămâni, șapte militari sunt reținuți. Trei dintre ei, acuzați chiar de furt.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e3": {
+  "hash": "1218e58df5505f7a",
+  "text": "Un avocat spune că, în depozit, s-ar fi găsit ADN-ul lor. Pare o dovadă grea. Numai că oamenii aceia lucrau în unitate.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e4": {
+  "hash": "b4236b509922adeb",
+  "text": "Unul dintre ei e fochistul. Omul de la cazane.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e5": {
+  "hash": "a7f094f8d281f4dc",
+  "text": "Stă închis mai bine de zece luni.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e6": {
+  "hash": "1253ceeb0c5787a0",
+  "text": "Ani mai târziu, avea să povestească la televizor că întreba mereu ce mănâncă copiii lui. Răspunsul era același: margarină pe pâine.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e7": {
+  "hash": "d34098e60eb68e95",
+  "text": "Și totuși, în dosar exista deja un detaliu care nu se potrivea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8": {
+  "hash": "91d324120cc9f5ca",
+  "text": "Pe obiectele din depozit, laboratorul găsise și un profil genetic necunoscut. Nu era al niciunui om testat.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e9": {
+  "hash": "d84a15435013acb4",
+  "text": "Cineva fusese acolo. Și nimeni nu știa cine.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f1": {
+  "hash": "16fe2718c4f822c6",
+  "text": "Trec luni întregi. Apoi, în septembrie, polițiștii aud de un grup din Dragomirești, un sat din apropiere.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f2": {
+  "hash": "73b8f70835fba473",
+  "text": "Unul dintre ei umblă mereu cu un pistol la el. Și are arme de vânzare.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f3": {
+  "hash": "903e4fab662928dc",
+  "text": "Așa că poliția îi trimite un cumpărător. Numele lui de cod: Marian Guță.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f4": {
+  "hash": "2016c60936ac7541",
+  "text": "Povestea pe care o spune e nebunească. Armele, zice el, merg mai departe, la o organizație teroristă din Spania.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f5": {
+  "hash": "ad412f0cded6e9b5",
+  "text": "Întâi, printr-un intermediar, cumpără două arme. Apoi ajunge chiar la vânzător, care îi spune prețurile. Două mii cinci sute de euro, pistolul-mitralieră. O mie, pistolul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f6": {
+  "hash": "a2634ce209d840b6",
+  "text": "Se întâlnesc seara. Mașina oprește pe un drum fără lumini. Vânzătorul îi arată un sac de rafie, lăsat pe margine, și pleacă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f7": {
+  "hash": "adb37dbf53fdcf0a",
+  "text": "În sac sunt arme. Seriile de pe ele au fost șlefuite.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f8": {
+  "hash": "e259d80d4674d5db",
+  "text": "Prima dată, trei arme. A doua seară, patru. Peste trei săptămâni, încă cinci.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f9": {
+  "hash": "5c87e4d2dabd0803",
+  "text": "De fiecare dată, polițiștii stau ascunși în apropiere și se uită. Un singur gest greșit, și totul se termină.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f10": {
+  "hash": "cb0e588a7d372b16",
+  "text": "Pe trei decembrie, dintr-un sac iese țeava unei arme mari. E mitraliera.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f11": {
+  "hash": "12e18a89cbd0a123",
+  "text": "Și Marian Guță o refuză.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f12": {
+  "hash": "4dedf96003ba8e0c",
+  "text": "Pare o greșeală. E, de fapt, cea mai bună mutare. Un traficant adevărat nu cumpără orice.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f13": {
+  "hash": "683a6a924c73e053",
+  "text": "În aceeași seară, pleacă cu treisprezece arme.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f14": {
+  "hash": "3176500fbb2ef90d",
+  "text": "În total, douăzeci și șapte se întorc astfel la poliție. E timpul pentru restul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g1": {
+  "hash": "676e08024f975ce2",
+  "text": "Douăzeci și șapte decembrie. Șase dimineața. Polițiștii intră, în același timp, în zeci de locuri.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g2": {
+  "hash": "4dfcb75aa55e2eb8",
+  "text": "Imaginile acestea sunt reale. Le-a filmat poliția, în timpul descinderilor.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g3": {
+  "hash": "b3805a2c240ed18d",
+  "text": "Într-o magazie, într-un butoi de lemn, stă mitraliera.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g4": {
+  "hash": "beac1d1165f120d9",
+  "text": "Într-un garaj, sub un banc de lucru, sunt doi saci cu arme. Tot acolo, un flex și vopsea neagră.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g5": {
+  "hash": "308df37fa43f1421",
+  "text": "Treizeci și cinci de arme sunt acum recuperate.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g6": {
+  "hash": "5082548df0a77722",
+  "text": "Militarii ieșiseră din arest cu numai patru zile înainte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g7": {
+  "hash": "94217a10ac48f2cc",
+  "text": "Iar laboratorul are, în sfârșit, cu cine să compare urmele.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g8": {
+  "hash": "4e43119c57b899e9",
+  "text": "Unul dintre hoți era deja în baza națională de date genetice, pentru o tâlhărie.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g9": {
+  "hash": "ba09222808fd30fe",
+  "text": "Urmele din depozit fuseseră analizate cu aproape un an înainte ca oamenii aceștia să fie suspecți. Răspunsul era acolo de la început. Lipsea numele.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h1": {
+  "hash": "1cd56e9c5f419376",
+  "text": "Aici ar trebui să se termine și coșmarul militarilor. Dar nu se termină.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h2": {
+  "hash": "9a5be19dfee98e12",
+  "text": "Ianuarie, două mii unsprezece. Un tribunal militar îi condamnă pe cei trei pentru furt. Cincisprezece ani. Paisprezece. Paisprezece.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h3": {
+  "hash": "701f17dcfbb63fef",
+  "text": "Trei săptămâni mai târziu, alte cincisprezece arme sunt găsite. În casa bunicilor omului care conducea gruparea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h4": {
+  "hash": "1e6784bb8c9e20da",
+  "text": "Abia în septembrie, judecătorii militari îi achită definitiv pe cei trei de acuzația de furt.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h5": {
+  "hash": "805991dd163ef2c9",
+  "text": "Rămân condamnări pentru călcarea consemnului. Fiindcă, în noaptea aceea, paza nu-și făcuse datoria.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h6": {
+  "hash": "11be614c25e4ee81",
+  "text": "În două mii treisprezece, Înalta Curte închide cazul celor șase hoți. Liderul primește doisprezece ani.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h7": {
+  "hash": "819c22ae5e84530b",
+  "text": "El a negat până la capăt. A spus că era într-un cantonament sportiv și că șase civili nu aveau cum să golească un depozit al armatei. Judecătorii nu l-au crezut.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i1": {
+  "hash": "3a549baa02b6bdf1",
+  "text": "Fochistul a dat statul în judecată. A cerut cinci sute de mii de euro. A primit zece mii.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i2": {
+  "hash": "0a0a8a493ae92606",
+  "text": "Iar armele? Din documentele pe care le-am găsit, numărăm cincizeci și una recuperate. Din șaizeci și două.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i3": {
+  "hash": "cc1109de1b13fd92",
+  "text": "Unele surse spun că s-au găsit toate. Șeful de atunci al DIICOT vorbea despre zece lipsă. După calculul nostru, sunt unsprezece.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i4": {
+  "hash": "0bc9b631af7cdd2b",
+  "text": "Și mai e ceva. În două mii doisprezece, procurorii aveau încă urme genetice ale unor oameni neidentificați.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i5": {
+  "hash": "ef983395fa5fba60",
+  "text": "O pădure. Un gard tăiat. Un bec ars.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i6": {
+  "hash": "e3dbf9ac73ad3bb5",
+  "text": "Și, poate, undeva, unsprezece arme pe care nu le mai caută nimeni.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i7": {
+  "hash": "666c0311bd772016",
+  "text": "Dacă vrei să vezi și alte cazuri reconstituite din documente, abonează-te. Ne vedem la următorul dosar.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
