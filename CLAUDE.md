@@ -1,0 +1,48 @@
+# CLAUDE.md — Reconstituit
+
+Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișierul, commit, push.
+
+## 1. Canalul
+| | |
+|---|---|
+| Nume, adresă | **Reconstituit**, [@reconstituit](https://www.youtube.com/@reconstituit), Channel ID `UCCJkQUbgRSyXcVriYmdXmqQ` |
+| Limba | română (conținut și lucru cu proprietarul) |
+| Promisiunea | ce s-a întâmplat, cum și de ce: momente din România reconstituite în 3D, din documente și surse verificate |
+| Organizare | `reconstituit-core` = unelte comune, research, brand; câte un repo per episod (`reconstituit-ep001` …) |
+| Primul episod | **propus, neconfirmat:** cutremurul din 1977, „De ce au căzut tocmai blocurile alea?” |
+
+## 2. Stadiu
+- [x] 27 dec 2026: canal existent redenumit, golit, țara România, limba implicită română
+- [ ] descriere (propusă, așteaptă acordul), poză de profil, banner, cuvinte-cheie
+- [ ] voce românească: licență comercială, cost zero, ascultată de proprietar înainte de alegere
+- [ ] probă 3D de 20 s (bloc, 4 martie 1977), Blender pe CPU
+- [ ] subiectul ep. 001: a doua citire a vitezei, Google Trends România, sugestii YouTube
+
+## 3. Reguli
+1. Fiecare afirmație are sursă; surse primare întâi (documente, rapoarte tehnice, dosare). Fără vinovăție afirmată fără condamnare; fără speculații prezentate ca fapte.
+2. Victime reale: respect, fără imagini șocante, fără nume de persoane private fără motiv.
+3. Scenele refăcute poartă eticheta „Reconstituire”. Conținutul realist făcut cu AI sau 3D se declară la upload.
+4. Doar modele, sunete, fonturi, imagini și hărți cu licență pentru uz comercial; sursa și licența se notează. Fără voci sau fețe clonate de persoane reale.
+5. Nimic care costă bani sau cotă fără acordul proprietarului. Randarea se face pe CPU, în GitHub Actions.
+6. Task-urile lungi rulează în fundal.
+7. Fiecare cadru se verifică mărit înainte de a fi arătat: proporții, mâini, umbre, nimic în aer, niciun ecran gol, text în cadru.
+8. Subiectul se alege după cererea măsurată acum (vizualizări recente, viteză, căutări), iar titlul și thumbnail-ul se stabilesc înainte de script.
+9. Upload unlisted sau public, niciodată privat; 4K doar cu acord. Ecran de final cu abonare + video.
+10. Fără date personale și fără secrete în fișiere, loguri sau istoric.
+
+## 4. Unelte
+| Unde | Ce |
+|---|---|
+| `.github/workflows/blender.yml` | Blender 4.2 pe CPU: cadre de probă sau clip pe 20 de joburi. Cere branch-ul `renders` |
+| `graphics/motion/engine.py` | motor 2D (Cairo + ffmpeg) pentru hărți, cifre, cronologii |
+| `scripts/depth_maps.py` | hărți de adâncime (Depth Anything V2 Small) pentru fotografii în parallax |
+| `sound/` | muzică și efecte sintetizate, mix la -14 LUFS, lanț de voce |
+| `scripts/asr_check.py`, `cut_mix_lines.py` | verificarea vocii prin transcriere; de adaptat pentru română |
+| `scripts/make_captions.py` | subtitrări; de adaptat pentru română |
+
+Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
+
+## 5. Jurnal
+| Data | Ce |
+|---|---|
+| 2026-12-27 | Direcția: canal românesc despre România, grafică de documentar. Numele ales: Reconstituit. Repo pornit |
