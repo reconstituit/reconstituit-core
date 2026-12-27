@@ -15,7 +15,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 - [x] 27 dec 2026: canal existent redenumit, golit, țara România, limba implicită română
 - [ ] descriere (propusă, așteaptă acordul), poză de profil, banner, cuvinte-cheie
 - [x] voce românească: **Andrei - Audiobook Narrator** (ElevenLabs, `voices/narrator.json`), aleasă de proprietar 27 dec; planul ElevenLabs e plătit de proprietar
-- [ ] stilul grafic: aceeași scenă randată „macheta” și „realist” (`blender/style_test/scene.py`), alege proprietarul
+- [x] stilul grafic: **realist, minimum 70% din video** (proprietarul, 28 dec, 00:37)
 - [x] subiectul ep. 001: Ciorogârla 2009; fapte (sursa de adevăr): `reconstituit-ep001/research/ep001-fapte.md`. Urmează titlul și schițele de thumbnail
 
 ## 3. Reguli
@@ -30,6 +30,8 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 9. Upload unlisted sau public, niciodată privat; 4K doar cu acord. Ecran de final cu abonare + video.
 11. Material real în video (proprietarul, 27 dec 2026, 23:58: „îmi asum riscul, folosim imagini și filmări publice”): permise. Ordinea: originalul instituției (DIICOT, Poliție, MApN) → fotografii de presă → TV doar dacă nu există altundeva. Fragmente de 3–5 s, comentate, cu sursa pe ecran; fețele blurate. Google Earth cu atribuire, nu în thumbnail. Fiecare material se trece în `episodes/surse-imagini.md` (link, autor, durată folosită). Militarii achitați: niciodată cu față sau nume.
 10. Fără date personale și fără secrete în fișiere, loguri sau istoric.
+
+**Deciziile detaliate: `docs/adr/` (001 stil realist, 002 ritm și poveste, 003 oameni/obiecte/mașini, 004 arhiva la rezoluția ei, 005 autonomie). Se citesc înaintea oricărui episod.**
 
 ## 4. Unelte
 | Unde | Ce |
@@ -61,3 +63,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-27 | **Ep. 001 confirmat: Ciorogârla** (proprietarul, 23:49). Întreabă dacă putem folosi imagini și videouri reale |
 | 2026-12-27 | **Imagini și filmări reale: aprobate** (proprietarul, 23:58, își asumă riscul de drepturi). Vezi regula 11 |
 | 2026-12-28 | Documentare ep. 001: decizia ICCJ citită în original (părțile despre arme), planul locului cu distanțe, operațiunea sub acoperire, ADN. Fișa e în `reconstituit-ep001` |
+| 2026-12-28 | **Instrucțiunile proprietarului pentru producție (00:37)** trecute în `docs/adr/001–005`. Ep. 001 pornit cap-coadă, cu toate aprobările |
