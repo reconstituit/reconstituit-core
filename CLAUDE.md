@@ -9,13 +9,13 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 | Limba | română (conținut și lucru cu proprietarul) |
 | Promisiunea | ce s-a întâmplat, cum și de ce: momente din România reconstituite în 3D, din documente și surse verificate |
 | Organizare | `reconstituit-core` = unelte comune, research, brand; câte un repo per episod (`reconstituit-ep001` …) |
-| Primul episod | **propus, neconfirmat:** Salina Praid (`research/ep001-topic-2026-12-27.md`); cutremurul din 1977 respins de proprietar, prea aglomerat |
+| Primul episod | **nehotărât** (decide proprietarul); măsurători în `research/ep001-topic-2026-12-27.md` |
 
 ## 2. Stadiu
 - [x] 27 dec 2026: canal existent redenumit, golit, țara România, limba implicită română
 - [ ] descriere (propusă, așteaptă acordul), poză de profil, banner, cuvinte-cheie
-- [x] voce românească: **Andrei - Audiobook Narrator** (ElevenLabs, `voices/narrator.json`), aleasă de proprietar 27 dec; mai lipsește planul Starter (îl plătește proprietarul)
-- [ ] probă 3D de 20 s (bloc, 4 martie 1977), Blender pe CPU
+- [x] voce românească: **Andrei - Audiobook Narrator** (ElevenLabs, `voices/narrator.json`), aleasă de proprietar 27 dec; planul ElevenLabs e plătit de proprietar
+- [ ] stilul grafic: aceeași scenă randată „macheta” și „realist” (`blender/style_test/scene.py`), alege proprietarul
 - [ ] subiectul ep. 001: a doua citire a vitezei, Google Trends România, sugestii YouTube
 
 ## 3. Reguli
@@ -24,7 +24,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 3. Scenele refăcute poartă eticheta „Reconstituire”. Conținutul realist făcut cu AI sau 3D se declară la upload.
 4. Doar modele, sunete, fonturi, imagini și hărți cu licență pentru uz comercial; sursa și licența se notează. Fără voci sau fețe clonate de persoane reale.
 5. Nimic care costă bani sau cotă fără acordul proprietarului. Randarea se face pe CPU, în GitHub Actions.
-6. Task-urile lungi rulează în fundal.
+6. Task-urile lungi (inclusiv randările de probă de câteva minute) rulează în fundal: se pornesc, se răspunde imediat, chatul nu rămâne blocat.
 7. Fiecare cadru se verifică mărit înainte de a fi arătat: proporții, mâini, umbre, nimic în aer, niciun ecran gol, text în cadru.
 8. Subiectul se alege după cererea măsurată acum (vizualizări recente, viteză, căutări), iar titlul și thumbnail-ul se stabilesc înainte de script.
 9. Upload unlisted sau public, niciodată privat; 4K doar cu acord. Ecran de final cu abonare + video.
@@ -54,3 +54,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-27 | Caracal măsurat: nerecomandat ca ep. 001 (canalele mici fac 8–7.400, „19 ore” deja folosit). Recomandare: averea lui Becali; așteaptă decizia proprietarului |
 | 2026-12-27 | Voce: proprietarul preferă ElevenLabs. Starter: 1 $ prima lună, apoi 6 $/lună, 30.000 de caractere (~2–3 episoade), licență comercială; audio din demo/planul gratuit nu se publică. Anii, sumele și prescurtările se scriu în cuvinte |
 | 2026-12-27 | **Vocea aleasă: Andrei - Audiobook Narrator** (v4, preaviz 2 ani). Termeni UE citiți: comercial doar pe plan plătit, reînnoire automată, retragere în 14 zile. Regulile lor interzic: imitarea vocii unei persoane reale fără acord, hărțuirea, campania politică fără acord scris, ascunderea faptului că vocea e AI când ar induce în eroare → **în descriere scriem că narațiunea e cu voce AI** |
+| 2026-12-27 | Probă de stil: aceeași scenă (casă, stradă, mașină, om) în „macheta anchetei” și realist, 1600x900, ~3–4 min/cadru pe 2 nuclee CPU. Așteaptă alegerea proprietarului |
