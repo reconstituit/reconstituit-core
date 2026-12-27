@@ -16,7 +16,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 - [ ] descriere (propusă, așteaptă acordul), poză de profil, banner, cuvinte-cheie
 - [x] voce românească: **Andrei - Audiobook Narrator** (ElevenLabs, `voices/narrator.json`), aleasă de proprietar 27 dec; planul ElevenLabs e plătit de proprietar
 - [ ] stilul grafic: aceeași scenă randată „macheta” și „realist” (`blender/style_test/scene.py`), alege proprietarul
-- [x] subiectul ep. 001: Ciorogârla 2009; urmează citirea integrală a deciziei ICCJ, titlul și schițele de thumbnail
+- [x] subiectul ep. 001: Ciorogârla 2009; fapte (sursa de adevăr): `reconstituit-ep001/research/ep001-fapte.md`. Urmează titlul și schițele de thumbnail
 
 ## 3. Reguli
 1. Fiecare afirmație are sursă; surse primare întâi (documente, rapoarte tehnice, dosare). Fără vinovăție afirmată fără condamnare; fără speculații prezentate ca fapte.
@@ -60,3 +60,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-27 | Ciorogârla: proprietarul a cerut documentele („da”). Găsită decizia ICCJ 4013/2013 (text integral); fișa: `research/ciorogarla-fapte-2026-12-27.md`. Unghi propus: nevinovații condamnați întâi, ADN-ul necunoscut. Neconfirmat ca ep. 001 |
 | 2026-12-27 | **Ep. 001 confirmat: Ciorogârla** (proprietarul, 23:49). Întreabă dacă putem folosi imagini și videouri reale |
 | 2026-12-27 | **Imagini și filmări reale: aprobate** (proprietarul, 23:58, își asumă riscul de drepturi). Vezi regula 11 |
+| 2026-12-28 | Documentare ep. 001: decizia ICCJ citită în original (părțile despre arme), planul locului cu distanțe, operațiunea sub acoperire, ADN. Fișa e în `reconstituit-ep001` |
