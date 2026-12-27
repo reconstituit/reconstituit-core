@@ -48,3 +48,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-27 | Direcția: canal românesc despre România, grafică de documentar. Numele ales: Reconstituit. Repo pornit |
 | 2026-12-27 | Organizația GitHub `reconstituit` creată de proprietar; repo-uri publice: `reconstituit-core` și `reconstituit-ep001`–`ep020` (goale) |
 | 2026-12-27 | Cutremurul din 1977 respins (proprietarul): prea multe videouri. Regulă: cererea nu ajunge, se numără și câte videouri mari există deja pe subiect. Propus: Salina Praid |
+| 2026-12-27 | Proprietarul: „românii sunt pasionați de cancan”. Măsurat: formatul „De unde are X banii” merge și la canale mici (La Vinclu). Direcție propusă, neconfirmată: averi și căderi, reconstituite din documente |
