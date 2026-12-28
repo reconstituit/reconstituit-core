@@ -1,4 +1,4 @@
-# Ep. 002 „Jaful din vagonul 13”: povestea, v6 (29 dec 2026, textul dat la voce)
+# Ep. 002 „Jaful din vagonul 13”: povestea, v7 (replici în plus, spre 9 minute) (29 dec 2026, textul dat la voce)
 Întrebarea: unde s-a deschis ușa vagonului 13? Fapte și surse: `research/focoase-vagon13-fapte.md`. Rândurile cu „>” se rostesc.
 
 ## 1. Ușa (Giurgiu Nord, 15:30, arșiță)
@@ -14,12 +14,14 @@
 > Ca să afli unde s-a deschis, trebuie să refaci drumul.
 > Vineri după-amiază, din uzina de armament de la Zărnești pleacă mai multe vagoane încărcate. Într-unul sunt patru lăzi cu focoase. Merg, cu acte în regulă, la o firmă din Bulgaria.
 > Focosul e vârful rachetei. Piesa mică ce hotărăște când explodează restul.
+> Trenul e unul obișnuit de marfă. Doar câteva vagoane duc armament. Celelalte, orice altceva.
 > Ușa se închide. Pe ea se pune un sigiliu.
 > Un sigiliu nu oprește pe nimeni. Doar îți spune dacă a umblat cineva.
 > De oprit hoții trebuie să se ocupe jandarmii. Regula e simplă: când trenul stă, ei patrulează în jurul vagoanelor.
 > Pe hârtie, ar trebui să fie câte doi la fiecare vagon.
 > În realitate, toți zece călătoresc în primul vagon, lângă locomotivă.
 > Între ei și vagonul treisprezece sunt alte unsprezece vagoane. De acolo, ușa nu se vede.
+> Întâi, vagoanele stau în triajul din Brașov. Păzite.
 > La două noaptea, trenul iese din Brașov.
 
 ## 3. Drumul (hartă vie; noapte spre amiază)
@@ -27,6 +29,7 @@
 > Coboară la câmpie și trece de București.
 > La Rădulești, în Teleorman, stă aproape trei ore, până i se schimbă locomotiva.
 > Apoi se mai oprește o dată. În câmp, lângă satul Stănești. Un sfert de oră.
+> La trei și jumătate după-amiaza ajunge la Giurgiu. Abia acolo se uită cineva la ușă.
 > În total, vreo zece opriri și încetiniri. În oricare dintre ele se putea deschide ușa.
 > Dar numai una nu era în program.
 
@@ -39,11 +42,13 @@
 > Un tren cu armament, oprit în câmp, lângă o mașină. Pare că s-a aflat tot.
 > Pe șosele apar filtre. Pe cer, elicoptere.
 > Apare și o versiune ca în filme. Trenul încetinește. Cineva sare pe scara vagonului, din mers. Rupe sigiliul, trage ușa și aruncă lăzile în câmp.
+> Iar jandarmii, toți în primul vagon, n-ar fi avut cum să vadă.
 > Numai că, în câmp, lăzile nu sunt.
 > Motorina explică oprirea. Nu explică furtul.
 
 ## 5. Numărul (duminică–luni). Scena se vede printr-o singură hârtie, foaia transportului, care trece din mână în mână
 > Duminică, știrea face înconjurul lumii. Lipsesc șaizeci și patru de focoase.
+> Sunt făcute pentru rachete de o sută douăzeci și doi de milimetri. Din acelea care pleacă dintr-un camion, una după alta.
 > Autoritățile spun că nu e niciun pericol. Un fost șef al Statului Major spune că ar putea fi.
 > Cine răspunde? Producătorul arată spre cumpărător.
 > Cumpărătorul angajase calea ferată.
@@ -64,10 +69,12 @@
 ## 7. Fântâna (Chitila, luni noaptea, o singură lanternă)
 > Luni seara, lângă Chitila, de cealaltă parte a Bucureștiului.
 > La marginea unei păduri e o fântână secată. Pe fundul ei, trei lăzi. Încă închise.
+> Cine le-a aruncat acolo nu s-a uitat în ele.
 > A patra e pe o stradă din Chitila. Lemnul e ars. Înăuntru, nimic.
 > Focoasele din ea sunt într-un sac de rafie, printre tufișuri. Nouăsprezece.
 > Trebuiau să fie douăzeci.
 > Detectoarele de metale nu ajută, fiindcă focosul nu e din fier. Așa că oamenii îl caută cu mâna, palmă cu palmă.
+> În ajutor vin și oameni de la serviciile secrete.
 > Dar pe hartă e o problemă și mai mare.
 > Chitila vine înainte de Rădulești.
 > Trenul trecuse deja de ea când jandarmii spun că sigiliile erau întregi.
@@ -86,6 +93,7 @@
 > Procurorii spun și cine erau. Doi frați.
 > Unul avea cincisprezece ani. Celălalt, doisprezece.
 > În presă se scrisese că o ladă are peste o sută de kilograme. După calculul nostru, avea cam douăzeci și cinci.
+> Douăzeci de focoase au vreo paisprezece kilograme. Restul e lemn și tablă.
 > Destul de ușoară pentru doi copii.
 
 ## 9. Televizorul (duminică, lumină de ecran; siluete din spate)
@@ -99,10 +107,12 @@
 > Acum, întoarce-te la Rădulești. Trei ore. Zece jandarmi. Și, spune acuzația, un televizor.
 > Dacă procurorii au dreptate, cele patru lăzi nu mai erau de mult în tren.
 > Ușa se deschisese la Chitila. Iar trenul a mai mers peste o sută de kilometri până când a observat cineva.
+> Dacă e așa, zece oameni păzeau un furt care se terminase.
 
 ## 11. Ultimul focos (Chitila, marți, lumină plată)
 > Mecanicul și ajutorul lui au fost dați afară. Pentru motorină.
 > Fratele mai mare a fost trimis în judecată, pentru furt și pentru materiale explozive.
+> Cinci jandarmi fuseseră puși sub acuzare la unsprezece zile după furt.
 > În două mii treisprezece au fost trimiși în judecată și jandarmi, până la gradul de colonel. Acuzația: neglijență.
 > Cum s-au încheiat procesele, n-am reușit să aflăm. Așa că nu spunem că sunt vinovați.
 > Rămâne focosul care lipsea.
