@@ -1,0 +1,62 @@
+[
+[
+"train_pass",
+8,
+"long freight train passing close, heavy steel wheels rhythmically clacking over rail joints, daytime, no horn"
+],
+[
+"train_ride",
+7,
+"inside an old freight wagon while the train is rolling, low rumble, rhythmic rail joints, light metal rattle"
+],
+[
+"train_brake",
+5,
+"freight train slowing down to a stop, brake shoes squealing on steel wheels, air release at the end"
+],
+[
+"coupling",
+3,
+"slack running through freight wagon couplings, chain of heavy metallic clanks moving away"
+],
+[
+"diesel_idle",
+6,
+"old diesel locomotive idling, deep slow engine throb, a few meters away"
+],
+[
+"wagon_door",
+4,
+"heavy sliding side wall of a freight wagon rolling open on a rail, metal scraping"
+],
+[
+"crate_ballast",
+2,
+"heavy wooden crate dropped onto railway gravel ballast, single hit"
+],
+[
+"steps_ballast",
+5,
+"one man walking slowly on railway gravel ballast, close boots"
+],
+[
+"hammer_crate",
+3,
+"hammer prying and hitting open a wooden crate, three hits, outdoors"
+],
+[
+"cart",
+5,
+"wooden horse cart rolling on a dirt road, wheels creaking, slow hooves"
+],
+[
+"summer_field",
+7,
+"hot summer field, crickets and light wind, distant, continuous ambience"
+],
+[
+"night_crickets",
+6,
+"quiet summer night at the edge of a forest, crickets, no birds"
+]
+]
