@@ -31,3 +31,15 @@ Sursa: România Liberă, 18 iul 2011 (romanialibera.ro …231566)
 Sursa: ProTV, 17 iul 2011: paza din 15 iul 16:24; toți 10 în primul vagon, nu vedeau vagonul 13. Ipoteza de atunci: furt din mers la Stănești (infirmată ulterior)
 Greutatea lăzii „peste 100 kg” (ziare.com): nesigură, vine la pachet cu cifre greșite
 **Editorial:** autorii sunt minori → fără nume, fără chip recognoscibil, fără detalii de identificare; „potrivit procurorilor”
+
+## A patra căutare (28 dec 2026, 18:45): răspunsuri la întrebări (texte citite integral)
+- **Urcarea în vagon: nedescrisă nicăieri.** Antena 3 (24 aug 2012), textul complet: „tren aflat în staţia Chitila”, au sustras lăzile și le-au aruncat pe terasament
+- **Traseu:** Brașov (plecare ~02:00, sâmbătă; noaptea a stat păzit în triaj) → Predeal 02:47–03:48 → [Chitila] → Rădulești (~3 h) → Stănești (15 min) → Giurgiu Nord 15:30. Rădulești e halta de lângă Videle, după București (document CFR). Chitila e deci între 03:48 și Rădulești; estimarea noastră: dimineața. Ora exactă și durata opririi: NEGĂSITE
+- **CONTRADICȚIA-CHEIE:** jandarmii au declarat că la Rădulești au verificat sigiliile și erau intacte (România Liberă, 18 iul 2011). Dacă furtul a fost la Chitila, sigiliul era deja rupt acolo. Nu știm cum a lămurit instanța. Se prezintă ca două versiuni, fără să spunem că au mințit
+- **Greutatea:** focos MRV pentru rachete M-21 de 122 mm (ziare.com 1108330). Tohan: MRV-U 710 g (tohan.ro). 20 × 0,71 = 14,2 kg. Ambalajul bulgăresc MRV-U: 16 bucăți, 50×48×18 cm, 19 kg brut (biem.biz). Lada de 20: ~23–25 kg (calculul nostru). „Peste 100 kg” e greșit
+- Lada: lemn, cu cutii de zinc înăuntru (Parchetul General)
+- „16 pe ladă” (primul număr, 64) = ambalajul obișnuit de 16; ipoteza noastră pentru confuzia 64/80
+- Pericol: varianta bulgărească are 23 g de tetryl în amorsă; autoritățile spuneau că detonatoarele merg separat. NELĂMURIT pentru lotul acesta
+- Regula: doi jandarmi pe vagon (ziare.com 1108330); la opriri patrulează în jurul vagoanelor (România Liberă)
+- Parchetul: 3 lăzi neforțate, 1 deschisă. Antena 3: „au desfăcut lăzile cu un ciocan” → în video, o singură ladă deschisă
+- Fără amănunte despre familia minorilor
