@@ -66,6 +66,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-28 | **Instrucțiunile proprietarului pentru producție (00:37)** trecute în `docs/adr/001–005`. Ep. 001 pornit cap-coadă, cu toate aprobările |
 | 2026-12-28 | Proprietarul: ChatGPT (aplicația de pe Mac, abonamentul lui) se poate folosi pentru imagini, dar **cu măsură: are cotă pe oră și pe săptămână**. Voci diferite pe ElevenLabs pentru dialoguri: aprobate. Pe ecran apare „Dialog reconstituit”, iar în descriere spunem că nu sunt citate |
 | 2026-12-28 | **Ep. 001 montat:** 8:38, 147 de planuri de cel mult 5 s, ~81% realist. Release `ep001-render-2` în `reconstituit-ep001`. Nepublicat: titlul, miniatura și publicarea le decide proprietarul |
+| 2026-12-28 | Proprietarul (11:11): „îmi place cum a ieșit, generează 4K-ul”. **4K: Release `ep001-4k-1`** (1,75 GB, 3840x2160, 517,6 s, −14 LUFS), același montaj ca `ep001-render-2`. Randare: workflow `randare` cu `scale=2` (~30 min, gratuit) |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
@@ -75,3 +76,4 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 - **Randare:** 20 de joburi, ~4 minute; plafon 14 Mbps, altfel fișierul trece de limita de 2 GB a unui Release.
 - **faster-whisper:** cere `av<17`.
 - O lună lângă un bec stins îl face să pară aprins: se verifică dacă imaginea spune același lucru ca textul.
+- **Rezoluții ep. 001:** clipuri 832x480, Z-Image 2048x1152, ChatGPT 1664x936, machetă 1440x810 (585 de cadre, 64 min în Actions); doar grafica e nativă la 4K. La ep. 002: macheta direct la 4K (estimat 4–6 ore, peste noapte), clipurile la 720p dacă proprietarul acceptă costul.
