@@ -9,3 +9,4 @@
 **DE LĂMURIT înainte de model:** 27 de vagoane, 8 cu marfă, din care 16 rămase la Giurgiu (Adevărul) / 16 vagoane, 7 cu marfă (România Liberă)
 **Decor:** traverse de beton și lemn, piatră spartă pătată de ulei, buruieni, clădiri de gară CFR, rugină, graffiti fără text citibil, inscripții șterse. Fără sigla oficială și fără numere reale
 **Nu:** vagoane cu boghiuri americane, cuplă automată americană, uși de box-car, locomotive cu bot, gări occidentale. În Europa: tampoane + cuplă cu șurub
+**PRIMA REFERINȚĂ:** fotografia trenului real la Giurgiu, 17 iul 2011 (VOA 142415, CBS). Se privește înainte de a alege tipul vagonului; dacă nu e Gbs, se schimbă ipoteza

@@ -43,3 +43,9 @@ Greutatea lăzii „peste 100 kg” (ziare.com): nesigură, vine la pachet cu ci
 - Regula: doi jandarmi pe vagon (ziare.com 1108330); la opriri patrulează în jurul vagoanelor (România Liberă)
 - Parchetul: 3 lăzi neforțate, 1 deschisă. Antena 3: „au desfăcut lăzile cu un ciocan” → în video, o singură ladă deschisă
 - Fără amănunte despre familia minorilor
+
+## A cincea căutare (28 dec 2026, 20:30)
+- Focoasele erau vechi, trimise la reparat la VMZ Sopot (directorul Sage Consultants, novinite.com 130356); „componente nefuncționale” (Ministerul Economiei bulgar, VOA 19 iul 2011)
+- The Canadian Press, 20 iul 2011 (globalnews.ca 137812): 3 mecanici și „un polițist” concediați; opririle ar fi dat hoților ocazia să urce. Diferă de presa română (mecanic + ajutor)
+- A doua sursă pentru detaliile furtului (ciocan, căruță, televizor): NEGĂSITĂ
+- Fotografie cu trenul real la Giurgiu, 17 iul 2011, jandarm lângă vagoane: voanews.com …125740923/142415.html (legenda; de privit înainte de model)

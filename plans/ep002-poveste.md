@@ -1,4 +1,4 @@
-# Ep. 002 „Jaful din vagonul 13”: povestea, v4 (28 dec 2026)
+# Ep. 002 „Jaful din vagonul 13”: povestea, v5 (28 dec 2026)
 Întrebarea: unde s-a deschis ușa vagonului 13? Fapte și surse: `research/focoase-vagon13-fapte.md`. Rândurile cu „>” se rostesc.
 
 ## 1. Ușa (Giurgiu Nord, 15:30, arșiță)
@@ -12,7 +12,7 @@
 
 ## 2. Sigiliul (Zărnești, vineri; Brașov, noaptea). Scena-cheie: travelling de la jandarmi la vagonul 13, ușa ÎNCHISĂ
 > Ca să afli unde s-a deschis, trebuie să refaci drumul.
-> Vineri după-amiază, din uzina de armament de la Zărnești pleacă mai multe vagoane încărcate. Într-unul sunt patru lăzi cu focoase, vândute legal unei firme din Bulgaria.
+> Vineri după-amiază, din uzina de armament de la Zărnești pleacă mai multe vagoane încărcate. Într-unul sunt patru lăzi cu focoase. Merg, cu acte în regulă, la o firmă din Bulgaria.
 > Focosul e vârful rachetei. Piesa mică ce hotărăște când explodează restul.
 > Ușa se închide. Pe ea se pune un sigiliu.
 > Un sigiliu nu oprește pe nimeni. Doar îți spune dacă a umblat cineva.
@@ -42,17 +42,19 @@
 > Numai că, în câmp, lăzile nu sunt.
 > Motorina explică oprirea. Nu explică furtul.
 
-## 5. Numărul (duminică–luni; redacții, birouri)
-> Autoritățile anunță că lipsesc șaizeci și patru de focoase. Și că nu e niciun pericol.
-> Un fost șef al Statului Major spune că pot fi periculoase.
-> Apoi firma din Bulgaria, care le aștepta, dă altă cifră. Optzeci.
-> Avea dreptate. Statul căuta mai puține focoase decât se pierduseră.
-> Și cine răspunde de ele? Producătorul spune că, din Brașov, marfa nu mai era a lui. Cumpărătorul angajase calea ferată. Calea ferată ceruse pază de la jandarmi.
-> Fiecare arată spre următorul.
+## 5. Numărul (duminică–luni). Scena se vede printr-o singură hârtie, foaia transportului, care trece din mână în mână
+> Duminică, știrea face înconjurul lumii. Lipsesc șaizeci și patru de focoase.
+> Autoritățile spun că nu e niciun pericol. Un fost șef al Statului Major spune că ar putea fi.
+> Cine răspunde? Producătorul arată spre cumpărător.
+> Cumpărătorul angajase calea ferată.
+> Calea ferată ceruse pază.
+> Iar paza e trimisă la audieri.
+> Apoi, din Bulgaria, vine o corectură. Nu șaizeci și patru. Optzeci.
+> Era adevărat. Statul căuta mai puține focoase decât se pierduseră.
 > Anchetatorii se gândesc la un furt pus la cale din interior. Cine altcineva putea ști ce e în vagonul treisprezece?
 
 ## 6. „Erau întregi” (Parchetul Militar, neon rece)
-> Cei zece jandarmi sunt duși la București, la procurorii militari.
+> Zece jandarmi stau în fața procurorilor militari, la București.
 > Acolo se află ce s-a întâmplat la Rădulești. Trei ore, în loc să patruleze, s-au uitat la televizor.
 > Dar mai spun ceva. Ceva care îi apără.
 > JANDARMUL: „Înainte de asta, am verificat sigiliile. Erau întregi.”
@@ -107,10 +109,12 @@
 > L-au găsit marți, la trei zile după furt, într-un puț din Chitila. Ca să-l scoată, a fost nevoie de o vidanjă.
 > Elicoptere. Procurori militari. Servicii secrete.
 > Și, la capătul drumului, o groapă cu apă murdară și o bucată de metal cât palma.
+> Firma din Bulgaria a explicat și de ce le aștepta. Erau focoase vechi. Mergeau la reparat.
 > Un sigiliu nu oprește pe nimeni. Doar îți spune că ai ajuns prea târziu.
 
 ## Note
 - Televizorul e la Rădulești, deci DUPĂ Chitila: nu se spune niciodată că jandarmii se uitau la televizor în timpul furtului
 - Indiciul cinstit pentru spectator: „vreo zece opriri”, spus în scena 3; Chitila se vede pe hartă fără să fie numită
 - Calcule proprii: 170 m (12 vagoane × 14 m), 25 kg, peste 100 km Chitila–Giurgiu (București–Videle 51 km + Rădulești–Giurgiu 57 km)
-- De confirmat înainte de voce: a doua sursă pentru versiunea procurorilor (acum doar Antena 3); numărul exact al jandarmilor trimiși în judecată
+- De confirmat înainte de voce: a doua sursă pentru versiunea procurorilor (detaliile furtului: doar Antena 3; confirmate separat din iulie 2011: doi frați din Chitila suspecți, ziare.com 20 iul; lăzile găsite la nord de București, The Canadian Press 20 iul); numărul exact al jandarmilor trimiși în judecată
+- Finalul: „vechi, la reparat” = directorul Sage Consultants (novinite.com 130356) și Ministerul Economiei bulgar, „componente nefuncționale” (VOA). Se spune ca explicație a firmei
