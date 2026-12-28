@@ -11,3 +11,8 @@
 **Decor:** traverse de beton și lemn, piatră spartă pătată de ulei, buruieni, clădiri de gară CFR, rugină, graffiti fără text citibil, inscripții șterse. Fără sigla oficială și fără numere reale
 **Nu:** vagoane cu boghiuri americane, cuplă automată americană, uși de box-car, locomotive cu bot, gări occidentale. În Europa: tampoane + cuplă cu șurub
 **Fotografia de referință e doar de privit** (AP), nu se folosește ca imagine în model
+**Locomotivele, cote și livrea (28 dec, 21:45):**
+- 060-EA: desenul de fabrică (Wikimedia, prin Google Imagini): osii 2,25 / 2,10 / 6,10 / 2,10 / 2,25 m; roată 1,25 m; 19,80 × 3,00 × 4,50 m (Wikipedia, DB Cargo Romania). Livrea: crem, dungă albastru-închis, șasiu albastru-deschis, traversă roșie (fotografia 060-EA-225)
+- 060-DA: 17,00 m, boghiu 4,10 m (loco-info.com), lățime 3,00 m (Wikipedia, ST43), roată 1,10 m (bda-train-blog). Livrea CFR Marfă: gri, dungă albă, traversă roșie, tampoane cu ramă albă. **Capcană:** desenul cu 14,90 m și două osii pe boghiu, găsit ca „060-DA”, e altă locomotivă
+- Livreaua și exemplarele din noaptea aceea nu sunt cunoscute: alegerea e a noastră, pe seriile corecte. Fără numere, fără sigla oficială (doar tricolorul)
+- Model: `blender/train/loco.py` (`da`, `ea`), decor comun `scena.py` (cu sau fără catenară), probe `test_loco.py`
