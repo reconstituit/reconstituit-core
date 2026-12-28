@@ -86,6 +86,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-28 | **Modelul 3D al vagonului 13, pornit (proprietarul, 20:41):** Habbins CFR Marfă, după fotografia trenului real; `blender/train/`, cadre de probă pe `renders:train/`. **Aprobat (21:30: „arată bine, treci la locomotive”)** |
 | 2026-12-28 | **Locomotivele 3D:** electrica 060-EA (Brașov–Rădulești, cu catenară) și diesel 060-DA (Rădulești–Giurgiu, fără), `blender/train/loco.py`. Aprobate (21:59: „treci la trenul întreg”) |
 | 2026-12-28 | **Trenul întreg + travelling (22 s):** `blender/train/travelling.py`, clipul se randează cu `.github/workflows/train.yml` (20 de joburi, gratuit) → `renders:train/<nume>.mp4`. Lecție: în bmesh, `bmesh.ops` pe un obiect mare e pătratic (325 s → 4 s după ce piesele se scriu direct); decorul se încarcă doar în jurul camerei, în dale cu seed fix |
+| 2026-12-28 | **Proprietarul (23:02): prioritate un video despre atacul SUA asupra Cubei; trenul continuă în paralel.** Cerere: `research/cuba-cerere-2026-12-28.md`. Așteaptă confirmarea unghiului și a titlului. Travellingul v1 (ușa închisă) verificat; pornită varianta cu ușa deschisă |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
