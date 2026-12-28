@@ -30,6 +30,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 9. Upload unlisted sau public, niciodată privat; 4K doar cu acord. Ecran de final cu abonare + video.
 11. Material real în video (proprietarul, 27 dec 2026, 23:58: „îmi asum riscul, folosim imagini și filmări publice”): permise. Ordinea: originalul instituției (DIICOT, Poliție, MApN) → fotografii de presă → TV doar dacă nu există altundeva. Fragmente de 3–5 s, comentate, cu sursa pe ecran; fețele blurate. Google Earth cu atribuire, nu în thumbnail. Fiecare material se trece în `episodes/surse-imagini.md` (link, autor, durată folosită). Militarii achitați: niciodată cu față sau nume.
 10. Fără date personale și fără secrete în fișiere, loguri sau istoric.
+12. **Claude nu deschide videourile noastre în player** (proprietarul, 28 dec 2026, 16:15: o vizionare de câteva secunde strică retenția): nici pe YouTube (inclusiv Shorts), nici pe TikTok sau Instagram. Verificarea după publicare se face din Studio și din lista de postări; datele publice YouTube se citesc fără redare (cerere simplă a paginii, fără cont).
 
 **Deciziile detaliate: `docs/adr/` (001 stil realist, 002 ritm și poveste, 003 oameni/obiecte/mașini, 004 arhiva la rezoluția ei, 005 autonomie). Se citesc înaintea oricărui episod.**
 
