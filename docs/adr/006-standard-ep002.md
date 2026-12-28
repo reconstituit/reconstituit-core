@@ -18,3 +18,6 @@
 Rămân valabile ADR 001–005. Întâi un cadru de probă 3D pe CPU, gratuit; se continuă doar dacă îi place proprietarului.
 
 **Trenul (proprietarul, 28 dec 2026, 19:49):** ceferist, tipic românesc, după `research/tren-cfr-2011-referinte.md`; se lucrează la grafică oricât e nevoie. Fiecare cadru cu tren se compară cu fotografii reale înainte de a fi arătat. Acordul e pe timp, nu pe cost.
+
+**Excepție de la regula de 5 secunde (proprietarul, 28 dec 2026, 20:32):** cele două drumuri ale camerei pe lângă tren (scenele 2 și 10) țin cât e nevoie ca să iasă bine. Restul cadrelor rămân la maximum 5 s.
+**Plan grafic (în discuție, nepornit):** ~130 de cadre, minimum 66 cu mișcare; ~35 de clipuri generate pe Hugging Face, restul mișcării din 3D (gratuit). Costul se spune înainte; niciun clip de probă care nu intră în episod.
