@@ -10,3 +10,10 @@
 - Loc: lăzile apar la Chitila, la nord de București, iar Stănești e la sud → furtul s-a produs probabil la Chitila, înainte de motorină (deducția noastră)
 - LIPSEȘTE: finalul dosarului (jandarmi, autori). De căutat: Tribunalul Militar București, portal.just.ro, presa 2012–2014
 - YouTube: doar știri, max. 11,5k
+
+## Verificarea a doua (28 dec 2026, seara)
+- **Nov. 2013: ancheta militară încheiată, trimitere în judecată pentru neglijență în serviciu.** Rezumatul ziare.com (preluare Giurgiu News, 15 nov 2013) enumeră un maior, 3 locotenent-colonei, 2 colonei și „alți 11” plutonieri / plutonieri majori, plus titlul despre fostul adjunct al șefului IJJ Giurgiu. Numărul total e neclar (15 sau 17): de citit originalul (giurgiu-news.ro nu s-a deschis)
+- Sentința: NEGĂSITĂ. Hoții: nicio condamnare găsită. Locul furtului: neconfirmat; în primele zile bănuiala era Stănești
+- Sugestii YouTube (RO): „jaful din” → „jaful din 1960 / olanda / italia / germania”; „focoase” și „hoti de trenuri” → nicio sugestie
+- Căutarea „hoti de trenuri romania”: primul rezultat e nesom (85.014 vizualizări, 3 zile)
+- Titluri în discuție: „Jaful din tren” (proprietarul), „Jaful din vagonul 13”
