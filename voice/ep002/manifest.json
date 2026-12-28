@@ -12,8 +12,8 @@
   "model": "eleven_v4"
  },
  "a3": {
-  "hash": "5e8fd7347f9ceabf",
-  "text": "Sigiliul e rupt. Ușa e deschisă.",
+  "hash": "fce9c3f0cd75c581",
+  "text": "Un sigiliu rupt. O ușă deschisă.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
  },
@@ -180,8 +180,8 @@
   "model": "eleven_v4"
  },
  "d8": {
-  "hash": "e53b9d4ed6d8e867",
-  "text": "Apare și o versiune ca în filme. Trenul încetinește. Cineva sare pe scara vagonului, din mers. Rupe sigiliul, trage ușa și aruncă lăzile în câmp.",
+  "hash": "0853903fc1772090",
+  "text": "Apare și o versiune ca în filme. Trenul încetinește. Cineva sare pe scara vagonului, din mers. Rupe acel sigiliu, trage ușa și aruncă lăzile în câmp.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
  },
@@ -336,8 +336,8 @@
   "model": "eleven_v4"
  },
  "g9": {
-  "hash": "d53100517146b9d9",
-  "text": "Trenul trecuse deja de ea când jandarmii spun că sigiliile erau întregi.",
+  "hash": "8a09809cfc0f12eb",
+  "text": "Trenul trecuse deja de ea când jandarmii spun că niciun sigiliu nu era rupt.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
  },
@@ -378,8 +378,8 @@
   "model": "eleven_v4"
  },
  "h6": {
-  "hash": "0de17db8263292bf",
-  "text": "Cum au ajuns la ușă și cu ce au rupt sigiliul, nu scrie în nimic din ce am găsit. Știm doar ce urmează.",
+  "hash": "dd661587c38ea694",
+  "text": "Cum au ajuns la ușă și cu ce au rupt acel sigiliu, nu scrie în nimic din ce am găsit. Știm doar ce urmează.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
  },
@@ -588,8 +588,8 @@
   "model": "eleven_v4"
  },
  "k2a": {
-  "hash": "1fde86445aebf431",
-  "text": "Cinci jandarmi fuseseră puși sub acuzare la unsprezece zile după furt.",
+  "hash": "47e412d78a46707a",
+  "text": "La unsprezece zile după furt, cinci jandarmi erau deja sub acuzare.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
  }
