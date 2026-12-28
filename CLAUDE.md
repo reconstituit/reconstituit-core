@@ -83,6 +83,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-28 | **Standard nou de la ep. 002 (proprietarul, 18:47): cele 10 puncte din `docs/adr/006-standard-ep002.md` sunt obligatorii** (grafica și scenariul depășesc cu mult ep. 001). Subiect în discuție: „Jaful din vagonul 13” (focoasele, 2011), fapte: `research/focoase-vagon13-fapte.md`; durata propusă 9–10 min. **Producția nu e pornită: „deocamdată doar vorbim” (18:44)** |
 | 2026-12-28 | **Etichete pe ecran (proprietarul, 18:48, apoi 18:52):** „Reconstituire” rămâne; textele despre AI nu apar deloc. Vezi regula 3 |
 | 2026-12-28 | **Ep. 002, povestea v4** (proprietarul, 19:51: „cu povestea, o rafinezi până iese perfectă”): `plans/ep002-poveste.md`. Răsturnarea: televizorul (Rădulești) e după Chitila; același travelling apare de două ori, cu ușa închisă, apoi deschisă. Trenul: ceferist, după `research/tren-cfr-2011-referinte.md`. Producția tot nepornită |
+| 2026-12-28 | **Modelul 3D al vagonului 13, pornit (proprietarul, 20:41):** Habbins CFR Marfă, după fotografia trenului real; `blender/train/`, cadre de probă pe `renders:train/`. Așteaptă părerea proprietarului |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.

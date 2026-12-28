@@ -19,7 +19,7 @@
 > De oprit hoții trebuie să se ocupe jandarmii. Regula e simplă: când trenul stă, ei patrulează în jurul vagoanelor.
 > Pe hârtie, ar trebui să fie câte doi la fiecare vagon.
 > În realitate, toți zece călătoresc în primul vagon, lângă locomotivă.
-> De acolo până la vagonul treisprezece sunt cam o sută șaptezeci de metri. Și nu se vede.
+> Între ei și vagonul treisprezece sunt alte unsprezece vagoane. De acolo, ușa nu se vede.
 > La două noaptea, trenul iese din Brașov.
 
 ## 3. Drumul (hartă vie; noapte spre amiază)
@@ -115,6 +115,7 @@
 ## Note
 - Televizorul e la Rădulești, deci DUPĂ Chitila: nu se spune niciodată că jandarmii se uitau la televizor în timpul furtului
 - Indiciul cinstit pentru spectator: „vreo zece opriri”, spus în scena 3; Chitila se vede pe hartă fără să fie numită
-- Calcule proprii: 170 m (12 vagoane × 14 m), 25 kg, peste 100 km Chitila–Giurgiu (București–Videle 51 km + Rădulești–Giurgiu 57 km)
+- Calcule proprii: 25 kg, peste 100 km Chitila–Giurgiu (București–Videle 51 km + Rădulești–Giurgiu 57 km)
 - De confirmat înainte de voce: a doua sursă pentru versiunea procurorilor (detaliile furtului: doar Antena 3; confirmate separat din iulie 2011: doi frați din Chitila suspecți, ziare.com 20 iul; lăzile găsite la nord de București, The Canadian Press 20 iul); numărul exact al jandarmilor trimiși în judecată
+- Fără distanță în metri până la vagonul 13: vagoanele reale au ~23 m, nu 14, iar trenul e mixt (28 dec)
 - Finalul: „vechi, la reparat” = directorul Sage Consultants (novinite.com 130356) și Ministerul Economiei bulgar, „componente nefuncționale” (VOA). Se spune ca explicație a firmei
