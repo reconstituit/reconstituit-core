@@ -25,6 +25,9 @@ def cadru(f):
     y=-5.0-3.9*a*(1-b)+2.05*b+p*.62; z=1.70+.45*a*(1-b)-.02*b-p*.06
     # privirea: usa jandarmilor -> in lungul trenului -> incuietoarea
     T0=Vector((-.15,.3,2.15)); T1=Vector((x-6.4,0,2.0)); T2=Vector((XL,-1.55,1.66)); tg=T0.lerp(T1,a).lerp(T2,b)
+    if USA>0:   # usa deschisa: se opreste in fata deschizaturii, cu lazile in cadru
+        xe=X13+11.0; x=x0+(xe-x0)*q-p*1.0; y=-5.0-3.9*a*(1-b)+.35*b+p*1.25; z=1.70+.45*a*(1-b)+.25*b
+        T1=Vector((x-6.4,0,2.0)); T2=Vector((X13+8.55,-.2,1.78)); tg=T0.lerp(T1,a).lerp(T2,b)
     return Vector((x,y,z)),tg
 if __name__=='__main__':
     reset(); sc=bpy.context.scene; F=lambda n: print(n,round(time.time()-t0),flush=True); M=L.mats(W.materials()); W.alte_materiale(M)
