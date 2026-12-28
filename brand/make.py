@@ -12,9 +12,9 @@ def grid(c,w,h,st,a=.16):
     c.stroke()
 N=800
 def av1():
-    s,c=surf(N,N); c.set_source_rgb(*BG); c.paint(); c.save(); c.rectangle(0,0,N/2,N); c.clip(); grid(c,N,N,80,.30); c.restore()
-    c.save(); c.rectangle(N/2,0,N/2,N); c.clip(); path(c,"R",N/2,N/2,560); c.set_source_rgb(*ORG); c.fill(); c.restore()
-    c.save(); c.rectangle(0,0,N/2,N); c.clip(); path(c,"R",N/2,N/2,560); c.set_source_rgb(*INK); c.set_line_width(17); c.set_line_join(1); c.stroke(); c.restore(); return bgr(s)
+    s,c=surf(N,N); c.set_source_rgb(*BG); c.paint(); c.save(); c.rectangle(0,0,N/2,N); c.clip(); grid(c,N,N,100,.34); c.restore()
+    c.save(); c.rectangle(N/2,0,N/2,N); c.clip(); path(c,"R",N/2,N/2,690); c.set_source_rgb(*ORG); c.fill(); c.restore()
+    c.save(); c.rectangle(0,0,N/2,N); c.clip(); path(c,"R",N/2,N/2,690); c.set_source_rgb(*INK); c.set_line_width(30); c.set_line_join(1); c.stroke(); c.restore(); return bgr(s)
 def av2():
     s,c=surf(N,N); c.set_source_rgb(*BG); c.paint()
     c.move_to(275,165); c.line_to(525,165); c.line_to(665,640); c.line_to(135,640); c.close_path(); c.set_line_join(1); c.set_source_rgb(1,.76,.10); c.fill_preserve(); c.set_line_width(26); c.stroke()
