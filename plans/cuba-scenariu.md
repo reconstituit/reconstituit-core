@@ -1,57 +1,80 @@
-# Cuba, documentar: scenariu v1 (28 dec 2026). Rândurile cu „>” se rostesc. Titlu de lucru: „De ce a atacat Trump Cuba, de fapt”
-Înainte de voce: fiecare cifră din cap. 1–2 se recitește la sursă; se adaugă ce a apărut peste noapte.
+# Cuba, documentar: scenariu v2 (28 dec 2026, 23:30)
+Proprietarul, 23:15: **fără relațiile României cu Cuba.** Doar: de ce au atacat americanii și firul atacului. Rândurile cu „>” se rostesc.
+Titlu de lucru: „De ce a atacat Trump Cuba, de fapt”. Întrebarea rămâne deschisă până la cap. 7; se arată toate explicațiile, fără verdict politic.
+[V] = de confirmat la a doua sursă înainte de voce. Dimineață se adaugă ce a apărut peste noapte.
 
-## 1. Trei dimineața (harta Havanei, noapte)
-> Luni, 28 decembrie. La Havana e aproape trei dimineața. În România, aproape nouă.
-> Patru avioane F-35 lansează treizeci și două de bombe spre portul orașului.
-> Țintele sunt niște depozite dintr-un șantier naval.
-> Trump spune că acolo se făceau drone de atac. Cuba spune că nu e adevărat.
-> America nu mai lovise Cuba atât de direct de șaizeci și cinci de ani.
-> Așa că întrebarea nu e doar ce era în depozite. Întrebarea e: de ce acum?
+## 1. Treizeci și două de minute (ceas pe ecran, harta Florida–Havana)
+> Florida, ora unu și douăzeci și cinci de minute noaptea. Donald Trump dă ordinul.
+> Treizeci și două de minute mai târziu, bombele ating portul Havanei.
+> Patru avioane F-35. Treizeci și două de bombe. Patru depozite.
+> Și un detaliu ciudat: Cuba știa. Americanii o anunțaseră cu câteva ore înainte.
+> Trump spune că acolo se construiau drone de atac.
+> Tot el spune că nu avea niciun semn că urma să fie folosite.
+> Atunci, de ce a lovit? Și de ce tocmai acum?
+> Ca să înțelegem, trebuie să dăm timpul înapoi cu aproape un an.
 
-## 2. Anul fără lumină (hartă cu petroliere, orașe care se sting)
-> Povestea nu începe luni. Începe pe 3 ianuarie.
-> În acea zi, americanii îl capturează pe Nicolás Maduro, președintele Venezuelei. Iar petrolul venezuelean spre Cuba se oprește.
-> La sfârșitul lunii, Trump amenință cu tarife pe oricine mai vinde petrol insulei.
-> În februarie, avioanele nu mai au cu ce să alimenteze. În martie, cade toată rețeaua electrică.
-> În mai, guvernul anunță că nu mai are nici motorină.
-> În decembrie, New York Times scrie că liderilor de la Havana li s-a cerut să accepte exilul.
-> După două săptămâni și jumătate, cad bombele.
+## 2. Robinetul (petroliere pe hartă, luminile insulei)
+> Trei ianuarie. Trupele americane îl capturează pe Nicolás Maduro, președintele Venezuelei.
+> În aceeași zi, Trump spune că despre Cuba se va mai vorbi.
+> De ce Cuba? Pentru că trăia cu petrolul lui Maduro. Iar petrolul acela se oprește.
+> La sfârșitul lunii, Trump amenință cu taxe vamale orice țară care îi vinde petrol insulei.
+> În februarie, avioanele nu mai găsesc combustibil pe aeroporturile cubaneze.
+> Pe 16 martie, pică rețeaua electrică a întregii țări.
+> Vine un petrolier rusesc. Ajunge pentru puțin timp.
+> La jumătatea lui mai, guvernul recunoaște: nu mai avem petrol și nu mai avem motorină.
+> O insulă întreagă, în beznă. Fără să fi căzut vreo bombă.
 
-## 3. Treisprezece zile (fotografiile reale din 1962)
-> Ca să înțelegi de ce e Cuba atât de importantă, uită-te la hartă. Până în Florida sunt aproximativ o sută cincizeci de kilometri.
-> În 1959, Fidel Castro ia puterea. În 1961, America sprijină o invazie. Eșuează în trei zile.
-> În octombrie 1962, un avion spion fotografiază ceva între copaci. Rachete sovietice.
-> Treisprezece zile, lumea stă la un pas de război nuclear.
-> Și undeva în povestea asta e și România.
+## 3. Trei sute de drone (dosar, hartă 150 km)
+> Exact atunci, în mai, apare o informație nouă.
+> Site-ul american Axios scrie despre un raport secret: Cuba ar fi cumpărat peste trei sute de drone, din Rusia și din Iran.
+> Uită-te pe hartă. Între Cuba și Florida sunt aproximativ o sută cincizeci de kilometri.
+> Pentru Washington, asta trezește o amintire veche. În 1962, tot aici, sovieticii au adus rachete nucleare. Lumea a stat treisprezece zile în pragul războiului.
+> Havana spune că povestea cu dronele e o invenție. Un pretext.
+> Din acest moment există două versiuni. Și nu se mai întâlnesc.
 
-## 4. Românii de la Moscova (avionul, Kremlinul, documentul)
-> Chiar în acele zile, conducerea României se întoarce din Asia și oprește la Moscova.
-> Acolo află cât de grav e. Nimeni nu îi întrebase nimic.
-> Armata română primise deja, de la sovietici, instrucțiuni de alertă.
-> Un an mai târziu, la New York, ministrul de externe Corneliu Mănescu cere să vorbească între patru ochi cu omologul american.
-> Ce i-a spus? Aici avem două versiuni.
-> Un diplomat american și Mănescu însuși au povestit, după decenii, că România a promis să rămână neutră.
-> Dar procesul-verbal american, scos între timp la lumină, nu pomenește nicio promisiune.
-> Poate era prea periculos ca să fie scris. Poate nu s-a spus niciodată. Nu știm.
+## 4. Oferta (avion gol pe pistă, calendar decembrie)
+> În paralel, cele două părți vorbesc. Pe ascuns, apoi pe față.
+> Pe 11 decembrie, New York Times publică o informație uluitoare.
+> Liderilor cubanezi li s-ar fi oferit o ieșire: exil în Turcia. Altfel, riscă soarta lui Maduro.
+> Un ministru adjunct de la Havana răspunde: basme.
+> Pe 19 decembrie, președintele cubanez avertizează că un atac ar aduce iadul pe pământ.
+> Pe 24, Trump e întrebat dacă vrea să răstoarne guvernul. Răspunde: vom vedea.
+> Tot atunci, Wall Street Journal scrie că serviciile americane nu văd niciun plan clar al Cubei de a folosi armele contra Americii.
+> Pe 26, parlamentari din ambele partide îi cer lui Trump să nu atace.
+> Mai sunt două zile.
 
-## 5. Prietenul de la Havana (fotografii 1972, 1973)
-> Zece ani mai târziu, Fidel Castro coboară la București. Cinci zile de fast.
-> În 1973, Ceaușescu îi întoarce vizita. La aeroport, îl așteaptă patruzeci și cinci de minute.
-> România dă Cubei credite, utilaje, specialiști.
-> Regimul lui Ceaușescu cade în 1989. Cel din Cuba a rămas.
+## 5. Noaptea (firul pe minute, machetă și hartă)
+> În zilele dinainte, cel puțin douăzeci și două de avioane-cisternă ajung în Florida. Fără ele, avioanele de luptă nu pot sta mult în aer.
+> Duminică seara, secretarul de stat Marco Rubio ia legătura cu Havana. [V]
+> Mesajul american: lovim, dar lovim limitat.
+> Unu și douăzeci și cinci: ordinul.
+> Avioanele nu intră în spațiul aerian al Cubei. Dau drumul bombelor de la distanță.
+> Fiecare bombă are cam o sută de kilograme. Planează singură spre țintă.
+> Unu și cincizeci și șapte: impactul. La Havana se aud cel puțin patru bubuituri.
+> Apărarea cubaneză nu trage. Toate avioanele se întorc.
+> Cuba anunță un rănit.
 
-## 6. Ce era în depozite? (imaginile oficiale, explicate)
-> Ne întoarcem la port.
-> Serviciile americane spun că văzuseră cumpărături din străinătate pentru drone.
-> Însă analiștii care au privit imaginile publicate spun că aparatele par neasamblate, fără încărcătură.
-> Iar Trump a recunoscut că nu avea informații despre un atac iminent.
-> Cuba cere ONU să se adune. Germania condamnă lovitura. Casa Albă spune că a eliminat o amenințare.
-> Până acum, nicio imagine independentă nu ne arată ce era înăuntru.
+## 6. Ce era în depozite? (imaginile oficiale, mărite și explicate)
+> Dimineață, Casa Albă publică fotografii. Drone de aer. Drone de apă. Drone care merg pe sub apă.
+> Hegseth, șeful Pentagonului, spune că aceasta e dovada.
+> Dar uită-te mai atent. Analiștii citați de publicația Institutului Naval american spun că aparatele par neasamblate.
+> Nu se văd încărcături explozive. Nu se văd motoare montate.
+> Asta nu înseamnă că nu era un program de drone. Înseamnă că nu știm cât de aproape era de o armă.
+> Și n-am văzut până acum o verificare independentă a ce era înăuntru.
 
-## 7. Și România? (hartă; revine la prima imagine)
-> În Cuba sunt înregistrați optsprezece români. Până luni seara, niciunul nu ceruse ajutor.
-> România vorbește azi despre dreptul internațional. Și e aliata Americii.
-> În 1962, o insulă mică a pus toată lumea pe marginea prăpastiei.
-> Acum nu mai sunt rachete sovietice acolo. E o insulă fără lumină și patru depozite distruse.
-> Dacă în ele era o amenințare, dovada încă n-a fost arătată.
+## 7. De ce, de fapt? (patru uși, se deschid pe rând)
+> Rămân patru explicații.
+> Prima e cea oficială. Un program de arme, la o sută cincizeci de kilometri de casă, oprit înainte să devină periculos.
+> A doua: presiunea. Un an de blocadă, o ofertă de exil, apoi bombe. Fiecare pas, mai dur decât cel dinainte.
+> A treia: schimbarea regimului. Trump a scris chiar în ziua atacului că dictatura de la Havana n-ar trebui lăsată să existe.
+> A patra vine de la adversarii lui. Kamala Harris spune că vrea să pară puternic și să mute atenția de la problemele de acasă.
+> Pentru a patra nu există o dovadă. E o acuzație politică.
+> Primele trei nu se exclud. Pot fi adevărate toate, în același timp.
+
+## 8. Ce urmează (harta lumii, apoi portul, dimineața)
+> Rusia și China cer întrunirea Consiliului de Securitate. Șeful ONU spune că dreptul internațional a fost încălcat.
+> Cuba rupe legăturile diplomatice cu America.
+> Dimineața, oficialii americani spuneau că nu e planificat alt atac. Câteva ore mai târziu, Trump spune că s-ar putea merge până la capăt.
+> Iar aici e, poate, răspunsul la întrebarea de la început.
+> Dacă totul se oprește la patru depozite, a fost vorba despre drone.
+> Dacă urmează și altele, dronele au fost doar începutul.

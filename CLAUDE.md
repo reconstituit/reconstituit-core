@@ -88,6 +88,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-28 | **Trenul întreg + travelling (22 s):** `blender/train/travelling.py`, clipul se randează cu `.github/workflows/train.yml` (20 de joburi, gratuit) → `renders:train/<nume>.mp4`. Lecție: în bmesh, `bmesh.ops` pe un obiect mare e pătratic (325 s → 4 s după ce piesele se scriu direct); decorul se încarcă doar în jurul camerei, în dale cu seed fix |
 | 2026-12-28 | **Proprietarul (23:02): prioritate un video despre atacul SUA asupra Cubei; trenul continuă în paralel.** Cerere: `research/cuba-cerere-2026-12-28.md`. Așteaptă confirmarea unghiului și a titlului. Travellingul v1 (ușa închisă) verificat; pornită varianta cu ușa deschisă |
 | 2026-12-28 | **Proprietarul (23:06): Cuba = documentar, nu știre.** Fapte `research/cuba-fapte.md`, scenariu v1 `plans/cuba-scenariu.md`. **Proprietarul (23:07): „Jaful din vagonul 13” continuă în paralel, final în 4K, oricâte zile durează** |
+| 2026-12-28 | **Proprietarul (23:15): documentarul despre Cuba NU vorbește despre relațiile cu România**, doar de ce au atacat americanii și firul atacului. Scenariu v2 `plans/cuba-scenariu.md` |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
