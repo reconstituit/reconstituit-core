@@ -47,7 +47,7 @@
 > Un fost șef al Statului Major spune că pot fi periculoase.
 > Apoi firma din Bulgaria, care le aștepta, dă altă cifră. Optzeci.
 > Avea dreptate. Statul căuta mai puține focoase decât se pierduseră.
-> Și cine răspunde de ele? Producătorul spune că, din Brașov, marfa nu mai era a lui. Cumpărătorul plătise transportul. Calea ferată ceruse pază. Paza era a jandarmilor.
+> Și cine răspunde de ele? Producătorul spune că, din Brașov, marfa nu mai era a lui. Cumpărătorul angajase calea ferată. Calea ferată ceruse pază de la jandarmi.
 > Fiecare arată spre următorul.
 > Anchetatorii se gândesc la un furt pus la cale din interior. Cine altcineva putea ști ce e în vagonul treisprezece?
 
@@ -81,7 +81,7 @@
 > O ladă cade pe pietre. Apoi încă una. Patru.
 > Hoții iau un ciocan și deschid una. Nu știu că lovesc într-o ladă cu focoase.
 > Le urcă într-o căruță și le duc pe un teren viran, lângă casă.
-> Procurorii știu acum și cine erau. Doi frați.
+> Procurorii spun și cine erau. Doi frați.
 > Unul avea cincisprezece ani. Celălalt, doisprezece.
 > În presă se scrisese că o ladă are peste o sută de kilograme. După calculul nostru, avea cam douăzeci și cinci.
 > Destul de ușoară pentru doi copii.
