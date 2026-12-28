@@ -4,7 +4,7 @@
 ## 1. Ușa (Giurgiu Nord, 15:30, arșiță)
 > Iulie, două mii unsprezece. Un tren de marfă oprește la Giurgiu, în ultima gară dinainte de graniță.
 > Un ceferist merge pe lângă vagoane. La al treisprezecelea, se oprește.
-> Sigiliul e rupt. Ușa e deschisă.
+> Un sigiliu rupt. O ușă deschisă.
 > Dinăuntru lipsesc patru lăzi. În ele erau focoase pentru rachete.
 > Iar trenul acesta are pază. Zece jandarmi înarmați.
 > Niciun anchetator nu poate spune unde s-a deschis ușa.
@@ -41,7 +41,7 @@
 > Șaptezeci de litri.
 > Un tren cu armament, oprit în câmp, lângă o mașină. Pare că s-a aflat tot.
 > Pe șosele apar filtre. Pe cer, elicoptere.
-> Apare și o versiune ca în filme. Trenul încetinește. Cineva sare pe scara vagonului, din mers. Rupe sigiliul, trage ușa și aruncă lăzile în câmp.
+> Apare și o versiune ca în filme. Trenul încetinește. Cineva sare pe scara vagonului, din mers. Rupe acel sigiliu, trage ușa și aruncă lăzile în câmp.
 > Iar jandarmii, toți în primul vagon, n-ar fi avut cum să vadă.
 > Numai că, în câmp, lăzile nu sunt.
 > Motorina explică oprirea. Nu explică furtul.
@@ -77,7 +77,7 @@
 > În ajutor vin și oameni de la serviciile secrete.
 > Dar pe hartă e o problemă și mai mare.
 > Chitila vine înainte de Rădulești.
-> Trenul trecuse deja de ea când jandarmii spun că sigiliile erau întregi.
+> Trenul trecuse deja de ea când jandarmii spun că niciun sigiliu nu era rupt.
 > Ori lăzile s-au întors din drum. Ori ușa era deja deschisă.
 
 ## 8. Chitila (dimineață, ceață joasă; umbre, mâini)
@@ -86,7 +86,7 @@
 > În august, două mii doisprezece, procurorii spun, în sfârșit, cum cred că a fost.
 > Trenul stă în stația Chitila. Ora n-am găsit-o nicăieri. După traseu, credem că era dimineață.
 > Cineva vine pe lângă linie.
-> Cum au ajuns la ușă și cu ce au rupt sigiliul, nu scrie în nimic din ce am găsit. Știm doar ce urmează.
+> Cum au ajuns la ușă și cu ce au rupt acel sigiliu, nu scrie în nimic din ce am găsit. Știm doar ce urmează.
 > O ladă cade pe pietre. Apoi încă una. Patru.
 > Hoții iau un ciocan și deschid una. Nu știu că lovesc într-o ladă cu focoase.
 > Le urcă într-o căruță și le duc pe un teren viran, lângă casă.
@@ -112,7 +112,7 @@
 ## 11. Ultimul focos (Chitila, marți, lumină plată)
 > Mecanicul și ajutorul lui au fost dați afară. Pentru motorină.
 > Fratele mai mare a fost trimis în judecată, pentru furt și pentru materiale explozive.
-> Cinci jandarmi fuseseră puși sub acuzare la unsprezece zile după furt.
+> La unsprezece zile după furt, cinci jandarmi erau deja sub acuzare.
 > În două mii treisprezece au fost trimiși în judecată și jandarmi, până la gradul de colonel. Acuzația: neglijență.
 > Cum s-au încheiat procesele, n-am reușit să aflăm. Așa că nu spunem că sunt vinovați.
 > Rămâne focosul care lipsea.
