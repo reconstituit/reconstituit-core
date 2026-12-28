@@ -20,3 +20,9 @@ Cerința proprietarului (17:43): accent pe jaf; să prindă la sugestii publicul
 
 ## Structura v1 (~9:30)
 1. Atacul, cârlig (0:00–0:40) 2. Prada (–1:40) 3. Trenul 1, planul perfect (–3:00) 4. Trenul 2, totul merge prost (–4:30) 5. Atacul, pas cu pas (–6:20) 6. Moscova: lada cu unt, cheile (–7:30) 7. Jaful adevărat, 1918 (–8:50) 8. Ce s-a întors, final (–9:30)
+
+## CORECTURĂ (28 dec, 18:05): „jaful” din tren NU e dovedit
+- Fragmentele de jurnal citate pe larg (axaneamului.ro, din Lapedatu 1985): 28 iulie, 17:00 trece Prutul; 31 iulie, ~19:00 trece Nistrul; 3 august, 22:00 ajunge la Moscova (gara Briansk), noaptea în gara Alexandrovici, păziți de cazaci. Niciun atac și niciun furt în fragmentele astea.
+- „Soldații ruși dădeau năvală în vagoane, împiedicați să urce de cazaci” apare într-un rezumat din 2012 (basarabia-bucovina.info), fără loc, dată sau motiv. „Sperând să fure aur”, „tâlharii”, „atacat de mai multe ori” apar în articolul Adevărul/Historia. Puteau la fel de bine să vrea doar să călătorească (ipoteză).
+- Titlul „Jaful ratat” nu se folosește fără confirmare în carte (p. 230–318).
+- Variante: (A) „Jaful perfect: Cum a rămas Rusia cu tezaurul României” (faptele din 1918, documentate); (B) focoasele din vagonul 13, 2011 (furt real din tren); de verificat finalul anchetei.
