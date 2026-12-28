@@ -1,0 +1,66 @@
+name: train (clip 3D, CPU)
+
+# Travelling pe lângă tren: bpy din pip (aceeași versiune ca local), 20 de joburi pe intervale consecutive -> renders:train/<nume>.mp4
+on:
+  workflow_dispatch:
+    inputs:
+      nume: {required: true, default: travelling_test}
+      cadre: {description: "numărul total de cadre", default: "660"}
+      usa: {description: "0 = închisă, .42 = deschisă", default: "0"}
+      loco: {description: "ea | da", default: ea}
+      res: {default: 960x540}
+      samples: {default: "16"}
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        slot: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - name: bpy
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 > /dev/null
+          pip install -q bpy==5.3.1 --extra-index-url https://download.blender.org/pypi/
+      - name: Cadre
+        env:
+          USA: ${{ inputs.usa }}
+          LOCO: ${{ inputs.loco }}
+          SB_RES: ${{ inputs.res }}
+          SB_SAMPLES: ${{ inputs.samples }}
+          TOTAL: ${{ inputs.cadre }}
+        run: |
+          export FR=$(python3 -c "import os;n=int(os.environ['TOTAL']);k=${{ matrix.slot }};print(f'{k*n//20+1}-{(k+1)*n//20}')") SB_OUT=/tmp/tr/f_
+          echo "$FR"; python3 blender/train/travelling.py > /tmp/log.txt 2>&1 || { tail -30 /tmp/log.txt; exit 1; }
+          grep "gata\|construit" /tmp/log.txt | tail -3; ls /tmp/tr | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cadre-${{ matrix.slot }}
+          path: /tmp/tr/*.jpg
+          retention-days: 3
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: renders}
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/art, merge-multiple: true}
+      - name: Lipire
+        env:
+          NUME: ${{ inputs.nume }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          ls /tmp/art | wc -l; mkdir -p train
+          ffmpeg -v error -y -framerate 30 -i /tmp/art/f_%04d.jpg -vf "scale=in_range=full:out_range=tv,format=yuv420p" -c:v libx264 -preset slow -crf 15 -movflags +faststart "train/$NUME.mp4"
+          ls -la train; git config user.name "github-actions[bot]"; git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add train && git commit -qm "train: $NUME" && (git push || (git pull --rebase && git push))

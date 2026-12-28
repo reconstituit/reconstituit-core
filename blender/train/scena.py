@@ -4,8 +4,10 @@ import numpy as np
 from mathutils import Vector,Matrix
 import kit
 from kit import *
-def scena(M,catenara=False):
-    sc=bpy.context.scene
+def scena(M,catenara=False,c0=0,c1=0):
+    """c0..c1 = intervalul pe x in care sta camera; detaliul se pune in jurul lui, mereu acelasi pentru aceeasi dala"""
+    sc=bpy.context.scene; c0,c1=min(c0,c1),max(c0,c1); T=20.
+    aproape=(c0-60,c1+20); departe=(c0-140,c1+40)
     # ---- calea ----
     s=Mesh()
     rail=simple('sina_lat',(.11,.055,.03),(.21,.115,.06),16,.92); top=simple('sina_sus',(.45,.44,.42),(.30,.27,.24),6,.25,1,.001,(.1,4,4)); rtop=simple('sina_ruginita',(.24,.12,.055),(.14,.07,.035),9,.85)
@@ -13,12 +15,11 @@ def scena(M,catenara=False):
     def track(y0,wood,tp):
         for q in (-1,1):
             y=y0+q*.7525
-            s.box(-260,120,y-.036,y+.036,-.045,0,tp,.008); s.box(-260,120,y-.0085,y+.0085,-.14,-.04,rail); s.box(-260,120,y-.07,y+.07,-.172,-.145,rail)
-        rnd=random.Random(int(y0*10))
-        for i in range(-300,120):
-            x=i*.6+rnd.uniform(-.02,.02); a=rnd.uniform(-.012,.012)
+            s.box(-750,120,y-.036,y+.036,-.045,0,tp,.008); s.box(-750,120,y-.0085,y+.0085,-.14,-.04,rail); s.box(-750,120,y-.07,y+.07,-.172,-.145,rail)
+        for i in range(int(departe[0]/.6),int((c1+60)/.6)):
+            rnd=random.Random(i*7+int(y0*10)); x=i*.6+rnd.uniform(-.02,.02); a=rnd.uniform(-.012,.012)
             s.box(x-.13,x+.13,y0-1.25,y0+1.25,-.36,-.172,slw if wood else slp,.02,Matrix.Rotation(a,4,'Z'),(x,y0,0))
-            if -30<x<30:
+            if aproape[0]<x<aproape[1]:
                 for q in (-1,1):
                     y=y0+q*.7525; s.box(x-.10,x+.10,y-.14,y+.14,-.172,-.158,fast)
                     for w in (-.10,.10): s.cyl((x,y+w,-.16),(x,y+w,-.11),.017,fast,6)
@@ -26,7 +27,7 @@ def scena(M,catenara=False):
     s.obj('cale')
     # ---- teren ----
     def ground():
-        xs=np.concatenate([np.linspace(-320,-61,90),np.linspace(-60,60,361),np.linspace(62,200,40)]); ys=np.concatenate([np.linspace(-160,-27,50),np.linspace(-26,-9,40),np.linspace(-8.8,5,110),np.linspace(5.3,60,60),np.linspace(63,260,50)])
+        xs=np.concatenate([np.linspace(-700,-345,60),np.arange(-340,60.1,.5),np.linspace(63,220,40)]); ys=np.concatenate([np.linspace(-160,-27,50),np.linspace(-26,-9,40),np.linspace(-8.8,5,110),np.linspace(5.3,60,60),np.linspace(63,260,50)])
         X,Y=np.meshgrid(xs,ys,indexing='ij'); rng=np.random.default_rng(2)
         n=sum(np.sin(X*f*.7+p)*np.cos(Y*f+q)/f for f,p,q in ((.35,1,2),(.9,3,.5),(2.1,.2,1.7),(4.3,2,4)))*.03
         d=np.minimum(np.abs(Y),np.abs(Y+4.75)+.25); bal=np.clip((3.0-d)/1.2,0,1); Z=-.62+bal*.36+n*(.5+.5*(1-bal))
@@ -38,9 +39,15 @@ def scena(M,catenara=False):
     soil=simple('pamant',(.19,.145,.095),(.31,.25,.165),3,.96,0,.03); grav=simple('piatra',(.17,.15,.13),(.26,.235,.205),30,.95,0,.03)
     g.data.materials.append(soil); g.data.materials.append(grav)
     db=np.minimum(np.abs(yc),np.abs(yc+4.75)+.25); g.data.polygons.foreach_set('material_index',(db<2.7).astype(int)); g.data.polygons.foreach_set('use_smooth',[True]*len(F))
-    def sub(name,mask):
-        me=D.meshes.new(name); idx=np.nonzero(mask)[0]; me.from_pydata(V.tolist(),[],[F[i] for i in idx]); o=D.objects.new(name,me); sc.collection.objects.link(o)
-        nn=simple(name+'_m',(.2,.17,.12),(.3,.25,.17),5,.95); me.materials.append(nn); o.location.z=-.004; return o
+    F_=np.array(F); V_=V
+    def tiles(name,mask,coll,dens,seed,*a,zona=None):
+        z0,z1=zona or aproape
+        for k in range(math.floor(z0/T),math.floor(z1/T)+1):
+            q=np.nonzero(mask&(xc>=k*T)&(xc<(k+1)*T))[0]
+            if len(q)==0: continue
+            f=F_[q]; u,inv=np.unique(f,return_inverse=True); me=D.meshes.new(name); me.from_pydata(V_[u].tolist(),[],inv.reshape(f.shape).tolist()); o=D.objects.new(f'{name}{k}',me); sc.collection.objects.link(o); me.materials.append(solm); o.location.z=-.004
+            scatter(f'{name}{k}',o,coll,dens,seed+(k+40)*101,*a)
+    solm=simple('sol_dale',(.2,.17,.12),(.3,.25,.17),5,.95)
     xc=np.array([V[f[0],0] for f in F])
     # pietre
     def rock(seed,col,col2):
@@ -49,11 +56,11 @@ def scena(M,catenara=False):
         for v in bm.verts: v.co.z*=.72
         me=D.meshes.new('piatra'); bm.to_mesh(me); bm.free(); me.materials.append(simple(f'p{seed}',col,col2,40,.93,0,.004)); return D.objects.new('piatra',me)
     rocks=hidden('pietre',[rock(i,*c) for i,c in enumerate([((.30,.27,.235),(.20,.175,.15)),((.36,.33,.29),(.24,.21,.18)),((.26,.205,.155),(.17,.125,.09)),((.19,.175,.16),(.12,.108,.10)),((.33,.29,.24),(.21,.17,.13))])])
-    near=(xc>-22)&(xc<22)
-    scatter('balast',sub('b1',(db<2.35)&near&(yc>-7.6)&(yc<3)),rocks,900,1,.55,1.25,3.1)
-    scatter('balast_rar',sub('b2',(db>=2.35)&(db<3.2)&near&(yc>-9)),rocks,130,2,.4,1.0,3.1)
-    bf=(xc<=-22)&(xc>-95)&(yc>-7.6)&(yc<3)
-    scatter('balast_dep',sub('b3',(db<2.5)&bf),rocks,170,3,1.3,2.4,3.1)
+    near=np.ones(len(xc),bool); far=near
+    tiles('balast',(db<2.35)&near&(yc>-7.6)&(yc<3),rocks,900,1,.55,1.25,3.1)
+    tiles('balast_rar',(db>=2.35)&(db<3.2)&near&(yc>-9),rocks,130,2,.4,1.0,3.1)
+    bf=(yc>-7.6)&(yc<3)
+    tiles('balast_dep',(db<2.5)&bf,rocks,170,3,1.3,2.4,3.1,zona=(departe[0],aproape[0]-T))
     # iarba
     def tuft(seed,h,n,cols,seedhead=False,spread=.07):
         r=random.Random(seed); s=Mesh()
@@ -75,15 +82,14 @@ def scena(M,catenara=False):
     DRY=[(.44,.34,.155),(.36,.27,.12),(.50,.41,.22)]; GR=[(.115,.155,.04),(.17,.19,.06),(.36,.29,.12)]
     tall=hidden('iarba_inalta',[tuft(i,.75,46,DRY+[GR[1]],True,.10) for i in range(4)]+[tuft(9,.5,50,GR,False,.10)])
     low=hidden('iarba_joasa',[tuft(20+i,.22,34,(DRY if i%2 else GR),False,.05) for i in range(4)])
-    far=(xc>-150)&(xc<60)
-    scatter('inalta1',sub('i1',(yc>3.2)&(yc<16)&far),tall,9,5,.7,1.35,.12)
-    scatter('inalta2',sub('i2',(yc>=16)&(yc<60)&far),tall,2.6,6,1.0,1.8,.12)
-    scatter('inalta3',sub('i3',(yc<-7.7)&(yc>-9.5)&near),tall,2.0,7,.45,.9,.12)
-    scatter('inalta4',sub('i7',(yc<-9.5)&(yc>-60)&(xc>-150)&(xc<40)),tall,2.2,12,.9,1.7,.12)
-    scatter('margini',sub('i8',(xc<=-22)&(xc>-150)&(yc>-9.5)&(yc<3.2)&(db>2.2)),tall,1.6,13,.5,1.0,.12)
-    scatter('joasa1',sub('i4',(db>2.1)&(yc>-11)&(yc<4)&near),low,11,8,.6,1.4,.2)
-    scatter('joasa2',sub('i5',(np.abs(yc+4.75)<1.7)&near),low,3.0,9,.6,1.5,.2)
-    scatter('joasa3',sub('i6',(np.abs(yc)<1.7)&near),low,.8,10,.5,1.0,.2)
+    tiles('inalta1',(yc>3.2)&(yc<16)&far,tall,9,5,.7,1.35,.12,zona=departe)
+    tiles('inalta2',(yc>=16)&(yc<60)&far,tall,2.6,6,1.0,1.8,.12,zona=departe)
+    tiles('inalta3',(yc<-7.7)&(yc>-9.5)&near,tall,2.0,7,.45,.9,.12,zona=departe)
+    tiles('inalta4',(yc<-9.5)&(yc>-60),tall,2.2,12,.9,1.7,.12,zona=departe)
+    tiles('margini',(yc>-9.5)&(yc<3.2)&(db>2.2),tall,1.6,13,.5,1.0,.12,zona=departe)
+    tiles('joasa1',(db>2.1)&(yc>-11)&(yc<4)&near,low,11,8,.6,1.4,.2)
+    tiles('joasa2',(np.abs(yc+4.75)<1.7)&near,low,3.0,9,.6,1.5,.2)
+    tiles('joasa3',(np.abs(yc)<1.7)&near,low,.8,10,.5,1.0,.2)
     # copaci in zare: volum din frunze
     def tree(seed):
         r=random.Random(seed); s=Mesh(); lf=[tuftmat((.085,.125,.04)),tuftmat((.12,.155,.05))]; bk=simple(f'scoarta{seed}',(.13,.10,.075),(.07,.055,.04),12,.95)
@@ -95,22 +101,25 @@ def scena(M,catenara=False):
             u=Vector((r.gauss(0,1),r.gauss(0,1),r.gauss(0,1))).normalized(); w=u.orthogonal().normalized(); k=r.uniform(.07,.14)
             f=s.bm.faces.new([s.bm.verts.new(p+u*k),s.bm.verts.new(p+w*k*.6),s.bm.verts.new(p-u*k),s.bm.verts.new(p-w*k*.6)]); f.material_index=s.mi(r.choice(lf))
         return s.obj(f'copac{seed}')
-    T=[tree(i) for i in range(4)]; r=random.Random(8); hidden('copaci_src',T)
+    T_=[tree(i) for i in range(4)]; r=random.Random(8); hidden('copaci_src',T_)
     for i in range(75):
-        o=D.objects.new('copac',T[i%4].data); sc.collection.objects.link(o); y=r.uniform(38,88); o.location=(r.uniform(-1,1)*(y*1.1+18),y,-.7); o.rotation_euler=(0,0,r.uniform(0,6.28)); q=r.uniform(.7,1.25); o.scale=(q,q,q)
+        o=D.objects.new('copac',T_[i%4].data); sc.collection.objects.link(o); y=r.uniform(38,88); o.location=(r.uniform(-1,1)*(y*1.1+18),y,-.7); o.rotation_euler=(0,0,r.uniform(0,6.28)); q=r.uniform(.7,1.25); o.scale=(q,q,q)
     for i in range(130):
-        o=D.objects.new('copac',T[i%4].data); sc.collection.objects.link(o)
+        o=D.objects.new('copac',T_[i%4].data); sc.collection.objects.link(o)
         if i<70: o.location=(r.uniform(-250,-50),-r.uniform(24,70),-.7)
         else: o.location=(r.uniform(-310,-120),r.uniform(14,90),-.7)
         q=r.uniform(.7,1.3); o.scale=(q,q,q); o.rotation_euler=(0,0,r.uniform(0,6.28))
+    for i in range(260):
+        o=D.objects.new('copac',T_[i%4].data); sc.collection.objects.link(o); y=r.uniform(26,100)*(1 if i%3 else -1.1); o.location=(r.uniform(-690,-70),y,-.7); q=r.uniform(.7,1.3); o.scale=(q,q,q); o.rotation_euler=(0,0,r.uniform(0,6.28))
     # stalpi de lemn cu lampa si fire de telegraf
     if catenara: fire(M)
     s=Mesh(); bk=simple('stalp_lemn',(.20,.155,.11),(.115,.09,.065),9,.95,0,.006,(8,8,.6))
-    for x in (-120,-98.5,-77,-55.5,-34,-12.5,9,31):
+    PX=[31-21.5*k for k in range(24)][::-1]
+    for x in PX:
         s.cyl((x,9,-.7),(x+.05,9,7.6),.12,bk,14,.085); s.box(x-.6,x+.7,8.94,9.06,7.05,7.17,bk,.01)
         for d in (-.5,-.2,.3,.6): s.cyl((x+d,9,7.17),(x+d,9,7.30),.03,M['white'],10)
         s.cyl((x,9,6.5),(x-.1,7.9,6.75),.025,M['steel'],8); s.cyl((x-.1,7.9,6.78),(x-.1,7.9,6.6),.04,M['steel'],14,.20)
-    for a,b in ((-120,-98.5),(-98.5,-77),(-77,-55.5),(-55.5,-34),(-34,-12.5),(-12.5,9),(9,31)):
+    for a,b in zip(PX,PX[1:]):
         for d in (-.5,-.2,.3,.6):
             P=[(a+d+(b-a)*t/12,9,7.30-.55*4*(t/12)*(1-t/12)) for t in range(13)]; s.tube(P,.006,M['steel'],5)
     s.obj('stalpi')
@@ -123,13 +132,13 @@ def scena(M,catenara=False):
         if hasattr(sky,k): setattr(sky,k,v)
     bg=t.nodes['Background']; t.links.new(sky.outputs[0],bg.inputs[0]); bg.inputs[1].default_value=float(os.environ.get('SKY','.10'))
     v=D.materials.new('aer'); v.use_nodes=True; vt=v.node_tree; vt.nodes.clear(); vo=vt.nodes.new('ShaderNodeOutputMaterial'); vs=vt.nodes.new('ShaderNodeVolumeScatter'); vs.inputs['Color'].default_value=(1,.93,.82,1); vs.inputs['Density'].default_value=float(os.environ.get('HAZE','.0009')); vs.inputs['Anisotropy'].default_value=.55; vt.links.new(vs.outputs[0],vo.inputs[1])
-    h=Mesh(); h.box(-330,210,-165,265,-3,45,v); h.obj('aer')
+    h=Mesh(); h.box(-760,225,-165,265,-3,45,v); h.obj('aer')
     sc.view_settings.view_transform='AgX'; sc.view_settings.look='AgX - Medium High Contrast'; sc.view_settings.exposure=float(os.environ.get('EXP','0'))
 
 def fire(M):
     """catenara: stalpi de beton la 48 m, consola, fir purtator, fir de contact la 5,5 m"""
     s=Mesh(); bt=simple('stalp_beton',(.42,.40,.36),(.28,.265,.235),5,.92,0,.006,(3,3,.4)); st=M['steel']; iz=simple('izolator',(.10,.035,.02),(.16,.06,.035),30,.3)
-    X=[-9+i*48 for i in range(-5,3)]
+    X=[-9+i*48 for i in range(-13,3)]
     for x in X:
         s.cyl((x,3.3,-.8),(x,3.3,8.2),.17,bt,20,.125)
         s.tube([(x,3.15,5.75),(x,1.9,6.35),(x,0,6.95)],.028,st,10); s.tube([(x,3.15,7.0),(x,0,6.95)],.022,st,8); s.tube([(x,1.9,6.35),(x,1.2,5.72),(x,-.2,5.62)],.018,st,8)
@@ -142,12 +151,14 @@ def fire(M):
         s.cyl((a,-.18 if int(a)%2 else .18,5.5),(b,.18 if int(a)%2 else -.18,5.5),.0075,st,6)
     s.obj('catenara')
 
-def randeaza(cams):
+def setari():
     sc=bpy.context.scene; R=os.environ.get('SB_RES','1280x720').split('x'); sc.render.resolution_x,sc.render.resolution_y=map(int,R)
     sc.render.engine='CYCLES'; c=sc.cycles; c.device='CPU'; c.samples=int(os.environ.get('SB_SAMPLES','64')); c.use_adaptive_sampling=True; c.adaptive_threshold=.03; c.use_denoising=True; c.max_bounces=5; c.diffuse_bounces=3; c.transparent_max_bounces=12
+    sc.render.image_settings.file_format='JPEG'; sc.render.image_settings.quality=94; sc.frame_end=1; sc.render.use_persistent_data=True
+def randeaza(cams):
+    setari(); sc=bpy.context.scene
     def cam(name):
         p,q,f=cams[name]; cd=D.cameras.new(name); o=D.objects.new(name,cd); sc.collection.objects.link(o); o.location=p; o.rotation_euler=(Vector(q)-Vector(p)).to_track_quat('-Z','Y').to_euler(); cd.lens=f; cd.dof.use_dof=True; cd.dof.focus_distance=(Vector(q)-Vector(p)).length; cd.dof.aperture_fstop=8; return o
-    sc.render.image_settings.file_format='JPEG'; sc.render.image_settings.quality=94; sc.frame_end=1; sc.render.use_persistent_data=True
     out=os.environ.get('SB_OUT','/tmp/vag_')
     for n in os.environ.get('CAMS','larg').split(','):
         sc.camera=cam(n); sc.render.filepath=out+n; bpy.ops.render.render(write_still=True)

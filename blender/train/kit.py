@@ -4,6 +4,7 @@ from mathutils import Vector, Matrix
 D=bpy.data
 def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True)
+_BEV={}
 class Mesh:
     """adună piese pe materiale, apoi face un singur obiect"""
     def __init__(s): s.bm=bmesh.new(); s.mats=[]
@@ -14,21 +15,27 @@ class Mesh:
         i=s.mi(m)
         for f in faces: f.material_index=i; f.smooth=smooth
     def box(s,x0,x1,y0,y1,z0,z1,m,bev=0,rot=None,piv=None):
-        r=bmesh.ops.create_cube(s.bm,size=1); vs=r['verts']
-        for v in vs: v.co=Vector((x0+(v.co.x+.5)*(x1-x0),y0+(v.co.y+.5)*(y1-y0),z0+(v.co.z+.5)*(z1-z0)))
-        fs={f for v in vs for f in v.link_faces}
-        s._tag(fs,m)
-        if bev:
-            es={e for f in fs for e in f.edges}
-            q=bmesh.ops.bevel(s.bm,geom=list(es),offset=bev,segments=2,affect='EDGES',profile=.6)
-            s._tag(q['faces'],m); vs=list({v for f in q['faces'] for v in f.verts}|{v for v in vs if v.is_valid})
-        if rot: bmesh.ops.transform(s.bm,matrix=Matrix.Translation(piv)@rot@Matrix.Translation(-Vector(piv)),verts=[v for v in vs if v.is_valid])
+        dx,dy,dz=x1-x0,y1-y0,z1-z0; bev=min(bev,min(dx,dy,dz)*.49)
+        if bev>0:
+            k=(round(dx,5),round(dy,5),round(dz,5),round(bev,5)); 
+            if k not in _BEV:
+                b=bmesh.new(); r=bmesh.ops.create_cube(b,size=1)
+                for v in b.verts: v.co=Vector((v.co.x*dx,v.co.y*dy,v.co.z*dz))
+                bmesh.ops.bevel(b,geom=list(b.edges),offset=bev,segments=2,affect='EDGES',profile=.6); b.verts.index_update()
+                _BEV[k]=([v.co.copy() for v in b.verts],[[v.index for v in f.verts] for f in b.faces]); b.free()
+            vs,fs=_BEV[k]
+        else:
+            vs=[Vector((a*dx/2,b*dy/2,c*dz/2)) for a in (-1,1) for b in (-1,1) for c in (-1,1)]; fs=[(0,1,3,2),(4,6,7,5),(0,4,5,1),(2,3,7,6),(0,2,6,4),(1,5,7,3)]
+        c=Vector(((x0+x1)/2,(y0+y1)/2,(z0+z1)/2)); vs=[v+c for v in vs]
+        if rot: P=Vector(piv); vs=[rot@(v-P)+P for v in vs]
+        W=[s.bm.verts.new(v) for v in vs]; i=s.mi(m)
+        for f in fs: q=s.bm.faces.new([W[k] for k in f]); q.material_index=i
     def cyl(s,a,b,r,m,n=20,r2=None,caps=True):
-        a,b=Vector(a),Vector(b);d=b-a
-        q=bmesh.ops.create_cone(s.bm,cap_ends=caps,segments=n,radius1=r,radius2=r if r2 is None else r2,depth=d.length)
-        bmesh.ops.transform(s.bm,matrix=Matrix.Translation((a+b)/2)@d.to_track_quat('Z','Y').to_matrix().to_4x4(),verts=q['verts'])
-        fs={f for v in q['verts'] for f in v.link_faces}; i=s.mi(m)
-        for f in fs: f.material_index=i; f.smooth=len(f.verts)==4
+        a,b=Vector(a),Vector(b);d=(b-a).normalized(); u=d.orthogonal().normalized(); w=d.cross(u); r2=r if r2 is None else r2; i=s.mi(m)
+        C=[u*math.cos(2*math.pi*k/n)+w*math.sin(2*math.pi*k/n) for k in range(n)]; A=[s.bm.verts.new(a+c*r) for c in C]; B=[s.bm.verts.new(b+c*r2) for c in C]
+        for k in range(n): f=s.bm.faces.new((A[k],A[(k+1)%n],B[(k+1)%n],B[k])); f.material_index=i; f.smooth=True
+        if caps: 
+            for q in (A[::-1],B): f=s.bm.faces.new(q); f.material_index=i
     def tube(s,pts,r,m,n=8):
         for a,b in zip(pts,pts[1:]): s.cyl(a,b,r,m,n)
     def torus(s,c,R,r,m,axis='Y',n=32,k=8):
@@ -76,13 +83,15 @@ class NT:
         s.m=D.materials.new(name); s.m.use_nodes=True; s.t=s.m.node_tree; s.t.nodes.clear()
         s.out=s.n('ShaderNodeOutputMaterial'); s.b=s.n('ShaderNodeBsdfPrincipled'); s.l(s.b.outputs[0],s.out.inputs[0])
         s.co=s.n('ShaderNodeTexCoord').outputs['Object']
+        oi=s.n('ShaderNodeObjectInfo'); s.rnd=oi.outputs['Random']; cx=s.n('ShaderNodeCombineXYZ'); s.l(s.math('MULTIPLY',s.rnd,57.),cx.inputs[0]); s.l(s.math('MULTIPLY',s.rnd,31.),cx.inputs[1])
+        va=s.n('ShaderNodeVectorMath',operation='ADD'); s.l(s.co,va.inputs[0]); s.l(cx.outputs[0],va.inputs[1]); s.cr=va.outputs[0]
     def n(s,t,**k):
         x=s.t.nodes.new(t)
         for a,v in k.items(): setattr(x,a,v)
         return x
     def l(s,a,b): s.t.links.new(a,b)
     def noise(s,scale,detail=6,rough=.6,stretch=None,off=0):
-        c=s.co
+        c=s.cr
         if stretch or off:
             mp=s.n('ShaderNodeMapping'); s.l(c,mp.inputs[0]); mp.inputs['Location'].default_value=(off,off*.7,off*.3)
             if stretch: mp.inputs['Scale'].default_value=stretch
@@ -121,7 +130,7 @@ class NT:
 RUST=(.15,.055,.022); RUST2=(.20,.10,.05)
 def paint(name,base,dirt=(.085,.07,.05),rust=.5,low=(1.1,1.9),seams=0,dust=.35,off=0):
     t=NT(name); z=t.z()
-    c=t.mix(t.ramp(t.noise(.7,4,off=off),.35,.7),base,tuple(x*.78 for x in base))
+    c=t.mix(t.ramp(t.noise(.7,4,off=off),.35,.7),base,tuple(x*.78 for x in base)); c=t.mix(t.math('MULTIPLY',t.rnd,.30),c,dirt)
     st=t.ramp(t.noise(5,8,.65,(3.2,3.2,.16),off+3),.5,.78)
     c=t.mix(t.math('MULTIPLY',st,.8),c,dirt); fst=t.ramp(t.noise(11,8,.7,(3,3,.09),off+13),.55,.74); c=t.mix(t.math('MULTIPLY',fst,.5),c,tuple(x*.8 for x in dirt)); rs=t.math('MULTIPLY',t.ramp(t.noise(8,8,.7,(3,3,.11),off+17),.62,.76),rust); c=t.mix(rs,c,RUST2)
     lo=t.math('MULTIPLY',t.ramp(z,low[1],low[0]),t.ramp(t.noise(3.5,8,off=off+9),.25,.65))
