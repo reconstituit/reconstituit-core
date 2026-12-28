@@ -8,6 +8,7 @@ on:
       cadre: {description: "numărul total de cadre", default: "660"}
       usa: {description: "0 = închisă, .42 = deschisă", default: "0"}
       loco: {description: "ea | da", default: ea}
+      noapte: {description: "1 = noapte (triaj), gol = zi", default: ""}
       res: {default: 960x540}
       samples: {default: "16"}
 
@@ -33,6 +34,8 @@ jobs:
       - name: Cadre
         env:
           USA: ${{ inputs.usa }}
+          NOAPTE: ${{ inputs.noapte }}
+          HAZE: ${{ inputs.noapte && '.0022' || '.0009' }}
           LOCO: ${{ inputs.loco }}
           SB_RES: ${{ inputs.res }}
           SB_SAMPLES: ${{ inputs.samples }}

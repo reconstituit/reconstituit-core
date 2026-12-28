@@ -114,6 +114,7 @@ def scena(M,catenara=False,c0=0,c1=0):
     # stalpi de lemn cu lampa si fire de telegraf
     if catenara: fire(M)
     s=Mesh(); bk=simple('stalp_lemn',(.20,.155,.11),(.115,.09,.065),9,.95,0,.006,(8,8,.6))
+    em=D.materials.new('bec_em'); em.use_nodes=True; em.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value=(1,.62,.28,1); em.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value=25
     PX=[31-21.5*k for k in range(24)][::-1]
     for x in PX:
         s.cyl((x,9,-.7),(x+.05,9,7.6),.12,bk,14,.085); s.box(x-.6,x+.7,8.94,9.06,7.05,7.17,bk,.01)
@@ -131,6 +132,14 @@ def scena(M,catenara=False,c0=0,c1=0):
     for k,v in (('dust_density',4.0),('aerosol_density',4.0),('air_density',1.2),('altitude',20)):
         if hasattr(sky,k): setattr(sky,k,v)
     bg=t.nodes['Background']; t.links.new(sky.outputs[0],bg.inputs[0]); bg.inputs[1].default_value=float(os.environ.get('SKY','.10'))
+    if os.environ.get('NOAPTE'):   # doua noaptea: luna dinspre camera, becuri calde pe stalpi, cer aproape negru
+        t.links.remove(bg.inputs[0].links[0]); bg.inputs[0].default_value=(.020,.034,.070,1); bg.inputs[1].default_value=float(os.environ.get('CER_N','.9'))
+        l=D.lights.new('luna','SUN'); l.energy=float(os.environ.get('LUNA','1.9')); l.color=(.60,.72,1); l.angle=.02; o=D.objects.new('luna',l); sc.collection.objects.link(o); o.rotation_euler=Vector((-.45,.72,-.62)).to_track_quat('-Z','Y').to_euler()
+        for i,x in enumerate(PX):
+            if departe[0]<x<c1+45 and i%2==0:
+                l=D.lights.new('bec_stalp','SPOT'); l.energy=1500; l.color=(1,.63,.30); l.spot_size=2.5; l.spot_blend=.6; l.shadow_soft_size=.08; o=D.objects.new('bec_stalp',l); sc.collection.objects.link(o); o.location=(x-.1,7.9,6.55); o.rotation_euler=(-.12,0,0)
+                l=D.lights.new('far_triaj','SPOT'); l.energy=5200; l.color=(1,.66,.34); l.spot_size=1.9; l.spot_blend=.8; l.shadow_soft_size=.15; o=D.objects.new('far_triaj',l); sc.collection.objects.link(o); o.location=(x+10,-13,9.5); o.rotation_euler=(Vector((x+10,0,1.6))-o.location).to_track_quat('-Z','Y').to_euler()   # proiectoarele triajului, din spatele camerei
+                q=Mesh(); q.cyl((x-.1,7.9,6.61),(x-.1,7.9,6.55),.10,em,16); q.obj('bec_vizibil')
     v=D.materials.new('aer'); v.use_nodes=True; vt=v.node_tree; vt.nodes.clear(); vo=vt.nodes.new('ShaderNodeOutputMaterial'); vs=vt.nodes.new('ShaderNodeVolumeScatter'); vs.inputs['Color'].default_value=(1,.93,.82,1); vs.inputs['Density'].default_value=float(os.environ.get('HAZE','.0009')); vs.inputs['Anisotropy'].default_value=.55; vt.links.new(vs.outputs[0],vo.inputs[1])
     h=Mesh(); h.box(-760,225,-165,265,-3,45,v); h.obj('aer')
     sc.view_settings.view_transform='AgX'; sc.view_settings.look='AgX - Medium High Contrast'; sc.view_settings.exposure=float(os.environ.get('EXP','0'))

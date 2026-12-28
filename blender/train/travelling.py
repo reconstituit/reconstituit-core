@@ -37,7 +37,7 @@ if __name__=='__main__':
     xs=[cadru(f)[0].x for f in FR]
     for i,(k,x) in enumerate(zip(TREN,pos)):
         n=f'v{i+1}'
-        if k=='A': o,_=W.acoperit(M,n,usa=1.95,lumina=90)
+        if k=='A': o,_=W.acoperit(M,n,usa=float(os.environ.get('JUSA','.34')),lumina=float(os.environ.get('JLUM','160')))   # ochiul de lumina: jandarmii sunt inauntru, usa doar intredeschisa
         elif k=='13': o,_=W.wagon(M,n,opened=USA,cargo=USA>0)
         elif k in base: o=W.copie(base[k],n)
         else: o={'H':lambda:W.wagon(M,n)[0],'A2':lambda:W.acoperit(M,n)[0],'Cn':lambda:W.cisterna(M,n)[0],'Cg':lambda:W.cisterna(M,n,'cist_g')[0],'G':lambda:W.gondola(M,n)[0]}[k](); base[k]=o
