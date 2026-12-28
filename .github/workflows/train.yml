@@ -15,6 +15,8 @@ on:
 permissions:
   contents: write
 
+concurrency: {group: train, cancel-in-progress: false}   # un singur clip odată; 17 joburi, 3 rămân libere pentru voce și montaj
+
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -22,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        slot: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+        slot: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -41,7 +43,7 @@ jobs:
           SB_SAMPLES: ${{ inputs.samples }}
           TOTAL: ${{ inputs.cadre }}
         run: |
-          export FR=$(python3 -c "import os;n=int(os.environ['TOTAL']);k=${{ matrix.slot }};print(f'{k*n//20+1}-{(k+1)*n//20}')") SB_OUT=/tmp/tr/f_
+          export FR=$(python3 -c "import os;n=int(os.environ['TOTAL']);k=${{ matrix.slot }};print(f'{k*n//17+1}-{(k+1)*n//17}')") SB_OUT=/tmp/tr/f_
           echo "$FR"; python3 blender/train/travelling.py > /tmp/log.txt 2>&1 || { tail -30 /tmp/log.txt; exit 1; }
           grep "gata\|construit" /tmp/log.txt | tail -3; ls /tmp/tr | wc -l
       - uses: actions/upload-artifact@v4
