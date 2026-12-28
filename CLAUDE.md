@@ -21,7 +21,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 ## 3. Reguli
 1. Fiecare afirmație are sursă; surse primare întâi (documente, rapoarte tehnice, dosare). Fără vinovăție afirmată fără condamnare; fără speculații prezentate ca fapte.
 2. Victime reale: respect, fără imagini șocante, fără nume de persoane private fără motiv.
-3. Scenele refăcute poartă eticheta „Reconstituire”. Conținutul realist făcut cu AI sau 3D se declară la upload.
+3. **Niciun text pe ecran de tipul „generat cu AI”, „Reconstituire”, „Dialog reconstituit” sau similar, și nimic de genul ăsta în descrieri** (proprietarul, 28 dec 2026, 18:48; de la ep. 002, înlocuiește regula veche cu eticheta). Rămân: declarația din Studio la upload („AI use” = Yes, adevărată) și sursa scrisă pe materialul real de arhivă (regula 11). Fiindcă eticheta dispare, dialogul inventat conține doar ce susțin sursele, iar scenele refăcute nu imită filmări reale (fără timestamp de cameră, siglă TV sau „imagini de la fața locului”).
 4. Doar modele, sunete, fonturi, imagini și hărți cu licență pentru uz comercial; sursa și licența se notează. Fără voci sau fețe clonate de persoane reale.
 5. Nimic care costă bani sau cotă fără acordul proprietarului. Randarea se face pe CPU, în GitHub Actions.
 6. Task-urile lungi (inclusiv randările de probă de câteva minute) rulează în fundal: se pornesc, se răspunde imediat, chatul nu rămâne blocat.
@@ -81,6 +81,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-28 | **Primul Reel PUBLIC (~14:53, publicat de proprietar):** „cumpărătorul” (1:16), https://www.instagram.com/reconstituit.ro/reel/Dhfi3vQucjP/; același fișier și aceeași copertă ca pe TikTok, textul în `reconstituit-ep001/episodes/publish/001-shorts.md`. Pe pagina web a Reelului nu se vede nicio etichetă AI. De urmărit: avertismentul Instagram că postarea nu e recomandată |
 | 2026-12-28 | **Ep. 002 ales (proprietarul, 17:43): trenul cu tezaurul României, atacat în drum spre Moscova (1917)**, cu accent pe jaf; țintă: publicul videoului nesom despre hoții de trenuri. Fapte și structura v1: `research/ep002-trenul-tezaurului.md`. Atenție: aurul (~91 t) era în primul tren, nu în cel atacat → titlul propus spune „tezaurul”. **Corectură 18:05: motivul „jafului” nu e dovedit în jurnalul lui Lapedatu; titlul „Jaful ratat” nu se folosește fără confirmare. În discuție: tezaurul cu jaful din 1918 sau focoasele din vagonul 13 (2011)** |
 | 2026-12-28 | **Standard nou de la ep. 002 (proprietarul, 18:47): cele 10 puncte din `docs/adr/006-standard-ep002.md` sunt obligatorii** (grafica și scenariul depășesc cu mult ep. 001). Subiect în discuție: „Jaful din vagonul 13” (focoasele, 2011), fapte: `research/focoase-vagon13-fapte.md`; durata propusă 9–10 min. **Producția nu e pornită: „deocamdată doar vorbim” (18:44)** |
+| 2026-12-28 | **Fără etichete pe ecran (proprietarul, 18:48):** nici „generat cu AI”, nici „Reconstituire”, nici altele similare, de la ep. 002. Vezi regula 3. Ep. 001 rămâne cum e publicat |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
