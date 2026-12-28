@@ -7,11 +7,12 @@ on:
       clipuri: {description: "nume:cadre, separate prin spațiu", default: ""}
       fixe: {description: "nume, separate prin spațiu", default: ""}
       samples: {default: "28"}
+      par: {description: "joburi deodată", default: "2"}
 
 permissions:
   contents: write
 
-concurrency: {group: train, cancel-in-progress: false}
+concurrency: {group: planuri, cancel-in-progress: false}
 
 jobs:
   render:
@@ -19,6 +20,7 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
+      max-parallel: ${{ fromJSON(inputs.par) }}
       matrix:
         slot: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]
     steps:
