@@ -1,0 +1,60 @@
+name: planuri (3D scurt, CPU)
+
+# planuri="r_cade:162 r_gara:162" (clipuri, 17 joburi) sau cadre="r_titlu r_lazi" (fixe) -> renders:train/
+on:
+  workflow_dispatch:
+    inputs:
+      clipuri: {description: "nume:cadre, separate prin spațiu", default: ""}
+      fixe: {description: "nume, separate prin spațiu", default: ""}
+      samples: {default: "28"}
+
+permissions:
+  contents: write
+
+concurrency: {group: train, cancel-in-progress: false}
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        slot: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - name: bpy
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 > /dev/null
+          pip install -q bpy==5.3.1 --extra-index-url https://download.blender.org/pypi/
+      - name: Cadre
+        env: {CL: "${{ inputs.clipuri }}", FX: "${{ inputs.fixe }}", SMP: "${{ inputs.samples }}", K: "${{ matrix.slot }}"}
+        run: |
+          export SB_OUT=/tmp/tr/
+          k=0; for f in $FX; do if [ $((k%17)) = $K ]; then PLAN=$f FR=1 SB_RES=2560x1440 SB_SAMPLES=110 python3 blender/train/planuri.py > /tmp/log.txt 2>&1 || { tail -30 /tmp/log.txt; exit 1; }; mv /tmp/tr/${f}_0001.jpg /tmp/tr/FIX_$f.jpg; fi; k=$((k+1)); done
+          for c in $CL; do p=${c%%:*}; n=${c##*:}; PLAN=$p FR=$((K*n/17+1))-$(((K+1)*n/17)) SB_RES=1920x1080 SB_SAMPLES=$SMP python3 blender/train/planuri.py > /tmp/log.txt 2>&1 || { tail -30 /tmp/log.txt; exit 1; }; echo "$p"; tail -1 /tmp/log.txt; done
+          ls /tmp/tr | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cadre-${{ matrix.slot }}
+          path: /tmp/tr/*.jpg
+          retention-days: 3
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: renders}
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/art, merge-multiple: true}
+      - name: Lipire
+        env: {CL: "${{ inputs.clipuri }}"}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          mkdir -p train; for f in /tmp/art/FIX_*.jpg; do [ -f "$f" ] && cp "$f" train/$(basename "$f" | sed s/FIX_//); done
+          for c in $CL; do p=${c%%:*}; ffmpeg -v error -y -framerate 30 -i /tmp/art/${p}_%04d.jpg -vf "scale=in_range=full:out_range=tv,format=yuv420p" -c:v libx264 -preset slow -crf 14 -movflags +faststart train/$p.mp4; done
+          ls -la train; git config user.name "github-actions[bot]"; git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add train && git commit -qm "train: planuri" && (git push || (git pull --rebase && git push))

@@ -67,7 +67,8 @@ def wall(M,side,half,letters='',sigiliu='intact'):
     # sigiliul: sarma trecuta prin incuietoare + discul de plumb. rupt = sarma desfacuta, atarna
     s.cyl((xm,sg*1.54,1.70),(xm,sg*1.602,1.70),.0065,M['steel'],10); s.cyl((xm,sg*1.600,1.70),(xm,sg*1.607,1.70),.012,M['steel'],12)
     if sigiliu=='rupt':
-        s.tube([(xm+.02,sg*1.55,1.70),(xm+.035,sg*1.575,1.64),(xm+.028,sg*1.58,1.55),(xm+.055,sg*1.575,1.49)],.0024,M['sigiliu'],6); s.cyl((xm+.055,sg*1.566,1.475),(xm+.055,sg*1.582,1.475),.018,M['sigiliu'],20)
+        Q=[Vector(q) for q in ((xm+.012,sg*1.585,1.722),(xm+.02,sg*1.55,1.70),(xm+.036,sg*1.574,1.64),(xm+.027,sg*1.58,1.56),(xm+.055,sg*1.575,1.49),(xm+.075,sg*1.57,1.44))]
+        s.tube([.5*(2*b+(c-a)*t+(2*a-5*b+4*c-d)*t*t+(3*b-a-3*c+d)*t**3) for a,b,c,d in zip(Q,Q[1:],Q[2:],Q[3:]) for t in [k/12 for k in range(13)]],.0021,M['sigiliu'],8); s.cyl((xm+.055,sg*1.566,1.475),(xm+.055,sg*1.582,1.475),.018,M['sigiliu'],20)
     else:
         P=[(xm+.026*math.sin(a),sg*1.578,1.656+.053*math.cos(a)) for a in [k*math.pi/8 for k in range(17)]]; s.tube(P,.0024,M['sigiliu'],6); s.cyl((xm,sg*1.566,1.594),(xm,sg*1.584,1.594),.021,M['sigiliu'],24); s.torus((xm,sg*1.584,1.594),.015,.0016,M['sigiliu'],'Y',20,5)
     o=s.obj(f'perete_{side}_{half}')
@@ -167,7 +168,7 @@ def wagon(M,name='vagon',opened=0,letters=True,cargo=False,sigiliu=None):
     T=[('C',1),('F',2),('R',3),('M',5),('A',6),('R',7),('F',8),('A',9)]; L={(-1,1):T,(-1,-1):[],(1,-1):[(a,9-b) for a,b in T],(1,1):[]}
     W={}
     for sd in (-1,1):
-        for h in (-1,1): w=wall(M,sd,h,L[(sd,h)] if letters else [],sigiliu); w.parent=root; W[(sd,h)]=w
+        for h in (-1,1): w=wall(M,sd,h,L[(sd,h)] if letters else [],sigiliu if h>0 or opened else 'intact'); w.parent=root; W[(sd,h)]=w
     if opened: W[(-1,1)].location=(-opened*(BL-.05),-.115*min(1,opened*8),.0)
     if cargo: crates(M,root)
     return root,W

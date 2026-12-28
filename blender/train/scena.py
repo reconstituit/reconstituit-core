@@ -128,7 +128,7 @@ def scena(M,catenara=False,c0=0,c1=0):
     # ---- lumina: soare de iulie, ora 15:30 ----
     w=D.worlds.new('w'); sc.world=w; w.use_nodes=True; t=w.node_tree; sky=t.nodes.new('ShaderNodeTexSky')
     sky.sky_type='MULTIPLE_SCATTERING' if 'MULTIPLE_SCATTERING' in sky.bl_rna.properties['sky_type'].enum_items else 'NISHITA'
-    sky.sun_elevation=math.radians(46); sky.sun_rotation=math.radians(float(os.environ.get('SUNR','215'))); sky.sun_size=math.radians(.8); sky.sun_intensity=.9
+    sky.sun_elevation=math.radians(float(os.environ.get('SUNEL','46'))); sky.sun_rotation=math.radians(float(os.environ.get('SUNR','215'))); sky.sun_size=math.radians(.8); sky.sun_intensity=.9
     for k,v in (('dust_density',4.0),('aerosol_density',4.0),('air_density',1.2),('altitude',20)):
         if hasattr(sky,k): setattr(sky,k,v)
     bg=t.nodes['Background']; t.links.new(sky.outputs[0],bg.inputs[0]); bg.inputs[1].default_value=float(os.environ.get('SKY','.10'))
