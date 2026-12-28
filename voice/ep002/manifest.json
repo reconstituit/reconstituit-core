@@ -532,5 +532,65 @@
   "text": "Un sigiliu nu oprește pe nimeni. Doar îți spune că ai ajuns prea târziu.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
+ },
+ "b3a": {
+  "hash": "7374feba1ac86908",
+  "text": "Trenul e unul obișnuit de marfă. Doar câteva vagoane duc armament. Celelalte, orice altceva.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b9a": {
+  "hash": "cdb596d933b37b3c",
+  "text": "Întâi, vagoanele stau în triajul din Brașov. Păzite.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c4a": {
+  "hash": "9cfa6d4cdfc393c1",
+  "text": "La trei și jumătate după-amiaza ajunge la Giurgiu. Abia acolo se uită cineva la ușă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d8a": {
+  "hash": "e92ca24ca3aa9d29",
+  "text": "Iar jandarmii, toți în primul vagon, n-ar fi avut cum să vadă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e1a": {
+  "hash": "5197b442dfe276dc",
+  "text": "Sunt făcute pentru rachete de o sută douăzeci și doi de milimetri. Din acelea care pleacă dintr-un camion, una după alta.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g2a": {
+  "hash": "f9f28a83364cfd07",
+  "text": "Cine le-a aruncat acolo nu s-a uitat în ele.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g6a": {
+  "hash": "723b938837230504",
+  "text": "În ajutor vin și oameni de la serviciile secrete.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h12a": {
+  "hash": "183e21f648ed01bd",
+  "text": "Douăzeci de focoase au vreo paisprezece kilograme. Restul e lemn și tablă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "j3a": {
+  "hash": "744dd60bb1310ca8",
+  "text": "Dacă e așa, zece oameni păzeau un furt care se terminase.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k2a": {
+  "hash": "1fde86445aebf431",
+  "text": "Cinci jandarmi fuseseră puși sub acuzare la unsprezece zile după furt.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
  }
 }
