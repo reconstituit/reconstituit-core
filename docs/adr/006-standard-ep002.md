@@ -16,3 +16,5 @@
 10. **Finalul revine la prima imagine sau la un obiect plantat** (ep. 002: televizorul)
 
 Rămân valabile ADR 001–005. Întâi un cadru de probă 3D pe CPU, gratuit; se continuă doar dacă îi place proprietarului.
+
+**Trenul (proprietarul, 28 dec 2026, 19:49):** ceferist, tipic românesc, după `research/tren-cfr-2011-referinte.md`; se lucrează la grafică oricât e nevoie. Fiecare cadru cu tren se compară cu fotografii reale înainte de a fi arătat. Acordul e pe timp, nu pe cost.
