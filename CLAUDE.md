@@ -89,6 +89,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-28 | **Proprietarul (23:02): prioritate un video despre atacul SUA asupra Cubei; trenul continuă în paralel.** Cerere: `research/cuba-cerere-2026-12-28.md`. Așteaptă confirmarea unghiului și a titlului. Travellingul v1 (ușa închisă) verificat; pornită varianta cu ușa deschisă |
 | 2026-12-28 | **Proprietarul (23:06): Cuba = documentar, nu știre.** Fapte `research/cuba-fapte.md`, scenariu v1 `plans/cuba-scenariu.md`. **Proprietarul (23:07): „Jaful din vagonul 13” continuă în paralel, final în 4K, oricâte zile durează** |
 | 2026-12-28 | **Proprietarul (23:15): documentarul despre Cuba NU vorbește despre relațiile cu România**, doar de ce au atacat americanii și firul atacului. Scenariu v2 `plans/cuba-scenariu.md` |
+| 2026-12-29 | **Proprietarul (00:27): trenul are acord complet** (ElevenLabs, Hugging Face, Mac), ca să iasă bine. Costul se spune în continuare, iar regula „niciun clip de probă” rămâne. Vocea ep. 002 pornită (`voices/ep002/lines.json`). Pentru Cuba, vocea nu e aprobată încă |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.

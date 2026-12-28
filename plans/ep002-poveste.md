@@ -1,4 +1,4 @@
-# Ep. 002 „Jaful din vagonul 13”: povestea, v5 (28 dec 2026)
+# Ep. 002 „Jaful din vagonul 13”: povestea, v6 (29 dec 2026, textul dat la voce)
 Întrebarea: unde s-a deschis ușa vagonului 13? Fapte și surse: `research/focoase-vagon13-fapte.md`. Rândurile cu „>” se rostesc.
 
 ## 1. Ușa (Giurgiu Nord, 15:30, arșiță)
@@ -55,8 +55,8 @@
 
 ## 6. „Erau întregi” (Parchetul Militar, neon rece)
 > Zece jandarmi stau în fața procurorilor militari, la București.
-> Acolo se află ce s-a întâmplat la Rădulești. Trei ore, în loc să patruleze, s-au uitat la televizor.
-> Dar mai spun ceva. Ceva care îi apără.
+> Acuzația e grea. La Rădulești, trei ore, în loc să patruleze, s-ar fi uitat la televizor.
+> Dar ei spun ceva. Ceva care îi apără.
 > JANDARMUL: „Înainte de asta, am verificat sigiliile. Erau întregi.”
 > Dacă e așa, ușa s-a deschis după Rădulești. Spre sud. Spre Giurgiu.
 > Iar lăzile apar în nord.
@@ -96,7 +96,7 @@
 > Le cară mai departe de casă. Dar tot lângă calea ferată.
 
 ## 10. Ușa, din nou (Rădulești). ACELAȘI travelling ca la 2, dar ușa e DESCHISĂ
-> Acum, întoarce-te la Rădulești. Trei ore. Zece jandarmi. Un televizor.
+> Acum, întoarce-te la Rădulești. Trei ore. Zece jandarmi. Și, spune acuzația, un televizor.
 > Dacă procurorii au dreptate, cele patru lăzi nu mai erau de mult în tren.
 > Ușa se deschisese la Chitila. Iar trenul a mai mers peste o sută de kilometri până când a observat cineva.
 
@@ -119,3 +119,4 @@
 - De confirmat înainte de voce: a doua sursă pentru versiunea procurorilor (detaliile furtului: doar Antena 3; confirmate separat din iulie 2011: doi frați din Chitila suspecți, ziare.com 20 iul; lăzile găsite la nord de București, The Canadian Press 20 iul); numărul exact al jandarmilor trimiși în judecată
 - Fără distanță în metri până la vagonul 13: vagoanele reale au ~23 m, nu 14, iar trenul e mixt (28 dec)
 - Finalul: „vechi, la reparat” = directorul Sage Consultants (novinite.com 130356) și Ministerul Economiei bulgar, „componente nefuncționale” (VOA). Se spune ca explicație a firmei
+- 29 dec, 00:30: încă două căutări pentru a doua sursă și pentru verdicte: nimic nou. Textul atribuie furtul procurorilor, iar televizorul acuzației
