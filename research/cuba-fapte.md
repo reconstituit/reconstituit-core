@@ -51,3 +51,21 @@ România: scoasă din documentar (proprietarul, 23:15).
 
 ## Verdict
 Ajung. Puternice: firul atacului, anul 2026. Slab: dovada dronelor, spusă ca întrebare deschisă. Lipsesc: imagini independente din satelit, bilanț confirmat.
+
+## F. A treia trecere, presa internațională (29 dec, 01:00–01:30)
+| Fapt | Sursă |
+|---|---|
+| ordin 01:25, impact 01:57 ET; pregătiri de duminică după-amiază; nimeni n-a tras | transcrierea conferinței (Caine) |
+| Trump: nicio declarație de intenție găsită, dar „very strong indication” | transcrierea; NPR |
+| „we're not finished”, „phase 1” | transcrierea; ABC Australia |
+| Cuba neagă orice discuție | Latin Times, France 24 |
+| Ordinul din 29 ian (EO 14380): **mecanism** de taxe pentru țările care vând petrol | govinfo.gov, Casa Albă (presidency.ucsb.edu) |
+| Rețeaua căzută pe 16 mar (29 de ore) și pe 21 mar | Al Jazeera, NPR/AP |
+| Fără motorină și păcură, 13–14 mai; petrolierul rusesc terminat la început de aprilie; nici Mexic, nici Venezuela din ianuarie | Irish Times, The Edge/Bloomberg, bdnews24/Reuters |
+| Axios 17 mai: peste 300 de drone; discuții despre Guantanamo, nave, Key West; atac imediat: nu | Axios, WLRN, Anadolu |
+| WSJ 23–24 dec: puține drone, niciun semn clar că le-ar folosi | Just Security, Seoul Economic Daily |
+| Exil în Turcia, 11 dec; „fables”; amenințarea necrezută din cauza războiului cu Iranul | MercoPress, L'Orient Today, Clash Report (după NYT) |
+| Locuitorii: metal pe lângă cap (O. Boloy), perete crăpat la ~20 m (Nelson); cel puțin șase explozii | Reuters prin fish4news și spacegroup; AFP prin antigua.news |
+| Dronele: mai ales recunoaștere, rază scurtă–medie | NYT prin Yahoo, HuffPost, Newsefir |
+| Consiliul de Securitate: 29 dec, 10:00 New York = 17:00 România | AFP/Arab News, TASS, Le Temps |
+| Bucurie la Miami | piqmarkets; de căutat sursă mai bună |
