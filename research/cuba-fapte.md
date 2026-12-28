@@ -32,6 +32,15 @@
 | Germania NU a condamnat: „fără elemente suficiente”, așteaptă explicații; Franța: încălcare a dreptului internațional | ziare.com |
 | 26 dec: senatorul Cassidy, fără dovezi de risc semnificativ | Wikipedia → de confirmat |
 
+### Confirmări, 29 dec, 00:25
+- Apelul lui Rubio: NBC (doi oficiali), CNN, ABC. **Contestat:** ministrul Bruno Rodríguez: nicio discuție înainte, în timpul sau după atac (Latin Times). Se spun ambele
+- 22 de avioane-cisternă într-o zi, MacDill și Cecil: AFP/France 24, The Defense Post. Confirmat
+- Cassidy (republican), postare vineri 25 dec: „zero effort”: The Hill, Yahoo. Confirmat
+- „we may go all the way”: transcrierea conferinței, The Hill. Confirmat
+- Opt nopți de avertizări la Key West: Military.com, o sursă
+- NYT, analiză vizuală: sisteme cu rază scurtă sau medie, pericol imediat puțin probabil pentru SUA continentală; văzut doar rezumatul (memeorandum)
+- Ora: CBS/CNN dădeau inițial 02:18; se folosește 01:57 (Caine)
+
 România: scoasă din documentar (proprietarul, 23:15).
 
 ## E. Imagini reale
