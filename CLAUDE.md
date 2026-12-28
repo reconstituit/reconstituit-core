@@ -13,7 +13,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 
 ## 2. Stadiu
 - [x] 27 dec 2026: canal existent redenumit, golit, țara România, limba implicită română
-- [ ] descriere (propusă, așteaptă acordul), poză de profil, banner, cuvinte-cheie
+- [x] 28 dec 2026, 12:15: descriere, avatar, banner, semn în colțul videoclipurilor (la final de video), cuvinte-cheie, toate publicate (fișiere în `brand/`)
 - [x] voce românească: **Andrei - Audiobook Narrator** (ElevenLabs, `voices/narrator.json`), aleasă de proprietar 27 dec; planul ElevenLabs e plătit de proprietar
 - [x] stilul grafic: **realist, minimum 70% din video** (proprietarul, 28 dec, 00:37)
 - [x] subiectul ep. 001: Ciorogârla 2009; fapte (sursa de adevăr): `reconstituit-ep001/research/ep001-fapte.md`. Urmează titlul și schițele de thumbnail
