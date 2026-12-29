@@ -29,7 +29,7 @@
   _trei corăbii taie valurile, pânzele se umflă_
 - Din pământul ăsta scoate zahăr. Cu oameni aduși în lanțuri din Africa.
   _lame care taie trestia, siluete în lanț urcă pe chei_
-- Sclavia se termină abia în o mie opt sute optzeci și șase. La treizeci de ani după ce fuseseră eliberați robii din Țările Române. [V]
+- Sclavia se termină abia în o mie opt sute optzeci și șase. La treizeci de ani după ce fuseseră eliberați robii din Țările Române.
   _un lanț cade în apă_
 - Apoi, într-o noapte de februarie, în o mie opt sute nouăzeci și opt, în port stă ancorată o navă de război americană. Maine.
   _nava se leagănă, lumina din hublouri tremură pe apă_
@@ -77,11 +77,11 @@
   _vântul smulge un afiș de pe zid_
 - Încearcă o dată, cu arma. Ajunge la închisoare. Apoi, în Mexic.
   _o ușă de fier se închide; un autobuz pleacă prin praf_
-- Noiembrie, o mie nouă sute cincizeci și șase. Optzeci și doi de oameni se înghesuie pe un iaht vechi, cumpărat de la americani.
+- Noiembrie, o mie nouă sute cincizeci și șase. Optzeci și doi de oameni se înghesuie pe un iaht vechi, cumpărat de la un american.
   _siluete urcă pe rând, iahtul se lasă în apă_
 - Îl cheamă Granma. Adică Bunica.
   _litere șterse pe lemn, valul trece peste ele_
-- O săptămână pe mare. Vomită, scot apa cu găleata și nu se pot bărbieri. De acolo vin bărbile. [V]
+- O săptămână pe mare. Vomită, scot apa cu găleata și nu se pot bărbieri. De acolo vin bărbile.
   _găleți din mână în mână, valuri peste punte_
 - Se opresc în noroi, departe de locul stabilit. Unul dintre ei spune că n-a fost o debarcare. A fost un naufragiu.
   _siluete până la piept prin mangrove, arme ridicate_
@@ -113,7 +113,7 @@
   _elicele încetinesc și se opresc_
 - Pe plajă, oamenii se uită spre cer.
   _capete ridicate, valul le trece peste bocanci_
-- După trei zile, s-a terminat. Aproape o mie două sute de prizonieri. [V]
+- După trei zile, s-a terminat. Aproape o mie două sute de prizonieri.
   _o barcă arde, valul acoperă o cască_
 - Castro a câștigat. Dar acum știe că americanii pot reveni.
   _reflectorul mătură marea goală_
@@ -147,7 +147,7 @@
   _ARHIVĂ; navele se desfac în evantai_
 - Dar cel mai periculos moment nu se vede. E sub apă.
   _marea se închide deasupra unui submarin care coboară_
-- Un submarin sovietic e hăituit de navele americane. Afară cad grenade de avertizare. Înăuntru sunt aproape cincizeci de grade. [V]
+- Un submarin sovietic e hăituit de navele americane. Afară cad grenade de avertizare. Înăuntru sunt aproape cincizeci de grade.
   _bubuituri, becuri care se sting, picături pe perete_
 - N-are legătură cu Moscova. Căpitanul crede că sus poate a început războiul.
   _acul unui aparat radio caută și nu găsește_
@@ -303,7 +303,7 @@
   _bancnote numărate; ouă așezate unul câte unul_
 - Două cofraje și ceva. Atât face o lună de muncă.
   _un ou se rostogolește până la marginea mesei și se oprește_
-- Mașina bunicului merge și azi. E americană, din anii cincizeci, iar sub capotă bate un motor de altundeva. [V]
+- Mașina bunicului merge și azi. E americană, din anii cincizeci, iar sub capotă bate, de multe ori, un motor rusesc sau japonez.
   _capota se ridică, motorul tremură, cheia strânge_
 - Cel mai bun lucru pe care îl vinde Cuba nu e nici zahărul, nici rumul. Sunt medicii.
   _halate pe sârmă, vântul le umflă_
@@ -359,7 +359,7 @@
   _mâna mototolește ziarul_
 - * Pe cer, semnele se văd deja. Într-o singură zi, cel puțin douăzeci și două de avioane-cisternă aterizează în Florida.
   _cisternele aterizează una după alta_
-- E Crăciunul. Chiar și un senator din partidul lui Trump cere dovezi mai bune. [V: formularea]
+- E Crăciunul. Chiar și un senator din partidul lui Trump scrie că nimeni nu s-a străduit să arate că insula e un pericol.
   _ninge peste cupolă, o fereastră rămâne aprinsă_
 - * Unu și douăzeci și cinci. Ordinul.
   _becul roșu, motoarele se aprind_
@@ -385,7 +385,7 @@
   _ferestrele cupolei se aprind_
 - A doua zi, la ONU, se adună Consiliul de Securitate.
   _steaguri care flutură, mașini care opresc_
-- Ambasadorul american ridică fotografia unei drone. Rusul întreabă unde sunt dovezile. [V: a doua sursă]
+- Ambasadorul american ridică fotografia unei drone. Ambasadorul rus spune că n-a văzut nicio dovadă.
   _siluete la masă, o foaie se ridică_
 - Secretarul general spune că atacul a încălcat dreptul internațional. E ultima lui ședință înainte să plece.
   _un microfon se stinge_
@@ -411,12 +411,14 @@
   _valul șterge urmele de pe plajă_
 - În est, la capătul insulei, uzina e tot acolo.
   _ploaia, vegetația, luna între coșuri_
-- Undeva în ea ruginesc, poate, și utilaje românești.
+- Acum tace și mina de lângă ea. S-a oprit în vara asta, fără combustibil și sub sancțiuni.
+  _banda de minereu încetinește și stă; praful roșu se așază_
+- Undeva în uzină ruginesc, poate, și utilaje românești.
   _lanterna trece peste o plăcuță ștearsă de rugină_
 - Rubla în care le-am vândut a murit. Uzina n-a trăit niciodată.
   _o picătură cade într-o cupă goală_
 - Iar în portul Havanei, un om ia o mătură. Și începe să strângă cenușa.
   _o siluetă mătură; dincolo de ea, marea și ziua care vine_
 
-## De verificat înainte de voce
-Robii din Țările Române, 1855–1856, față de 1886 · bărbile de pe Granma (History Today) · motoarele mașinilor vechi · prizonierii din 1961 · temperatura în B-59 · senatorul Cassidy · Waltz și Nebenzia, transcriere ONU · uzina din satelit · nichel livrat vreodată · știrile din dimineața publicării.
+## Rămas de verificat
+Dacă a ajuns vreodată nichel cubanez în România (textul spune cinstit că n-am găsit) · Nebenzia la a doua sursă · știrile din dimineața publicării.

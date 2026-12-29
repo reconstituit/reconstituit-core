@@ -32,7 +32,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 10. Fără date personale și fără secrete în fișiere, loguri sau istoric.
 12. **Claude nu deschide videourile noastre în player** (proprietarul, 28 dec 2026, 16:15: o vizionare de câteva secunde strică retenția): nici pe YouTube (inclusiv Shorts), nici pe TikTok sau Instagram. Verificarea după publicare se face din Studio și din lista de postări; datele publice YouTube se citesc fără redare (cerere simplă a paginii, fără cont).
 
-**Deciziile detaliate: `docs/adr/` (001 stil realist, 002 ritm și poveste, 003 oameni/obiecte/mașini, 004 arhiva la rezoluția ei, 005 autonomie, 006 standardul de la ep. 002: 10 puncte obligatorii, 007 mai multă muzică de acțiune, de la ep. 003). Se citesc înaintea oricărui episod.**
+**Deciziile detaliate: `docs/adr/` (001 stil realist, 002 ritm și poveste, 003 oameni/obiecte/mașini, 004 arhiva la rezoluția ei, 005 autonomie, 006 standardul de la ep. 002: 10 puncte obligatorii, 007 mai multă muzică de acțiune, de la ep. 003, 008 orice obiect real în 3D se face după planuri). Se citesc înaintea oricărui episod.**
 
 ## 4. Unelte
 | Unde | Ce |
@@ -97,6 +97,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-29 | **Proprietarul (12:15): ep. 002 se livrează în 4K. (12:07): ep. 002 îi place și rămâne așa; de la următorul, mai multă muzică de acțiune, ca la Siphon Files, dar din când în când, ca să nu obosească (12:10); piesele: `heist`, `vault_run`, `memory_piano` (12:19)** → `docs/adr/007-muzica-de-actiune.md`, aplicat deja la Cuba |
 | 2026-12-29 | **Cuba, direcție nouă (proprietarul, 13:26–13:46):** istoria completă, inclusiv relația cu România, ~15 minute, **90% 3D foarte bine lucrat, totul animat; statice rămân doar imaginile reale**. Povestea: `plans/cuba-poveste-v4.md`, fapte: `research/cuba-romania-fapte.md`. Înlocuiește decizia din 28 dec, 23:15. Trenul: 4K gata, Release `ep002-4k-1` |
 | 2026-12-29 | **Ep. 002 PUBLIC (proprietarul, 14:22):** „Cum au jefuit un tren păzit de jandarmi”, `YzIQJ-E-KVM` (https://youtu.be/YzIQJ-E-KVM), 4K, miniatura „E RUPT!” fără test A/B, ecran de final către ep. 001. Titlul nu spune ce s-a furat (cererea lui, 13:55). **Cuba:** acoperă totul, chiar și 30 de minute (14:14); structura `plans/cuba-structura-v6.md` |
+| 2026-12-29 | **Cuba (proprietarul, 20:48–21:03): titlul „Totul despre Cuba \| Documentar”, clipuri și 3D împreună**, scenariul v8 (`plans/cuba-scenariu-v8.md`, ~18 min). **Regulă: orice obiect real în 3D se face după planuri** → `docs/adr/008-3d-dupa-planuri.md`, cote în `research/cuba-planuri-3d.md`. ElevenLabs: 27.122 de credite rămase (captura lui, 20:47) |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
