@@ -96,3 +96,12 @@ Capitolul 8 se scrie definitiv după Consiliul de Securitate (29 dec, 17:00 ora 
 - cap. 6, după f4: > Drona portocalie seamănă cu un model chinezesc de hobby. Îl poate cumpăra oricine, de pe internet.
 - cap. 6, după f5: > Trump spune că există și arme mai avansate. Dar că fotografiile acelea sunt secrete.
 - cap. 8: + Senatul american, + ce s-a votat la ONU.
+
+## Cap. 8, ciornă (se completează după ONU, 29 dec 17:00)
+> h1. Dimineața, la Miami, oameni ies în stradă și sărbătoresc. La Havana, alții protestează în fața ambasadei americane. *(de reverificat)*
+> h2. Trump spune că obiectivul a fost atins. Și că, dacă Cuba răspunde, urmează un atac mult mai mare.
+> h3. [rezultatul de la ONU]
+> h4. Și la Washington se pune întrebarea. Doi democrați care au văzut informațiile secrete spun că nimic de acolo nu arăta un pericol iminent.
+> h5. Mai e și calendarul. Pe trei ianuarie se instalează un Congres nou, în care democrații conduc. Vor ca Rubio să răspundă sub jurământ. *(majoritatea din Senat: de verificat)*
+> h6. Asta nu dovedește de ce a lovit acum. Dar arată că fereastra se închidea.
+> h7. Întoarcere la prima imagine: ordinul de la 1:25, insula întunecată; întrebarea rămâne deschisă.

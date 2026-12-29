@@ -79,3 +79,12 @@ Ajung. Puternice: firul atacului, anul 2026. Slab: dovada dronelor, spusă ca î
 | Imagini din satelit înainte/după; pagube la portul Havanei | Fox, Yahoo/Reuters, ABC Australia |
 | Díaz-Canel: atac „limitat, dar complet nejustificat”; Cuba nu negociază sub presiune | NPR; ABC Australia |
 | Senatul vrea audierea lui Rubio | ABC Australia (titlu live, de urmărit) |
+
+## H. A cincea trecere (29 dec, 04:20): Congresul și ONU
+| Fapt | Sursă |
+|---|---|
+| ONU: ședință de urgență 29 dec, 10:00 New York (17:00 România), cerută de Rusia și China, după apelul Cubei; Guterres: „încălcare a dreptului internațional” | Le Temps, AJP, 28–29 dec |
+| Senatorul Warner și congresmanul Himes, după informarea lui Rubio: nimic din informații nu arată o amenințare iminentă | CTV News, 28 dec |
+| Democrații din Senat depun rezoluție și vor să-i audieze public, sub jurământ, pe Rubio și Hegseth; din 3 ianuarie Senatul se schimbă (Schumer) | MS NOW, 28 dec |
+| Democrații din Camera Reprezentanților: rezoluție săptămâna viitoare (Jeffries, viitor președinte al Camerei) | The Hill, 28 dec |
+**Pentru scenariu:** atacul vine cu 6 zile înainte ca noul Congres să se instaleze (3 ianuarie). E un fapt de calendar, nu o dovadă de motiv; se spune așa.
