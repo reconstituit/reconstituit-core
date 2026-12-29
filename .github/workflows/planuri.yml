@@ -7,6 +7,7 @@ on:
       clipuri: {description: "nume:cadre, separate prin spațiu", default: ""}
       fixe: {description: "nume, separate prin spațiu", default: ""}
       samples: {default: "28"}
+      res: {description: "rezoluția clipurilor", default: "1920x1080"}
       par: {description: "joburi deodată", default: "2"}
 
 permissions:
@@ -36,7 +37,7 @@ jobs:
         run: |
           export SB_OUT=/tmp/tr/
           k=0; for f in $FX; do if [ $((k%17)) = $K ]; then PLAN=$f FR=1 SB_RES=2560x1440 SB_SAMPLES=110 python3 blender/train/planuri.py > /tmp/log.txt 2>&1 || { tail -30 /tmp/log.txt; exit 1; }; mv /tmp/tr/${f}_0001.jpg /tmp/tr/FIX_$f.jpg; fi; k=$((k+1)); done
-          for c in $CL; do p=${c%%:*}; n=${c##*:}; PLAN=$p FR=$((K*n/17+1))-$(((K+1)*n/17)) SB_RES=1920x1080 SB_SAMPLES=$SMP python3 blender/train/planuri.py > /tmp/log.txt 2>&1 || { tail -30 /tmp/log.txt; exit 1; }; echo "$p"; tail -1 /tmp/log.txt; done
+          for c in $CL; do p=${c%%:*}; n=${c##*:}; PLAN=$p FR=$((K*n/17+1))-$(((K+1)*n/17)) SB_RES=${{ inputs.res }} SB_SAMPLES=$SMP python3 blender/train/planuri.py > /tmp/log.txt 2>&1 || { tail -30 /tmp/log.txt; exit 1; }; echo "$p"; tail -1 /tmp/log.txt; done
           ls /tmp/tr | wc -l
       - uses: actions/upload-artifact@v4
         with:
