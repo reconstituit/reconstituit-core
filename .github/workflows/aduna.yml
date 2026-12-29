@@ -1,0 +1,23 @@
+name: aduna (lipește cadrele deja gata dintr-o rulare)
+on:
+  workflow_dispatch:
+    inputs:
+      run: {description: "id-ul rulării planuri", required: true}
+      plan: {description: "numele planului", required: true}
+permissions: {contents: write, actions: read}
+jobs:
+  aduna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: renders}
+      - name: Lipire
+        env: {GH_TOKEN: "${{ github.token }}", RUN: "${{ inputs.run }}", P: "${{ inputs.plan }}"}
+        run: |
+          case "$RUN$P" in *[!A-Za-z0-9_]*) exit 1;; esac
+          mkdir -p /tmp/art; for i in $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN/artifacts?per_page=60" -q '.artifacts[].id'); do gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$i/zip" > /tmp/a.zip && unzip -qo /tmp/a.zip -d /tmp/art; done
+          ls /tmp/art/${P}_*.jpg | wc -l
+          which ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          ffmpeg -v error -y -framerate 30 -i /tmp/art/${P}_%04d.jpg -vf "scale=in_range=full:out_range=tv,format=yuv420p" -c:v libx264 -preset slow -crf 14 -movflags +faststart train/$P.mp4
+          git config user.name "github-actions[bot]"; git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add train && git commit -qm "train: $P" && (git push || (git pull --rebase && git push))
