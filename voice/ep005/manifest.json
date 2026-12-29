@@ -144,8 +144,8 @@
   "model": "eleven_v4"
  },
  "e5c07": {
-  "hash": "df03555769b7b961",
-  "text": "O viață întreagă rămâne în dulapuri. Nici vecinilor nu le spun la revedere.",
+  "hash": "ab0dfd703d64ebc3",
+  "text": "O viață întreagă rămâne în dulapuri.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
  },
@@ -282,8 +282,8 @@
   "model": "eleven_v4"
  },
  "e5g02": {
-  "hash": "fb2cd41ec0c0b83f",
-  "text": "Unul vomită, altul plânge. Adulții se uită la pământul care fuge la câțiva metri sub ei.",
+  "hash": "0589eba51c0f01e9",
+  "text": "Cei mari se uită pe geam, la pământul care fuge la câțiva metri sub ei.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
  },
@@ -536,6 +536,18 @@
  "e5j09": {
   "hash": "dfe18a3249ee0ceb",
   "text": "Cinci scaune. Douăzeci de oameni. Și un singur drum, mai jos decât copacii.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e5h18": {
+  "hash": "1b5cf5e26aed99da",
+  "text": "Una dintre familii dă un telefon în România. Unor vecini, prieteni buni. Să le spună că au ajuns cu bine.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e5h19": {
+  "hash": "6bf3c2855913f3bf",
+  "text": "Erau chiar vecinii care sunaseră la miliție.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
  }
