@@ -41,26 +41,34 @@
  },
  {
   "id": "e5b03",
-  "text": "Soția lui, Maria, are frați. Iar frații ei vor să plece din țară."
+  "text": "Optsprezece metri de la un vârf de aripă la celălalt. Un singur motor, de o mie de cai. Austriecii aveau să-i spună „bombardierul de sfeclă”."
  },
  {
   "id": "e5b04",
-  "text": "În România lui Ceaușescu, granița se trece cu aprobare. Sau nu se trece."
+  "text": "Soția lui, Maria, are frați. Iar frații ei vor să plece din țară."
  },
  {
   "id": "e5b05",
-  "text": "La început, Aurel spune nu. Dacă se află, își pierde slujba."
+  "text": "În România lui Ceaușescu, granița se trece cu aprobare. Sau nu se trece."
  },
  {
   "id": "e5b06",
-  "text": "Apoi spune da. Cu o singură înțelegere: pleacă toți cei care vor."
+  "text": "La început, Aurel spune nu. Dacă se află, își pierde slujba."
  },
  {
   "id": "e5b07",
-  "text": "În februarie, planul e gata. Îl știu șase familii. Timp de cinci luni, nimeni nu scoate un cuvânt."
+  "text": "Apoi spune da. Cu o singură înțelegere: pleacă toți cei care vor."
  },
  {
   "id": "e5b08",
+  "text": "Mai rămâne drumul. Patru sute de kilometri. Peste toată Ungaria, care e tot țară comunistă."
+ },
+ {
+  "id": "e5b09",
+  "text": "În februarie, planul e gata. Îl știu șase familii. Timp de cinci luni, nimeni nu scoate un cuvânt."
+ },
+ {
+  "id": "e5b10",
   "text": "Aproape nimeni."
  },
  {
@@ -84,6 +92,14 @@
   "text": "În seara aceea umple rezervoarele. Și dă de veste: mâine."
  },
  {
+  "id": "e5c06",
+  "text": "Fiecare are voie o singură geantă. Tu ce ai pune în ea?"
+ },
+ {
+  "id": "e5c07",
+  "text": "O viață întreagă rămâne în dulapuri. Nici vecinilor nu le spun la revedere."
+ },
+ {
   "id": "e5d01",
   "text": "E două noaptea. La Reșița, un vecin ridică telefonul."
  },
@@ -105,6 +121,14 @@
  },
  {
   "id": "e5d06",
+  "text": "Pe câmpul de lângă Arad, nimeni nu știe de telefonul ăsta."
+ },
+ {
+  "id": "e5d07",
+  "text": "Între ei și închisoare e doar un ofițer care n-a ridicat încă receptorul a doua oară."
+ },
+ {
+  "id": "e5d08",
   "text": "O spune chiar dosarul Securității. Când a venit șeful la birou, avionul era deja plecat."
  },
  {
@@ -121,6 +145,10 @@
  },
  {
   "id": "e5e04",
+  "text": "Dacă nu se ridică de la prima încercare, a doua nu mai există."
+ },
+ {
+  "id": "e5e05",
   "text": "Roțile se desprind."
  },
  {
@@ -152,27 +180,43 @@
   "text": "Din avion, copiii le răspund."
  },
  {
+  "id": "e5f08",
+  "text": "Ăsta era tot planul lui. Să nu se ascundă. Să pară la muncă."
+ },
+ {
   "id": "e5g01",
   "text": "Înăuntru miroase a chimicale. Copiilor li se face rău."
  },
  {
   "id": "e5g02",
-  "text": "Harta lui Aurel ajunge doar până la Balaton. De acolo, se descurcă singuri."
+  "text": "Unul vomită, altul plânge. Adulții se uită la pământul care fuge la câțiva metri sub ei."
  },
  {
   "id": "e5g03",
-  "text": "Un deal nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea."
+  "text": "Începe o ploaie măruntă. Dacă se întețește, pilotul nu mai vede stâlpii."
  },
  {
   "id": "e5g04",
-  "text": "Apoi, lângă lac, apare un elicopter."
+  "text": "Se oprește."
  },
  {
   "id": "e5g05",
-  "text": "Se apropie. Tot mai mult."
+  "text": "Harta lui Aurel ajunge doar până la Balaton. De acolo, se descurcă singuri."
  },
  {
   "id": "e5g06",
+  "text": "Un deal nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea."
+ },
+ {
+  "id": "e5g07",
+  "text": "Apoi, lângă lac, apare un elicopter."
+ },
+ {
+  "id": "e5g08",
+  "text": "Se apropie. Tot mai mult."
+ },
+ {
+  "id": "e5g09",
   "text": "Și se întoarce din drum. Era unul de salvare."
  },
  {
@@ -185,55 +229,63 @@
  },
  {
   "id": "e5h03",
-  "text": "Acul benzinei se lasă spre zero."
+  "text": "Maria avea să povestească planul: să coboare pe un câmp retras, să mănânce ceva și abia apoi să ceară azil."
  },
  {
   "id": "e5h04",
-  "text": "Trece încoace și încolo. O dată, chiar pe sub cablurile de înaltă tensiune."
+  "text": "Numai că, după atâtea ture peste sat, îi văzuse toată lumea."
  },
  {
   "id": "e5h05",
-  "text": "Primarul satului avea să spună că ultimele minute au fost cele mai rele."
+  "text": "Acul benzinei se lasă spre zero."
  },
  {
   "id": "e5h06",
-  "text": "Vede o fâșie de iarbă, între lanuri de porumb. E udă."
+  "text": "Trece încoace și încolo. O dată, chiar pe sub cablurile de înaltă tensiune."
  },
  {
   "id": "e5h07",
-  "text": "Roțile ating. Avionul alunecă, intră în porumb și aproape se răstoarnă."
+  "text": "Primarul satului avea să spună că ultimele minute au fost cele mai rele."
  },
  {
   "id": "e5h08",
-  "text": "Apoi, liniște."
+  "text": "Vede o fâșie de iarbă, între lanuri de porumb. E udă."
  },
  {
   "id": "e5h09",
-  "text": "Țăranii aleargă spre avion. Dinăuntru, un bărbat întreabă:"
+  "text": "Roțile ating. Avionul alunecă, intră în porumb și aproape se răstoarnă."
  },
  {
   "id": "e5h10",
+  "text": "Apoi, liniște."
+ },
+ {
+  "id": "e5h11",
+  "text": "Țăranii aleargă spre avion. Dinăuntru, un bărbat întreabă:"
+ },
+ {
+  "id": "e5h12",
   "text": "[anxious, out of breath] Suntem în Austria?",
   "voice": "5asM3ZxsegvXfXI5vqKQ"
  },
  {
-  "id": "e5h11",
+  "id": "e5h13",
   "text": "Erau."
  },
  {
-  "id": "e5h12",
+  "id": "e5h14",
   "text": "Douăzeci de oameni coboară în porumb. Istoviți, dar bine."
  },
  {
-  "id": "e5h13",
+  "id": "e5h15",
   "text": "Fermierul a povestit că au scos o sticlă și au sărbătorit. Satul le-a dat copiilor de mâncare, la han."
  },
  {
-  "id": "e5h14",
+  "id": "e5h16",
   "text": "Mai târziu, Aurel e întrebat de ce a plecat. Răspunde cu un cuvânt."
  },
  {
-  "id": "e5h15",
+  "id": "e5h17",
   "text": "[calm, quiet, certain] Libertate.",
   "voice": "jZnpFkNYb90WJdOz4bBb"
  },
@@ -247,26 +299,30 @@
  },
  {
   "id": "e5i03",
-  "text": "Austria îl judecă pe pilot. Fiindcă a luat avionul fără voie: trei luni, cu suspendare."
+  "text": "În presa din Vest se scrie despre ei în toată lumea. La Washington, la Viena, la Londra."
  },
  {
   "id": "e5i04",
-  "text": "Dar cancelarul Bruno Kreisky refuză să-i dea înapoi."
+  "text": "Austria îl judecă pe pilot. Fiindcă a luat avionul fără voie: trei luni, cu suspendare."
  },
  {
   "id": "e5i05",
-  "text": "În România, sunt condamnați în lipsă. În jur de douăzeci de ani fiecare."
+  "text": "Dar cancelarul Bruno Kreisky refuză să-i dea înapoi."
  },
  {
   "id": "e5i06",
-  "text": "Rudelor rămase le scotocesc casele. Le opresc scrisorile. Le iau fotografiile de familie: o sută douăzeci și una."
+  "text": "În România, sunt condamnați în lipsă. În jur de douăzeci de ani fiecare."
  },
  {
   "id": "e5i07",
-  "text": "Una dintre scrisori e a unui adolescent din avion. Scria acasă cum e dincolo. A rămas în arhiva Securității."
+  "text": "Rudelor rămase le scotocesc casele. Le opresc scrisorile. Le iau fotografiile de familie: o sută douăzeci și una."
  },
  {
   "id": "e5i08",
+  "text": "Una dintre scrisori e a unui adolescent din avion. Scria acasă cum e dincolo. A rămas în arhiva Securității."
+ },
+ {
+  "id": "e5i09",
   "text": "Iar unul dintre frați zburase doar cu cei doi copii. Soția lui rămăsese acasă."
  },
  {
@@ -299,6 +355,10 @@
  },
  {
   "id": "e5j08",
+  "text": "Nouă ani mai târziu, granița s-a deschis. Azi, drumul acela îl faci cu buletinul."
+ },
+ {
+  "id": "e5j09",
   "text": "Cinci scaune. Douăzeci de oameni. Și un singur drum, mai jos decât copacii."
  }
 ]
