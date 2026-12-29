@@ -99,3 +99,22 @@ Ajung. Puternice: firul atacului, anul 2026. Slab: dovada dronelor, spusă ca î
 | 32 de bombe, F-35; cel puțin 4 depozite (Miami Herald), cel puțin 8 clădiri (Washington Post) | Clash Report |
 | Un rănit, după autoritățile cubaneze | Yahoo AU (live) |
 | România (Dan Neculăescu): angajată față de dreptul internațional și Carta ONU, dialog; **nu condamnă explicit**; 18 români rezidenți | Euronews RO, News.ro, HotNews |
+
+## J. Părțile noi (29 dec 2026, 21:00), pentru titlul „Totul despre Cuba”
+| Fapt | Sursă |
+|---|---|
+| 28 oct 1492 Columb; sclavia abolită în 1886 | FIU, Cuba Country Profile |
+| USS Maine, 15 febr 1898, 21:40, portul Havana, 260 de morți; cauza nestabilită; ziarele au dat vina pe Spania, război în aprilie | History Today; Univ. Virginia |
+| Amendamentul Platt 1901; Guantánamo, 4.085 $ pe an; un singur cec încasat după 1959, restul într-un sertar | Reuters 2007; NPR; NYU JILP |
+| Dec 1946, Hotel Nacional: conferința mafiei | Mob Museum; Smithsonian |
+| 1952: lovitura lui Batista anulează alegerile la care candida Castro | History.com |
+| Iahtul Granma, 82 de oameni, cumpărat de la o firmă americană; supraviețuitori 15–22 după sursă | Wikipedia; History Today; Jacobin; The Conversation |
+| Batista fuge în noaptea de Revelion 1958; Castro la Havana pe 8 ian 1959 | The Conversation; Morning Star (History.com: 9 ian) |
+| **Ținta din 28 dec 2026: întreprinderea militar-industrială „Granma”** | NBC News; Clash Report |
+| Salinger: 1.200 de trabucuri, apoi semnătura; povestit chiar de el | Cigar Aficionado 1992 |
+| Chifla 80 g → 40 g; 30 de ouă ~3.000 pesos | AP, 3 mai 2026 |
+| Salariul mediu de stat 6.930 pesos (2025) | ONEI prin Rio Times |
+| 24.000+ medici în ~50–56 de țări; statul oprește ~85 % (organizații) | Diálogo; Euronews; DW |
+| Mortalitate infantilă 2000–2005: 6,1 față de 6,8 în SUA (cifre oficiale) | Wikipedia, Health in Cuba |
+| Populație 9.434.593 la sfârșitul lui 2025; peste 1 milion plecați din 2021 | ONEI; Univ. Navarra |
+| Pene de până la 18 ore pe zi | Wikipedia, blackouts (martie 2024) |
