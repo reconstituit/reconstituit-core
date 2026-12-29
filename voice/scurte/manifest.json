@@ -64,5 +64,17 @@
   "text": "Înăuntru era încărcătură militară. Hoții nici măcar nu știau.",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
+ },
+ "m1": {
+  "hash": "47c358e890469777",
+  "text": "Un tren cu focoase de rachetă. Zece jandarmi. Și un mecanic care îl oprește în câmp.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "m2": {
+  "hash": "a6f056e0bf211c86",
+  "text": "La capătul drumului, ușa vagonului treisprezece e deschisă. Dinăuntru lipsesc patru lăzi.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
  }
 }
