@@ -2,7 +2,11 @@
 **Proprietarul, 29 dec 2026, 12:07:** „pe viitor vreau să adaugi mai multă muzică de acțiune, așa cum este și în Siphon Files.” Ep. 002 rămâne așa.
 **12:10, precizare:** „Nu trebuie să obosești pe cel care vizionează videoclipul cu muzica. Deci din când în când.”
 
-- **Piesa aleasă (proprietarul, 12:16–12:17): cea din Short-ul „Fochistul” = `vault_run`** (în Siphon Files ep. 001, la 5:40). Asta e muzica de acțiune a canalului; se pornește din alt loc al piesei de la un moment la altul.
+- **Piesele canalului (proprietarul, 12:19: „toate 3 variantele sunt bune și trebuie folosite de acum încolo”)**, toate din Siphon Files ep. 001, în `sound/heist_tracks.py`:
+  - `heist`: deschiderea, pregătirea, tensiunea care crește
+  - `vault_run` (cea din „Fochistul”): fapta, răsturnarea, cele mai tari momente
+  - `memory_piano`: pierderea, consecințele, finalul
+- La un moment nou al aceleiași piese se pornește din alt loc al ei.
 - **Din când în când**: 5–8 momente pe film, cam 35–40% din durată, cu pauze lungi de liniște între ele.
 - Unde: deschiderea, tensiunea dinaintea faptei, fapta (cel mai tare moment), răsturnarea. `memory_piano` la final.
 - Fiecare moment ține 12–50 s; niciodată două piese lipite, în afară de creșterea spre faptă.

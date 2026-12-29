@@ -260,3 +260,10 @@ if __name__ == "__main__":
         path = os.path.join(OUT, f"track_{name}.wav")
         wavfile.write(path, SR, (np.stack([x, x], 1) * 32767).astype(np.int16))
         print("wrote", path)
+
+
+def heist(seconds=30):
+    """Piesa de la începutul și finalul Siphon Files ep. 001 (heist_design), toate straturile de la prima măsură."""
+    import heist_design as HD
+    x = sum(HD.build_stems(int(np.ceil(seconds / HD.BAR)) + 1, full_from_start=True).values())[:int(seconds * SR)]
+    return x / np.max(np.abs(x)) * .89
