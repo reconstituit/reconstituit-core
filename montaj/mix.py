@@ -52,6 +52,14 @@ G=dict(valuri=valuri,jet=jet,bubuit=bubuit,oras=oras,motor=motor,vant=vant,siren
 for fn,s_,o,d,lv in plan.AMBIANTE:
     fn=G[fn]
     if s_ in START or s_ in L: x=fades(fn(d),.6,.9); put(sfx,x,at(s_,o),10**((lv-loud(x))/20))
+for pre,(fn,lv) in getattr(plan,"AMB_ID",{}).items():   # ambianță automată sub fiecare plan al cărui id începe cu pre; planurile lipite = un singur sunet
+    R=[]
+    for x in SH:
+        if x["id"].startswith(pre):
+            q=[x["t0"]/tl.FPS,x["t1"]/tl.FPS]
+            if R and q[0]-R[-1][1]<.1: R[-1][1]=q[1]
+            else: R.append(q)
+    for q0,q1 in R: x=fades(G[fn](q1-q0+.9),.35,.8); put(sfx,x,q0-.15,10**((lv-loud(x))/20))
 F=plan.EFECTE
 F=[q for q in F if q[1] in START]
 for n,s_,o,lv in F:
