@@ -1,0 +1,716 @@
+{
+ "b03": {
+  "hash": "cfa32c7bbfa4bddf",
+  "text": "[dismissive, amused] Ne sperie degeaba. Data trecută erau baloane.",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "b07": {
+  "hash": "4448c56f93fd714a",
+  "text": "[calm, tired] Nu știu dacă vine ceva. Știu că, dacă vine, eu sunt de gardă.",
+  "voice": "gbLy9ep70G3JW53cTzFC",
+  "model": "eleven_v4"
+ },
+ "b09": {
+  "hash": "0ff78a8692216ca4",
+  "text": "[firm, annoyed] Nu e războiul nostru. Să ne lase în pace.",
+  "voice": "5asM3ZxsegvXfXI5vqKQ",
+  "model": "eleven_v4"
+ },
+ "b11": {
+  "hash": "cb45dedce764d03d",
+  "text": "[calm, resigned] Ce-o vrea Dumnezeu.",
+  "voice": "2V7k6GOisfFlHlBdz8ec",
+  "model": "eleven_v4"
+ },
+ "d07": {
+  "hash": "703521a16d8e29e5",
+  "text": "[muttering, worried] Unde l-am pus, frate?",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "h02": {
+  "hash": "5afd0746585a0816",
+  "text": "[tense] Nu e războiul meu.",
+  "voice": "5asM3ZxsegvXfXI5vqKQ",
+  "model": "eleven_v4"
+ },
+ "h10": {
+  "hash": "a224b0ad3e874eca",
+  "text": "[quiet, gentle] Ți-e frică?",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "h11": {
+  "hash": "25ca739dbb49a922",
+  "text": "[quiet, sad] Tu ce crezi?",
+  "voice": "5asM3ZxsegvXfXI5vqKQ",
+  "model": "eleven_v4"
+ },
+ "i03": {
+  "hash": "1f4ca5c4db09e204",
+  "text": "[terrified, shouting] Au trecut podul!",
+  "voice": "cD1j5eDqipyIUMIi7Q5e",
+  "model": "eleven_v4"
+ },
+ "i07": {
+  "hash": "e9b0ed04d2336270",
+  "text": "[shouting, commanding] Stați! Cine a filmat asta?",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "i09": {
+  "hash": "d6e8383293f6be57",
+  "text": "[low, suspicious] Ce scrie pe indicatorul ăla?",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "k09": {
+  "hash": "b3d5e72b1b9a441b",
+  "text": "[warm, teasing] Deci acum crezi?",
+  "voice": "gbLy9ep70G3JW53cTzFC",
+  "model": "eleven_v4"
+ },
+ "k10": {
+  "hash": "90d5d75c2add710e",
+  "text": "[dry] Nu.",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "k11": {
+  "hash": "0dc86ff7647ccc73",
+  "text": "[warm, quiet] Dar cheia las-o acolo.",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "a01": {
+  "hash": "00a66e745ef1528c",
+  "text": "Unu și cincizeci și doi, noaptea. Telefoanele sună în tot orașul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a02": {
+  "hash": "1b49cd1c4fd38103",
+  "text": "Un om se uită la telefon. Crede că vine vântul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a03": {
+  "hash": "6500af6692f48f58",
+  "text": "Se culcă la loc.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a04": {
+  "hash": "3a6f866ef8ac4645",
+  "text": "Nu era vântul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a05": {
+  "hash": "f5fe111253572ebf",
+  "text": "Șase minute. Atât a avut Galațiul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a06": {
+  "hash": "43d0e641cbb9aa8a",
+  "text": "S-a întâmplat pe bune, pe douăzeci și nouă mai. Doi oameni au ajuns la spital.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a07": {
+  "hash": "6c14d8ccf5ad70e7",
+  "text": "Drona era rusească. Și a fost una singură.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a08": {
+  "hash": "427563cca2550c54",
+  "text": "De aici încolo, îți arătăm un scenariu. Blocul și oamenii sunt inventați. Legile și cifrele, nu.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a09": {
+  "hash": "206fffb057685970",
+  "text": "E un bloc ca al tău. Zece etaje. Și un adăpost, la subsol.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a10": {
+  "hash": "c06dc70fa2b0111a",
+  "text": "Dacă, într-o noapte, ai avea și tu șase minute?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a11": {
+  "hash": "30c7e4b9de0dd3f4",
+  "text": "Adăpostul e încuiat.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "a12": {
+  "hash": "4129e11667e17ea3",
+  "text": "Cine are cheia?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b01": {
+  "hash": "0922d6970289eca2",
+  "text": "Cheia e la Dumitru, administratorul. O ține într-un borcan, printre șuruburi.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b02": {
+  "hash": "37ca76d479774369",
+  "text": "Dumitru e convins că nu vine niciun război.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b04": {
+  "hash": "0f7529c54fe1239b",
+  "text": "Și are dreptate. Pe cincisprezece decembrie, paisprezece județe au primit alerta. Erau două baloane meteorologice.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b05": {
+  "hash": "14312c30de8a9695",
+  "text": "Mesajul plecase înainte să se știe ce e pe cer.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b06": {
+  "hash": "bd28caecbfe26354",
+  "text": "La patru stă Irina. Asistentă. Ea nu se ceartă cu nimeni.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b08": {
+  "hash": "907c536ec31b938c",
+  "text": "La doi, Radu. Șofer. Treizeci și patru de ani.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b10": {
+  "hash": "8c9beee451680eb6",
+  "text": "Și tatăl Irinei, care le aude pe toate și își vede de rebus.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b12": {
+  "hash": "c9f85197c1dc6fb0",
+  "text": "Patru oameni. Patru păreri. Aceeași scară.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "b13": {
+  "hash": "6f6c6455ed4f20d3",
+  "text": "Poate te-ai recunoscut deja în unul dintre ei.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c01": {
+  "hash": "c95dc7236c69be81",
+  "text": "Ce știm sigur?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c02": {
+  "hash": "02f5247b4155c2e2",
+  "text": "Că războiul din Ucraina, pornit de Rusia, se aude de pe malul nostru.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c03": {
+  "hash": "8f860285775be4ab",
+  "text": "Pe optsprezece decembrie, lângă Sulina, dronele au lovit trei nave comerciale.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c04": {
+  "hash": "d3d8c2e076483a47",
+  "text": "Între douăzeci și șase și douăzeci și nouă decembrie, Tulcea și Galațiul au primit treisprezece alerte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c05": {
+  "hash": "9bc1b52ddb664ad7",
+  "text": "Pe douăzeci și opt, serviciul rus de informații a spus unde ar cădea primele lovituri. Pe radare din Polonia și din România.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c06": {
+  "hash": "ce141ecfbce627e3",
+  "text": "Dacă NATO ar ataca Rusia. Acel „dacă” contează.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c07": {
+  "hash": "a471be50bf54029c",
+  "text": "Șeful Armatei Române spunea, în două mii douăzeci și cinci, că un atac direct e puțin probabil. Dar nu exclus.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c08": {
+  "hash": "1dd545b1ca787c59",
+  "text": "Deci nimeni nu-ți poate spune cinstit „vine”. Și nimeni nu-ți poate spune „sigur nu”.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c09": {
+  "hash": "c14435b8f7b36224",
+  "text": "Rămâne o întrebare mai mică. Și mai folositoare. Ce faci în primele șase minute?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d01": {
+  "hash": "775b88a33473d3af",
+  "text": "Unu și cincizeci și doi. Blocul doarme.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d02": {
+  "hash": "23cb954f38e605fd",
+  "text": "Întâi, telefoanele. Apoi, sirena. Cincisprezece sunete scurte. Așa sună alarma aeriană.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d03": {
+  "hash": "3382b30b7386313b",
+  "text": "Irina are de ales. Patru etaje pe scări, cu un om de șaptezeci și opt de ani. Sau holul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d04": {
+  "hash": "b7fdd8213e40dc19",
+  "text": "Sfatul oficial e simplu. Adăpost, dacă ajungi. Dacă nu, înăuntru. Departe de geamuri și de zidurile dinspre stradă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d05": {
+  "hash": "89b341fb68e5c95c",
+  "text": "Radu e la balcon. Filmează.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d06": {
+  "hash": "69664a8d3258be24",
+  "text": "Dumitru caută borcanul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d08": {
+  "hash": "f3bb8d6b040c22cd",
+  "text": "Trei minute.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d09": {
+  "hash": "153a6472c724c512",
+  "text": "Scara se umple. Papuci. Pături. O pisică într-un rucsac.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d10": {
+  "hash": "e8090f1840b4fec5",
+  "text": "Cinci.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "d11": {
+  "hash": "f50b52ecb9389483",
+  "text": "Cheia intră în lacăt. Și nu se învârte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e01": {
+  "hash": "ee0a8304d32412c6",
+  "text": "A doua oară, se învârte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e02": {
+  "hash": "7149bb9ab1f2ddb2",
+  "text": "Înăuntru: biciclete. Borcane. O canapea. Un brad de plastic.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e03": {
+  "hash": "1bd0122ca82c9f65",
+  "text": "România are șase mii cinci sute cincizeci și opt de adăposturi. Pe hârtie.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e04": {
+  "hash": "98fb072ad74d07fc",
+  "text": "În noiembrie, erau complet funcționale o mie patruzeci și două.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e05": {
+  "hash": "c2c00194986b06c5",
+  "text": "Un subsol ocupat trebuie golit în douăzeci și patru de ore.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e06": {
+  "hash": "5e8d7810afe7f691",
+  "text": "Ei au avut șase minute.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e07": {
+  "hash": "8913bde5b971d8fe",
+  "text": "La Kiev, în prima dimineață, oamenii au coborât la metrou. Cu pături, cu medicamente, cu animalele în brațe.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e08": {
+  "hash": "c17ef2fd2366b3d5",
+  "text": "Mulți nu crezuseră nici ei că vine.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e09": {
+  "hash": "1e533e3121185ae2",
+  "text": "Sus se aude o bubuitură. Departe.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e10": {
+  "hash": "5cec66f63d6e12e9",
+  "text": "Nu mai spune nimeni nimic. Dumitru mută canapeaua.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f01": {
+  "hash": "eb0705ae7d6bdd5f",
+  "text": "Dimineață. Blocul e întreg. Orașul e întreg.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f02": {
+  "hash": "1856e1c0e7a031d0",
+  "text": "Dar jumătate de cartier e la coadă. La bancomat. La benzină. La farmacie.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f03": {
+  "hash": "5135fecc1e15d741",
+  "text": "Radu pune mâna pe ultimele baxuri de apă. În spatele lui, o femeie cu un copil se uită la raftul gol.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f04": {
+  "hash": "50909e9cc6fe2bb6",
+  "text": "Nu lipsa a golit raftul. Graba.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f05": {
+  "hash": "10ad032532908104",
+  "text": "Așa a fost și la Kiev, din prima zi.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f06": {
+  "hash": "351f14da748571a7",
+  "text": "Dar ceva n-a căzut. Cardurile. Banca centrală avea un plan făcut dinainte, iar plățile au mers.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f07": {
+  "hash": "702e47729c562c95",
+  "text": "Asta înseamnă pregătire. Nici n-o observi. Doar că merge cardul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "f08": {
+  "hash": "80930feb428e81fc",
+  "text": "Radu se întoarce. Îi pune femeii un bax în brațe. Fără o vorbă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g01": {
+  "hash": "1ee6273e1bfaf908",
+  "text": "La București se hotărăște.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g02": {
+  "hash": "c14f6b4149e2c033",
+  "text": "Președintele poate institui starea de asediu. Prin decret, semnat și de premier. Apoi, în cel mult cinci zile, cere votul Parlamentului.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g03": {
+  "hash": "1f06ef00998dc5c5",
+  "text": "La Kiev, din prima seară, între zece noaptea și șapte dimineața n-ai mai avut voie pe stradă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g04": {
+  "hash": "0cbeec87cd8cd122",
+  "text": "Apoi, NATO. Articolul cinci. Toată lumea a auzit de el. Puțini l-au citit.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g05": {
+  "hash": "aaff4ec53af51564",
+  "text": "Spune că un atac asupra unuia e un atac asupra tuturor. Adevărat.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g06": {
+  "hash": "a312bd2e9981e043",
+  "text": "Dar mai spune că fiecare ajută așa cum crede că e nevoie.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g07": {
+  "hash": "711216330d7e35cd",
+  "text": "Poate trimite mult. Poate trimite puțin.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g08": {
+  "hash": "09ec6ca2478186cb",
+  "text": "A fost folosit o singură dată. După unsprezece septembrie. Pentru America.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g09": {
+  "hash": "abb224312a55136e",
+  "text": "La noi erau deja, în două mii douăzeci și cinci, vreo mie cinci sute de militari aliați. Și s-a exersat cum ajung la cinci mii.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "g10": {
+  "hash": "ab97bb8c52c4f8a2",
+  "text": "Dar până vin, trec zile. Iar primele zile sunt ale noastre.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h01": {
+  "hash": "956a727d6dcfa86b",
+  "text": "A doua zi, cineva bate la Radu.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h03": {
+  "hash": "e2634d3fcb9b4a9a",
+  "text": "Dar legea nu întreabă al cui e. La mobilizare, la război sau în stare de asediu, armata redevine obligatorie.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h04": {
+  "hash": "59f02370f117dce2",
+  "text": "Pentru bărbații apți, între douăzeci și treizeci și cinci de ani. Și pot fi chemați rezerviștii.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h05": {
+  "hash": "c6e82932e70b4201",
+  "text": "Are și scutiri. De pildă, pentru cel care e singurul sprijin al unei familii în nevoie.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h06": {
+  "hash": "ea3bbc8a286b0803",
+  "text": "Și are loc pentru cine nu poate, din credință sau din conștiință, să ridice arma. Slujește altfel.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h07": {
+  "hash": "74afde2c93486981",
+  "text": "Mașina lui poate fi luată. Temporar. Cu acte și cu despăgubire.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h08": {
+  "hash": "1512560b442df92b",
+  "text": "Radu are treizeci și patru de ani.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h09": {
+  "hash": "d6426813cd0abcc1",
+  "text": "Se așază pe trepte, lângă Dumitru.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "h12": {
+  "hash": "afe4e52c7294e44d",
+  "text": "Dumitru îi dă jumătate de covrig.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i01": {
+  "hash": "4a538162b129634f",
+  "text": "A doua noapte. Curentul cade.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i02": {
+  "hash": "5338551231627862",
+  "text": "Pe telefoane apare un filmuleț. Patruzeci de secunde. Coloane de mașini, pe un pod.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i04": {
+  "hash": "c657a4440e10cbf0",
+  "text": "Îl trimite unul care se temea de război. Și unul care râdea de el.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i05": {
+  "hash": "8d311967d7068dff",
+  "text": "În câteva minute, toată scara fuge. Genți. Copii. Cineva cade.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i06": {
+  "hash": "cae73dbe5ff6fdda",
+  "text": "Irina strigă. N-o aude nimeni.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i08": {
+  "hash": "7489780d12f3cea5",
+  "text": "Dumitru nu crede nimic pe cuvânt. Așa că nu crede nici asta.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i10": {
+  "hash": "9eb8810b01911133",
+  "text": "Nu scria în română. Filmulețul era vechi. Din altă țară.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i11": {
+  "hash": "f0f49fe81c86fb82",
+  "text": "Se întâmplă pe bune. În primele paisprezece ore ale războiului din Ucraina, verificatorii găsiseră deja treizeci și patru de informații false.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i12": {
+  "hash": "f801542307a51a44",
+  "text": "În noaptea aceea, peste bloc n-a căzut nimic. Și totuși, era să moară oameni.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "i13": {
+  "hash": "77bfe60d9a7450e8",
+  "text": "I-a oprit omul care nu crede orice.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "j01": {
+  "hash": "17118b25216d4e68",
+  "text": "A treia dimineață. Irina se întoarce din gardă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "j02": {
+  "hash": "406e5324d5378002",
+  "text": "Radu cară apă la etajele de sus. Dumitru a golit subsolul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "j03": {
+  "hash": "7f625418a70e6a75",
+  "text": "Tatăl ei s-a rugat două nopți la rând. Și a ținut lanterna.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "j04": {
+  "hash": "b5eaaa879ecfcac2",
+  "text": "Nimeni n-a întrebat pe nimeni cu cine votează.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "j05": {
+  "hash": "259f1dd9c66e3fb7",
+  "text": "Au trecut șaptezeci și două de ore.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "j06": {
+  "hash": "cc6305a845169120",
+  "text": "Exact pentru atât îți spun și autoritățile să te poți descurca singur. Trei zile.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k01": {
+  "hash": "802d224c60d1bed6",
+  "text": "Acum, dă timpul înapoi.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k02": {
+  "hash": "eb658222b0d758ef",
+  "text": "Unu și cincizeci și doi. Același bloc. Aceleași telefoane.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k03": {
+  "hash": "a9568fb3ffb886f8",
+  "text": "Dar, cu o săptămână înainte, au pus câteva lucruri la locul lor.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k04": {
+  "hash": "3dacbfc151fee8c8",
+  "text": "Apă. Patru litri de om, pe zi.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k05": {
+  "hash": "2644f37bca50113b",
+  "text": "Un rucsac la ușă. Lanternă, medicamente, acte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k06": {
+  "hash": "453c53ce3380acbd",
+  "text": "Un loc de întâlnire, dacă nu mai merg telefoanele.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k07": {
+  "hash": "a16b6a9af1da9d3d",
+  "text": "Și o cheie, într-un cui, la intrare. Cu etichetă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k08": {
+  "hash": "0a3532b573eb6956",
+  "text": "Scara coboară. Fără să alerge. Jos e lumină.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k12": {
+  "hash": "36b73078ac199389",
+  "text": "Poate nu va suna niciodată. La asta sperăm toți.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k13": {
+  "hash": "c2371266e86a106c",
+  "text": "Și atunci rămâi cu un subsol curat, cu niște apă și cu un vecin pe care îl știi pe nume.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k14": {
+  "hash": "01215a59c904e712",
+  "text": "Galațiul a avut șase minute.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "k15": {
+  "hash": "151a9405ada7dce7",
+  "text": "Întreabă mâine. La tine în bloc, cine are cheia?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
