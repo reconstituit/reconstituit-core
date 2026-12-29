@@ -1,0 +1,492 @@
+[
+ {
+  "id": "b03",
+  "text": "[dismissive, amused] Ne sperie degeaba. Data trecută erau baloane.",
+  "voice": "jZnpFkNYb90WJdOz4bBb"
+ },
+ {
+  "id": "b07",
+  "text": "[calm, tired] Nu știu dacă vine ceva. Știu că, dacă vine, eu sunt de gardă.",
+  "voice": "gbLy9ep70G3JW53cTzFC"
+ },
+ {
+  "id": "b09",
+  "text": "[firm, annoyed] Nu e războiul nostru. Să ne lase în pace.",
+  "voice": "5asM3ZxsegvXfXI5vqKQ"
+ },
+ {
+  "id": "b11",
+  "text": "[calm, resigned] Ce-o vrea Dumnezeu.",
+  "voice": "2V7k6GOisfFlHlBdz8ec"
+ },
+ {
+  "id": "d07",
+  "text": "[muttering, worried] Unde l-am pus, frate?",
+  "voice": "jZnpFkNYb90WJdOz4bBb"
+ },
+ {
+  "id": "h02",
+  "text": "[tense] Nu e războiul meu.",
+  "voice": "5asM3ZxsegvXfXI5vqKQ"
+ },
+ {
+  "id": "h10",
+  "text": "[quiet, gentle] Ți-e frică?",
+  "voice": "jZnpFkNYb90WJdOz4bBb"
+ },
+ {
+  "id": "h11",
+  "text": "[quiet, sad] Tu ce crezi?",
+  "voice": "5asM3ZxsegvXfXI5vqKQ"
+ },
+ {
+  "id": "i03",
+  "text": "[terrified, shouting] Au trecut podul!",
+  "voice": "cD1j5eDqipyIUMIi7Q5e"
+ },
+ {
+  "id": "i07",
+  "text": "[shouting, commanding] Stați! Cine a filmat asta?",
+  "voice": "jZnpFkNYb90WJdOz4bBb"
+ },
+ {
+  "id": "i09",
+  "text": "[low, suspicious] Ce scrie pe indicatorul ăla?",
+  "voice": "jZnpFkNYb90WJdOz4bBb"
+ },
+ {
+  "id": "k09",
+  "text": "[warm, teasing] Deci acum crezi?",
+  "voice": "gbLy9ep70G3JW53cTzFC"
+ },
+ {
+  "id": "k10",
+  "text": "[dry] Nu.",
+  "voice": "jZnpFkNYb90WJdOz4bBb"
+ },
+ {
+  "id": "k11",
+  "text": "[warm, quiet] Dar cheia las-o acolo.",
+  "voice": "jZnpFkNYb90WJdOz4bBb"
+ },
+ {
+  "id": "a01",
+  "text": "Unu și cincizeci și doi, noaptea. Telefoanele sună în tot orașul."
+ },
+ {
+  "id": "a02",
+  "text": "Un om se uită la telefon. Crede că vine vântul."
+ },
+ {
+  "id": "a03",
+  "text": "Se culcă la loc."
+ },
+ {
+  "id": "a04",
+  "text": "Nu era vântul."
+ },
+ {
+  "id": "a05",
+  "text": "Șase minute. Atât a avut Galațiul."
+ },
+ {
+  "id": "a06",
+  "text": "S-a întâmplat pe bune, pe douăzeci și nouă mai. Doi oameni au ajuns la spital."
+ },
+ {
+  "id": "a07",
+  "text": "Drona era rusească. Și a fost una singură."
+ },
+ {
+  "id": "a08",
+  "text": "De aici încolo, îți arătăm un scenariu. Blocul și oamenii sunt inventați. Legile și cifrele, nu."
+ },
+ {
+  "id": "a09",
+  "text": "E un bloc ca al tău. Zece etaje. Și un adăpost, la subsol."
+ },
+ {
+  "id": "a10",
+  "text": "Dacă, într-o noapte, ai avea și tu șase minute?"
+ },
+ {
+  "id": "a11",
+  "text": "Adăpostul e încuiat."
+ },
+ {
+  "id": "a12",
+  "text": "Cine are cheia?"
+ },
+ {
+  "id": "b01",
+  "text": "Cheia e la Dumitru, administratorul. O ține într-un borcan, printre șuruburi."
+ },
+ {
+  "id": "b02",
+  "text": "Dumitru e convins că nu vine niciun război."
+ },
+ {
+  "id": "b04",
+  "text": "Și are dreptate. Pe cincisprezece decembrie, paisprezece județe au primit alerta. Erau două baloane meteorologice."
+ },
+ {
+  "id": "b05",
+  "text": "Mesajul plecase înainte să se știe ce e pe cer."
+ },
+ {
+  "id": "b06",
+  "text": "La patru stă Irina. Asistentă. Ea nu se ceartă cu nimeni."
+ },
+ {
+  "id": "b08",
+  "text": "La doi, Radu. Șofer. Treizeci și patru de ani."
+ },
+ {
+  "id": "b10",
+  "text": "Și tatăl Irinei, care le aude pe toate și își vede de rebus."
+ },
+ {
+  "id": "b12",
+  "text": "Patru oameni. Patru păreri. Aceeași scară."
+ },
+ {
+  "id": "b13",
+  "text": "Poate te-ai recunoscut deja în unul dintre ei."
+ },
+ {
+  "id": "c01",
+  "text": "Ce știm sigur?"
+ },
+ {
+  "id": "c02",
+  "text": "Că războiul din Ucraina, pornit de Rusia, se aude de pe malul nostru."
+ },
+ {
+  "id": "c03",
+  "text": "Pe optsprezece decembrie, lângă Sulina, dronele au lovit trei nave comerciale."
+ },
+ {
+  "id": "c04",
+  "text": "Între douăzeci și șase și douăzeci și nouă decembrie, Tulcea și Galațiul au primit treisprezece alerte."
+ },
+ {
+  "id": "c05",
+  "text": "Pe douăzeci și opt, serviciul rus de informații a spus unde ar cădea primele lovituri. Pe radare din Polonia și din România."
+ },
+ {
+  "id": "c06",
+  "text": "Dacă NATO ar ataca Rusia. Acel „dacă” contează."
+ },
+ {
+  "id": "c07",
+  "text": "Șeful Armatei Române spunea, în două mii douăzeci și cinci, că un atac direct e puțin probabil. Dar nu exclus."
+ },
+ {
+  "id": "c08",
+  "text": "Deci nimeni nu-ți poate spune cinstit „vine”. Și nimeni nu-ți poate spune „sigur nu”."
+ },
+ {
+  "id": "c09",
+  "text": "Rămâne o întrebare mai mică. Și mai folositoare. Ce faci în primele șase minute?"
+ },
+ {
+  "id": "d01",
+  "text": "Unu și cincizeci și doi. Blocul doarme."
+ },
+ {
+  "id": "d02",
+  "text": "Întâi, telefoanele. Apoi, sirena. Cincisprezece sunete scurte. Așa sună alarma aeriană."
+ },
+ {
+  "id": "d03",
+  "text": "Irina are de ales. Patru etaje pe scări, cu un om de șaptezeci și opt de ani. Sau holul."
+ },
+ {
+  "id": "d04",
+  "text": "Sfatul oficial e simplu. Adăpost, dacă ajungi. Dacă nu, înăuntru. Departe de geamuri și de zidurile dinspre stradă."
+ },
+ {
+  "id": "d05",
+  "text": "Radu e la balcon. Filmează."
+ },
+ {
+  "id": "d06",
+  "text": "Dumitru caută borcanul."
+ },
+ {
+  "id": "d08",
+  "text": "Trei minute."
+ },
+ {
+  "id": "d09",
+  "text": "Scara se umple. Papuci. Pături. O pisică într-un rucsac."
+ },
+ {
+  "id": "d10",
+  "text": "Cinci."
+ },
+ {
+  "id": "d11",
+  "text": "Cheia intră în lacăt. Și nu se învârte."
+ },
+ {
+  "id": "e01",
+  "text": "A doua oară, se învârte."
+ },
+ {
+  "id": "e02",
+  "text": "Înăuntru: biciclete. Borcane. O canapea. Un brad de plastic."
+ },
+ {
+  "id": "e03",
+  "text": "România are șase mii cinci sute cincizeci și opt de adăposturi. Pe hârtie."
+ },
+ {
+  "id": "e04",
+  "text": "În noiembrie, erau complet funcționale o mie patruzeci și două."
+ },
+ {
+  "id": "e05",
+  "text": "Un subsol ocupat trebuie golit în douăzeci și patru de ore."
+ },
+ {
+  "id": "e06",
+  "text": "Ei au avut șase minute."
+ },
+ {
+  "id": "e07",
+  "text": "La Kiev, în prima dimineață, oamenii au coborât la metrou. Cu pături, cu medicamente, cu animalele în brațe."
+ },
+ {
+  "id": "e08",
+  "text": "Mulți nu crezuseră nici ei că vine."
+ },
+ {
+  "id": "e09",
+  "text": "Sus se aude o bubuitură. Departe."
+ },
+ {
+  "id": "e10",
+  "text": "Nu mai spune nimeni nimic. Dumitru mută canapeaua."
+ },
+ {
+  "id": "f01",
+  "text": "Dimineață. Blocul e întreg. Orașul e întreg."
+ },
+ {
+  "id": "f02",
+  "text": "Dar jumătate de cartier e la coadă. La bancomat. La benzină. La farmacie."
+ },
+ {
+  "id": "f03",
+  "text": "Radu pune mâna pe ultimele baxuri de apă. În spatele lui, o femeie cu un copil se uită la raftul gol."
+ },
+ {
+  "id": "f04",
+  "text": "Nu lipsa a golit raftul. Graba."
+ },
+ {
+  "id": "f05",
+  "text": "Așa a fost și la Kiev, din prima zi."
+ },
+ {
+  "id": "f06",
+  "text": "Dar ceva n-a căzut. Cardurile. Banca centrală avea un plan făcut dinainte, iar plățile au mers."
+ },
+ {
+  "id": "f07",
+  "text": "Asta înseamnă pregătire. Nici n-o observi. Doar că merge cardul."
+ },
+ {
+  "id": "f08",
+  "text": "Radu se întoarce. Îi pune femeii un bax în brațe. Fără o vorbă."
+ },
+ {
+  "id": "g01",
+  "text": "La București se hotărăște."
+ },
+ {
+  "id": "g02",
+  "text": "Președintele poate institui starea de asediu. Prin decret, semnat și de premier. Apoi, în cel mult cinci zile, cere votul Parlamentului."
+ },
+ {
+  "id": "g03",
+  "text": "La Kiev, din prima seară, între zece noaptea și șapte dimineața n-ai mai avut voie pe stradă."
+ },
+ {
+  "id": "g04",
+  "text": "Apoi, NATO. Articolul cinci. Toată lumea a auzit de el. Puțini l-au citit."
+ },
+ {
+  "id": "g05",
+  "text": "Spune că un atac asupra unuia e un atac asupra tuturor. Adevărat."
+ },
+ {
+  "id": "g06",
+  "text": "Dar mai spune că fiecare ajută așa cum crede că e nevoie."
+ },
+ {
+  "id": "g07",
+  "text": "Poate trimite mult. Poate trimite puțin."
+ },
+ {
+  "id": "g08",
+  "text": "A fost folosit o singură dată. După unsprezece septembrie. Pentru America."
+ },
+ {
+  "id": "g09",
+  "text": "La noi erau deja, în două mii douăzeci și cinci, vreo mie cinci sute de militari aliați. Și s-a exersat cum ajung la cinci mii."
+ },
+ {
+  "id": "g10",
+  "text": "Dar până vin, trec zile. Iar primele zile sunt ale noastre."
+ },
+ {
+  "id": "h01",
+  "text": "A doua zi, cineva bate la Radu."
+ },
+ {
+  "id": "h03",
+  "text": "Dar legea nu întreabă al cui e. La mobilizare, la război sau în stare de asediu, armata redevine obligatorie."
+ },
+ {
+  "id": "h04",
+  "text": "Pentru bărbații apți, între douăzeci și treizeci și cinci de ani. Și pot fi chemați rezerviștii."
+ },
+ {
+  "id": "h05",
+  "text": "Are și scutiri. De pildă, pentru cel care e singurul sprijin al unei familii în nevoie."
+ },
+ {
+  "id": "h06",
+  "text": "Și are loc pentru cine nu poate, din credință sau din conștiință, să ridice arma. Slujește altfel."
+ },
+ {
+  "id": "h07",
+  "text": "Mașina lui poate fi luată. Temporar. Cu acte și cu despăgubire."
+ },
+ {
+  "id": "h08",
+  "text": "Radu are treizeci și patru de ani."
+ },
+ {
+  "id": "h09",
+  "text": "Se așază pe trepte, lângă Dumitru."
+ },
+ {
+  "id": "h12",
+  "text": "Dumitru îi dă jumătate de covrig."
+ },
+ {
+  "id": "i01",
+  "text": "A doua noapte. Curentul cade."
+ },
+ {
+  "id": "i02",
+  "text": "Pe telefoane apare un filmuleț. Patruzeci de secunde. Coloane de mașini, pe un pod."
+ },
+ {
+  "id": "i04",
+  "text": "Îl trimite unul care se temea de război. Și unul care râdea de el."
+ },
+ {
+  "id": "i05",
+  "text": "În câteva minute, toată scara fuge. Genți. Copii. Cineva cade."
+ },
+ {
+  "id": "i06",
+  "text": "Irina strigă. N-o aude nimeni."
+ },
+ {
+  "id": "i08",
+  "text": "Dumitru nu crede nimic pe cuvânt. Așa că nu crede nici asta."
+ },
+ {
+  "id": "i10",
+  "text": "Nu scria în română. Filmulețul era vechi. Din altă țară."
+ },
+ {
+  "id": "i11",
+  "text": "Se întâmplă pe bune. În primele paisprezece ore ale războiului din Ucraina, verificatorii găsiseră deja treizeci și patru de informații false."
+ },
+ {
+  "id": "i12",
+  "text": "În noaptea aceea, peste bloc n-a căzut nimic. Și totuși, era să moară oameni."
+ },
+ {
+  "id": "i13",
+  "text": "I-a oprit omul care nu crede orice."
+ },
+ {
+  "id": "j01",
+  "text": "A treia dimineață. Irina se întoarce din gardă."
+ },
+ {
+  "id": "j02",
+  "text": "Radu cară apă la etajele de sus. Dumitru a golit subsolul."
+ },
+ {
+  "id": "j03",
+  "text": "Tatăl ei s-a rugat două nopți la rând. Și a ținut lanterna."
+ },
+ {
+  "id": "j04",
+  "text": "Nimeni n-a întrebat pe nimeni cu cine votează."
+ },
+ {
+  "id": "j05",
+  "text": "Au trecut șaptezeci și două de ore."
+ },
+ {
+  "id": "j06",
+  "text": "Exact pentru atât îți spun și autoritățile să te poți descurca singur. Trei zile."
+ },
+ {
+  "id": "k01",
+  "text": "Acum, dă timpul înapoi."
+ },
+ {
+  "id": "k02",
+  "text": "Unu și cincizeci și doi. Același bloc. Aceleași telefoane."
+ },
+ {
+  "id": "k03",
+  "text": "Dar, cu o săptămână înainte, au pus câteva lucruri la locul lor."
+ },
+ {
+  "id": "k04",
+  "text": "Apă. Patru litri de om, pe zi."
+ },
+ {
+  "id": "k05",
+  "text": "Un rucsac la ușă. Lanternă, medicamente, acte."
+ },
+ {
+  "id": "k06",
+  "text": "Un loc de întâlnire, dacă nu mai merg telefoanele."
+ },
+ {
+  "id": "k07",
+  "text": "Și o cheie, într-un cui, la intrare. Cu etichetă."
+ },
+ {
+  "id": "k08",
+  "text": "Scara coboară. Fără să alerge. Jos e lumină."
+ },
+ {
+  "id": "k12",
+  "text": "Poate nu va suna niciodată. La asta sperăm toți."
+ },
+ {
+  "id": "k13",
+  "text": "Și atunci rămâi cu un subsol curat, cu niște apă și cu un vecin pe care îl știi pe nume."
+ },
+ {
+  "id": "k14",
+  "text": "Galațiul a avut șase minute."
+ },
+ {
+  "id": "k15",
+  "text": "Întreabă mâine. La tine în bloc, cine are cheia?"
+ }
+]
