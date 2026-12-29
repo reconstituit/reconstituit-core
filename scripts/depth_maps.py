@@ -1,18 +1,12 @@
-"""Depth maps for the illustrations (Depth Anything V2 Small, Apache-2.0, CPU).
-Usage: python scripts/depth_maps.py <list.json> <renders_dir> <out_dir>  -> <out>/<id>_depth.png (16-bit, near = bright)"""
-import json, os, sys, time
-import numpy as np
+"""python scripts/depth_maps.py <part> <of> [id…]: hărți de adâncime (Depth Anything V2 Small, CPU) pentru r/img/*.jpg -> out/<id>.png (8 biți, 1024x576, netezite)"""
+import sys,glob,os,numpy as np,cv2
 from PIL import Image
 from transformers import pipeline
-
-items, src, out = json.load(open(sys.argv[1])), sys.argv[2], sys.argv[3]
-os.makedirs(out, exist_ok=True)
-pipe = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device=-1)
-for it in items:
-    t = time.time()
-    img = Image.open(os.path.join(src, it + ".png")).convert("RGB")
-    d = pipe(img)["predicted_depth"].squeeze().numpy().astype(np.float32)
-    d = (d - d.min()) / max(1e-6, d.max() - d.min())
-    dm = Image.fromarray((d * 65535).astype(np.uint16)).resize(img.size, Image.BICUBIC)
-    dm.save(os.path.join(out, it.split("/")[-1] + "_depth.png"))
-    print(it, round(time.time() - t, 1), flush=True)
+A=[a for a in sys.argv[1:] if not a.startswith("src=")]; os.environ.update({"SRC":a[4:] for a in sys.argv if a.startswith("src=")})
+p,n=int(A[0]),int(A[1]);only=A[2:]
+SRC=os.environ.get("SRC","r/img"); F=sorted(glob.glob(SRC+"/*.jpg"));F=[f for f in F if not only or os.path.basename(f)[:-4] in only][p::n]
+pipe=pipeline("depth-estimation",model="depth-anything/Depth-Anything-V2-Small-hf",device=-1)
+for f in F:
+    d=pipe(Image.open(f).convert("RGB"))["predicted_depth"].squeeze().numpy().astype(np.float32)
+    d=(d-d.min())/max(1e-6,d.max()-d.min()); d=cv2.GaussianBlur(cv2.resize(d,(1024,576),interpolation=cv2.INTER_CUBIC),(0,0),3)
+    cv2.imwrite("out/"+os.path.basename(f)[:-4]+".png",np.clip(d*255,0,255).astype(np.uint8)); print(f,flush=True)
