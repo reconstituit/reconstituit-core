@@ -8,5 +8,5 @@
 | Avionul U-2 (1962) | 15,11 m lungime, 24,38 m anvergură; desen în trei vederi | thisdayinaviation.com, migflug.com; aviastar.org (doar cote) | model gata: ep003 `blender/u2_3d.py` |
 | F-35A, GBU-39 | de căutat | | de căutat |
 | ARO 243, Volga GAZ-24, Il-18 | de căutat | | de căutat |
-| Uzina Las Camariocas | coordonate 20.630, -75.050; satelit + relief | cubanew.com (stare: neterminată) | de făcut |
+| Uzina Las Camariocas (proiectul CAME-1, la est de Punta Gorda) | **coordonate corectate: 20.6140, -74.8335**; amplasarea clădirilor citită din satelit, 113 px = 100 m; două coșuri, 12 silozuri, schelete de oțel și 11 decantoare se văd și azi, în junglă | Google Maps (doar cote); EcuRed „Moa” (CAME-1, oprită) | model gata: ep003 `blender/uzina3d.py` |
 | Portul Havanei, șantierul Granma | relief din `renders:relief` (ep. 003), hartă | | parțial |

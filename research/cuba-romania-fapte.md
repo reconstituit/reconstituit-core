@@ -22,6 +22,7 @@
 | Gradul de finalizare diferă: ~80 % (1998), ~75 % (USGS 1997), „două treimi” (USGS 2015) → se spune „vreo șaptezeci–optzeci la sută” | idem |
 | 2007: societate mixtă cu Venezuela; pornire așteptată în 2013; USGS 2015: nicio informație că ar fi pornit | miningweekly 2010, ENR, USGS FS 2015-3032 |
 | Starea de azi: „idle / never completed” după un atlas de investiții; fără sursă oficială recentă | cubanew.com → se spune „n-am găsit nicio dovadă că a pornit” |
+| **Satelit (29 dec 2026): uzina se vede, neterminată și acoperită de vegetație**, la 20.6140, -74.8335, marcată „Camariocas”; lângă ea, „Dique Antigua Came 1” | Google Maps; EcuRed confirmă numele CAME-1 |
 | Moa: uzină americană (Freeport) înainte de Castro | CIA, raport fotografic declasificat |
 De verificat înainte de voce: 1959–1962 (exilați, sprijin aerian, raza rachetelor) la JFK Library; ce utilaje a trimis România; imagini de arhivă 1972/1973.
 
