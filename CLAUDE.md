@@ -32,7 +32,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 10. Fără date personale și fără secrete în fișiere, loguri sau istoric.
 12. **Claude nu deschide videourile noastre în player** (proprietarul, 28 dec 2026, 16:15: o vizionare de câteva secunde strică retenția): nici pe YouTube (inclusiv Shorts), nici pe TikTok sau Instagram. Verificarea după publicare se face din Studio și din lista de postări; datele publice YouTube se citesc fără redare (cerere simplă a paginii, fără cont).
 
-**Deciziile detaliate: `docs/adr/` (001 stil realist, 002 ritm și poveste, 003 oameni/obiecte/mașini, 004 arhiva la rezoluția ei, 005 autonomie, 006 standardul de la ep. 002: 10 puncte obligatorii). Se citesc înaintea oricărui episod.**
+**Deciziile detaliate: `docs/adr/` (001 stil realist, 002 ritm și poveste, 003 oameni/obiecte/mașini, 004 arhiva la rezoluția ei, 005 autonomie, 006 standardul de la ep. 002: 10 puncte obligatorii, 007 mai multă muzică de acțiune, de la ep. 003). Se citesc înaintea oricărui episod.**
 
 ## 4. Unelte
 | Unde | Ce |
@@ -94,6 +94,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-29 | **Proprietarul (00:44–00:45): Cuba are acord complet** (ElevenLabs, Hugging Face, Mac), aceleași reguli ca ep. 001 și ADR-urile; documentare din toată presa internațională, cu ultimele noutăți |
 | 2026-12-29 | Tren: travelling final 1080p în două variante, noapte cu ușa închisă (Brașov) și zi cu ușa deschisă (Rădulești); ușa jandarmilor întredeschisă, cu lumină, ca vagonul să nu pară gol. 10 replici în plus (99 în total) |
 | 2026-12-29 | Cuba: scenariu v3 pe presa internațională; vocea cap. 1–7 generată (`renders:voice/cuba`, 65 de replici, 5:35). Cap. 8 se scrie după Consiliul de Securitate (29 dec, 17:00). Durata trebuie să treacă de 8 minute. Trenul: 99 + 3 replici gata, cele două travelling-uri 1080p în randare. **Urmează la ambele:** transcriere de control, plan de cadre (ADR 001–006), imagini, clipuri, montaj |
+| 2026-12-29 | **Proprietarul (12:07): ep. 002 îi place și rămâne așa; de la următorul, mai multă muzică de acțiune, ca la Siphon Files** → `docs/adr/007-muzica-de-actiune.md`, aplicat deja la Cuba |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
