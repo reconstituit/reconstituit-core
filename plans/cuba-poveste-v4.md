@@ -9,4 +9,5 @@ Firul: **uzina neterminată**. Deschide enigma („ce caută utilaje românești
 6. **Drumul spre 2026** (2:30): sovieticii pleacă, petrolul se oprește, rețeaua cade, dronele, ambele versiuni.
 7. **Finalul** (0:30): înapoi în port, apoi la uzină.
 Decoruri 3D: Havana noaptea; Malecón; port și șantier naval; plaja; rampa din 1962 (sol și aer); navele blocadei; avionul peste Himalaya; sala Kremlinului; New York 1963; Bucureștiul anilor '70; nava de marfă; uzina; centrala oprită; harta în relief.
-Mișcare obligatorie în fiecare plan: cameră plus cel puțin un element din scenă. Oameni: siluete, din spate, de departe. Fără chipuri refăcute.
+**Animat = acțiune în scenă (proprietarul, 13:48):** subiectul planului face ceva (avionul zboară, nava taie valurile, rampa se ridică, bomba cade și clădirea se rupe). Interzis: cadru 3D randat o dată și apoi mărit, plimbat sau trecut prin parallax. Fiecare plan se randează cadru cu cadru, iar mișcarea camerei nu ține loc de acțiune. În planul de cadre, coloana „ce se mișcă” e obligatorie; un plan fără acțiune nu intră.
+Oameni: siluete, din spate, de departe. Fără chipuri refăcute.
