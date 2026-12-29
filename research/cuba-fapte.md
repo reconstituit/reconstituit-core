@@ -41,7 +41,6 @@
 - NYT, analiză vizuală: sisteme cu rază scurtă sau medie, pericol imediat puțin probabil pentru SUA continentală; văzut doar rezumatul (memeorandum)
 - Ora: CBS/CNN dădeau inițial 02:18; se folosește 01:57 (Caine)
 
-România: scoasă din documentar (proprietarul, 23:15).
 
 ## E. Imagini reale
 - 1962: fotografiile U-2 și ale marinei americane: domeniu public (JFK Library)
@@ -88,3 +87,15 @@ Ajung. Puternice: firul atacului, anul 2026. Slab: dovada dronelor, spusă ca î
 | Democrații din Senat depun rezoluție și vor să-i audieze public, sub jurământ, pe Rubio și Hegseth; din 3 ianuarie Senatul se schimbă (Schumer) | MS NOW, 28 dec |
 | Democrații din Camera Reprezentanților: rezoluție săptămâna viitoare (Jeffries, viitor președinte al Camerei) | The Hill, 28 dec |
 **Pentru scenariu:** atacul vine cu 6 zile înainte ca noul Congres să se instaleze (3 ianuarie). E un fapt de calendar, nu o dovadă de motiv; se spune așa.
+
+## I. ONU și ziua a doua (29 dec 2026, 20:15)
+| Fapt | Sursă |
+|---|---|
+| Ședința s-a încheiat **fără vot și fără rezoluție** (briefing public); SUA au drept de veto | Veridica, 29 dec, 19:49 |
+| Guterres: încălcare a dreptului internațional, „reținere maximă”; ultima lui intervenție în Consiliu, mandatul se termină la 31 dec | Veridica; AP/KSAT |
+| Waltz (SUA): Trump a făcut bine; „toate opțiunile” rămân dacă Havana ripostează; a arătat o fotografie cu o dronă | Veridica; AP/KSAT |
+| Nebenzia (Rusia): SUA n-au prezentat nicio dovadă; Fu Cong (China): forță în loc de dreptate | Veridica |
+| Cuba a rupt relațiile și a cerut plecarea diplomaților americani | AP/KSAT |
+| 32 de bombe, F-35; cel puțin 4 depozite (Miami Herald), cel puțin 8 clădiri (Washington Post) | Clash Report |
+| Un rănit, după autoritățile cubaneze | Yahoo AU (live) |
+| România (Dan Neculăescu): angajată față de dreptul internațional și Carta ONU, dialog; **nu condamnă explicit**; 18 români rezidenți | Euronews RO, News.ro, HotNews |
