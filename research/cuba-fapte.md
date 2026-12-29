@@ -69,3 +69,13 @@ Ajung. Puternice: firul atacului, anul 2026. Slab: dovada dronelor, spusă ca î
 | Dronele: mai ales recunoaștere, rază scurtă–medie | NYT prin Yahoo, HuffPost, Newsefir |
 | Consiliul de Securitate: 29 dec, 10:00 New York = 17:00 România | AFP/Arab News, TASS, Le Temps |
 | Bucurie la Miami | piqmarkets; de căutat sursă mai bună |
+
+## G. A patra trecere (29 dec, 03:30): pentru replicile în plus
+| Fapt | Sursă |
+|---|---|
+| Drona portocalie: identificată ca Skywalker X8, model chinezesc ieftin, de hobby (Richard Hann, NTNU, citat de Washington Post) | Stars and Stripes, 28 dec 2026 |
+| Trump: sistemele cubaneze sunt „mai puțin sofisticate”, dar ar exista altele, străine, în fotografii secrete | SOFREP, 28 dec (de confirmat în transcriere) |
+| Din 10 februarie, fără combustibil pentru avioane pe nouă aeroporturi; Air Canada își suspendă zborurile și își aduce acasă ~3.000 de clienți | AP/PBS, Al Jazeera, CNN, 9–10 feb 2026 |
+| Imagini din satelit înainte/după; pagube la portul Havanei | Fox, Yahoo/Reuters, ABC Australia |
+| Díaz-Canel: atac „limitat, dar complet nejustificat”; Cuba nu negociază sub presiune | NPR; ABC Australia |
+| Senatul vrea audierea lui Rubio | ABC Australia (titlu live, de urmărit) |

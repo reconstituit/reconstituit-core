@@ -88,3 +88,11 @@ Capitolul 8 se scrie definitiv după Consiliul de Securitate (29 dec, 17:00 ora 
 > Iar aici e, poate, răspunsul la întrebarea de la început.
 > Dacă totul se oprește la patru depozite, a fost vorba despre drone.
 > Dacă urmează și altele, dronele au fost doar începutul.
+
+## Replici în plus (ciornă, se generează împreună cu cap. 8, după 17:00)
+- cap. 2, după b5: > Din februarie, avioanele care ajung în Cuba nu mai au unde alimenta. Air Canada oprește zborurile și își aduce turiștii acasă.
+- cap. 3, după c5: > În o mie nouă sute șaizeci și unu, o invazie sprijinită de americani eșuează în Golful Porcilor.
+- cap. 5, după e4: > Decolează patru F-35. Avioane făcute ca să fie greu de văzut pe radar.
+- cap. 6, după f4: > Drona portocalie seamănă cu un model chinezesc de hobby. Îl poate cumpăra oricine, de pe internet.
+- cap. 6, după f5: > Trump spune că există și arme mai avansate. Dar că fotografiile acelea sunt secrete.
+- cap. 8: + Senatul american, + ce s-a votat la ONU.
