@@ -1,4 +1,4 @@
-# Descriere v2 (30 dec 2026, 00:16): propunere, nepublicată; așteaptă acordul proprietarului
+# Descriere v2 (aprobată de proprietar 30 dec 2026, 00:16; pusă pe YouTube, Instagram și TikTok)
 Cererea lui (00:15): orice reconstituire, inclusiv geografie și orice alt domeniu.
 
 ## YouTube
