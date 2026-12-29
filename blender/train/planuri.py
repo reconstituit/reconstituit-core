@@ -15,6 +15,8 @@ P={
 "r_stanesti":dict(n=126,loco='da',env=ZI,usa=.42,rel='l',off=lambda t:-15*(1-t/4.2)**2,cam=lambda t:((27,-21,3.2),(-4,0,1.9),34)),
 "r_cade":   dict(n=162,loco='ea',cat=1,env=DIM,usa=.42,rel='w',lazi=1,cam=lambda t:((11.7-.25*t/5,-5.3,.42),(8.35,-2.0,.62),30),fs=5.6),
 "r_cade_v": dict(n=132,loco='ea',cat=1,env=DIM,usa=.42,rel='w',lazi=1,cam=lambda t:((9.9-.18*t/4.4,-5.6,.50),(8.35,-1.55,1.02),34),fs=5.6),
+"r_vine_v": dict(n=108,loco='ea',cat=1,env=dict(SEARA,SUNEL='9',HAZE='.0030'),usa=0,rel='l',off=lambda t:-66+26*t,cam=lambda t:((9.5,-3.7,.85),(-26,-.5,2.6),25),blur=.5,fs=8),
+"r_langa_v":dict(n=100,loco='ea',cat=1,env=dict(SEARA,SUNEL='9',HAZE='.0030'),usa=0,rel='w',off=lambda t:21*t,cam=lambda t:((12.5+21*t-1.5*t,-3.15,.75+.02*math.sin(t*23)),(-6+21*t,-1.0,1.9),24),blur=.5,fs=8),
 "r_final":  dict(n=210,loco='da',env=SEARA,usa=.42,rel='w',leag=1,cam=lambda t:(L((-3.62,-2.75,1.74),(-4.02,-2.30,1.60),ss(t/7)),(-4.40,-1.60,1.575),50),fs=4),
 "r_sigiliu_rupt":dict(loco='da',env=ZI,usa=0,sig='rupt',rel='w',cam=lambda t:((.82,-2.28,1.72),(.24,-1.55,1.61),50),fs=4),
 "r_deschis":dict(loco='da',env=ZI,usa=.42,rel='w',cam=lambda t:((12.2,-4.4,1.95),(7.2,-.2,1.9),28)),
