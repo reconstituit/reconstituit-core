@@ -104,3 +104,6 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 - **faster-whisper:** cere `av<17`.
 - O lună lângă un bec stins îl face să pară aprins: se verifică dacă imaginea spune același lucru ca textul.
 - **Rezoluții ep. 001:** clipuri 832x480, Z-Image 2048x1152, ChatGPT 1664x936, machetă 1440x810 (585 de cadre, 64 min în Actions); doar grafica e nativă la 4K. La ep. 002: macheta direct la 4K (estimat 4–6 ore, peste noapte), clipurile la 720p dacă proprietarul acceptă costul.
+- **LTX-2.5 (`Lightricks/LTX-2.5`, ep. 002): generatorul de clipuri de acum înainte.** 1472x832, 24 fps, ~20 s de așteptare pentru 4 s, maximum 5 s pe clip, 20 din 24 folosibile din prima. **Nu scrie „tripod”: îl desenează în cadru**; scrie „static shot, fixed framing”. Textul de pe foi se cere „blank”.
+- **ChatGPT dă imagini vizibil mai bune decât Z-Image** la oameni, obiecte repetate și lumină; se definește obiectul o dată (CRATE, FUZE, WAGON) și rămâne identic. Loturi de 15–17, ~20 de minute.
+- **Trenul 3D:** `blender/train/planuri.py` (cadre fixe 2560x1440 și clipuri scurte), workflow `planuri`; căderile se calculează cu fizica Bullet.
