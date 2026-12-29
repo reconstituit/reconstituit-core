@@ -5,7 +5,8 @@
 | Iahtul Granma | fără plan găsit; ~18 m, Wheeler Shipbuilding 1943, fosta ambarcațiune-țintă C-1994 | Wikipedia; Passagemaker; foto de căutat | fără plan |
 | Submarin B-59 (proiect 641) | 91,3 x 7,5 m, pescaj ~5 m; profil citit din desenul lateral | kchf.ru, armedconflicts.com; Commons „Foxtrot class SS.svg” (doar cote) | model gata: ep003 `blender/submarin3d.py` |
 | Racheta R-12 + instalatorul 8U210 + cisterna | 22,1 m cu focos, 18,4 m corpul, diametru 1,65 m, stabilizatoare 2,94 m; profilul și vehiculele măsurate pe fotografiile oficiale din inventarul INF | nuke.fas.org/guide/russia/theater/r-12.htm (doar cote, fotografiile nu apar în video) | model gata: ep003 `blender/racheta3d.py` |
-| Avionul U-2, F-35A, GBU-39 | de căutat | | de căutat |
+| Avionul U-2 (1962) | 15,11 m lungime, 24,38 m anvergură; desen în trei vederi | thisdayinaviation.com, migflug.com; aviastar.org (doar cote) | model gata: ep003 `blender/u2_3d.py` |
+| F-35A, GBU-39 | de căutat | | de căutat |
 | ARO 243, Volga GAZ-24, Il-18 | de căutat | | de căutat |
 | Uzina Las Camariocas | coordonate 20.630, -75.050; satelit + relief | cubanew.com (stare: neterminată) | de făcut |
 | Portul Havanei, șantierul Granma | relief din `renders:relief` (ep. 003), hartă | | parțial |
