@@ -385,9 +385,9 @@
   _ferestrele cupolei se aprind_
 - A doua zi, la ONU, se adună Consiliul de Securitate.
   _steaguri care flutură, mașini care opresc_
-- Ambasadorul american ridică fotografia unei drone. Ambasadorul rus spune că n-a văzut nicio dovadă.
+- Ambasadorul american ridică fotografia unei drone. Ambasadorul rus răspunde că Washingtonul tratează America Latină ca pe propria ogradă.
   _siluete la masă, o foaie se ridică_
-- Secretarul general spune că atacul a încălcat dreptul internațional. E ultima lui ședință înainte să plece.
+- Secretarul general spune că atacul a încălcat dreptul internațional. Peste două zile, i se încheie mandatul.
   _un microfon se stinge_
 - Nu se votează nimic. America ar fi putut să blocheze orice.
   _scaunele se golesc unul câte unul_
@@ -421,4 +421,4 @@
   _o siluetă mătură; dincolo de ea, marea și ziua care vine_
 
 ## Rămas de verificat
-Dacă a ajuns vreodată nichel cubanez în România (textul spune cinstit că n-am găsit) · Nebenzia la a doua sursă · știrile din dimineața publicării.
+Dacă a ajuns vreodată nichel cubanez în România (textul spune cinstit că n-am găsit) · știrile din dimineața publicării.

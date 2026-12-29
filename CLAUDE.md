@@ -102,6 +102,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-29 | **Short „Trenul” PUBLIC (22:55, la cererea proprietarului):** „L-au jefuit cu 10 jandarmi la bord #shorts”, `_lvXUhVHUro` (https://youtube.com/shorts/_lvXUhVHUro), 42 s, video asociat ep. 002, AI use = Yes. Cuba 3D: modele noi după planuri: B-59, U-2 |
 | 2026-12-29 | **GitHub Team activ pe organizație (proprietarul, 22:58):** 60 de joburi deodată în loc de 20, 4 $/lună. `scene3d.yml` randează pe 54 de joburi, iar rulări diferite pot merge în paralel |
 | 2026-12-30 | **Direcție lărgită (proprietarul, 00:11):** canalul nu rămâne doar pe furturi și jafuri; intră și alte reconstituiri, inclusiv istorie. Firul comun: întâmplări reale, legate de România, refăcute pas cu pas. Măsurat la nesom (30 dec, 00:09): 27 de Shorts ≈ 1,65M din ~1,98M vizualizări; temele mari sunt evadările din comunism și Dacia (656k, 301k, 174k) |
+| 2026-12-30 | **Cuba: vocea completă aprobată (proprietarul, 00:28)**, pe scenariul v8: 172 de replici noi, ~12.450 de caractere, `voices/cuba18/`; 19 replici refolosite din `reconstituit-ep003` (`plan.json`, câmpul `ref`) |
 | 2026-12-30 | **Orice domeniu (proprietarul, 00:15):** canalul poate reconstitui orice, inclusiv geografie, știință, tehnică, din România și din lume. Descrierea nouă, propusă: `brand/descriere-canal-v2.md`, aprobată la 00:16 și pusă pe YouTube, Instagram și TikTok. Reel „Trenul” public pe Instagram (al treilea) |
 
 ## 6. Lecții de producție (ep. 001)
