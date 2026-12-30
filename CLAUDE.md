@@ -127,6 +127,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-30 | **Cuba 4K gata: Release `cuba-4k-1`** (18:16, 1,96 GB, −14 LUFS), cu cele 15 puncte rezolvate. Titlu „Totul despre Cuba \| Documentar”, miniatura `cuba18_9_trei`. Neurcat. Randările publică acum întâi 4K-ul, iar copia de 720p nu mai intră în git (limita de 100 MB) |
 | 2026-12-30 | **Upload fără fereastră:** un Short sub 100 MB se încarcă în Studio din `raw.githubusercontent.com` (fetch + DataTransfer); Instagram blochează. Pe Instagram se alege 9:16 la „Crop” (implicit e pătrat) |
 | 2026-12-30 | **Cuba urcată, unlisted (proprietarul, 16:50):** `Y6xY_lX9KQQ` (https://youtu.be/Y6xY_lX9KQQ), 4K, „Totul despre Cuba \| Documentar”, miniatura „DE CE CUBA?”, 15 etichete, subtitrare RO, ecran de final 18:07 (abonare + ep. 001). Reel „Omul care nu crede orice” public pe Instagram (`Dhk3QhCuENv`), cu comentariu spre canal. Pe Instagram nu se scrie `@reconstituit`: e contul altcuiva |
+| 2026-12-30 | **Hugging Face oprit (proprietarul, 19:04): mai are doar 6 $ credite.** Nimic nou pe HF (Z-Image, LTX) fără acordul lui dat pentru lotul respectiv, cu numărul de imagini și clipuri spus înainte. Se folosesc întâi: 3D pe Actions, grafica din cod, arhiva, imaginile deja generate |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
