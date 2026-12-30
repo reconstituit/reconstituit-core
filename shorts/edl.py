@@ -10,7 +10,7 @@ UZINA=dict(name="uzina",speed=1.08,music="vault_run",head=("UZINA FANTOMĂ","PL�
 ("c11_08",0,99,"Și exact atunci, România face ceva greu de crezut.",[("s1_stampila",.5,1.0,1.08,1.0)],{}),
 ("c11_09",0,99,"În februarie 1995, semnează din nou. Mai trimite utilaje pentru uzina la care nu mai lucra nimeni.",[("s1_stampila",.5,1.4,1.55,1.0,None,1.6),("s1_lazi",.5,1.35,1.5,1.0,"Mai",1.6)],{"tag":"FEBRUARIE 1995"}),
 ("c12_03",0,99,"Trec aproape 20 de ani. Datoria crește, din dobândă. Azi, 1 miliard 741 de milioane.",[("s1_hala",.3,1.5,1.65,1.0,None,.6),("s1_monede",.5,1.0,1.1,1.0,"Azi")],{"big":("1.741.000.000","DE RUBLE","miliard")}),
-("c12_04",0,99,"Numai că nu în dolari. Și nici în lei. În ruble transferabile. O monedă care nu mai există.",[("s1_monede",.5,1.3,1.5,1.0,None,1.4)],{}),
+("c12_04",0,99,"Numai că nu în dolari. Și nici în lei. În ruble transferabile. O monedă care nu mai există.",[("s1_hala",.7,1.35,1.5,1.0,None,2.2),("s1_monede",.5,1.45,1.7,1.0,"În",1.4)],{}),
 ("c18_09",0,99,"Rubla în care le-am vândut a murit. Uzina n-a trăit niciodată.",[("m_uzina_ruina_v",.5,1.0,1.06,1.0,None,1.2)],{"end":1}),
 ],sfx=[("wind_forest","m_uzina_ruina_v",0,-29),("rain_soft","s1_hala",0,-27),("steel_door","s1_lazi",.2,-30),("sack","s1_minereu",0,-24),("raid_shouts","s1_steag",0,-34),("breach","s1_stampila",.5,-27),("money","s1_monede",.1,-26)])
 MINUTE=dict(name="sase_minute",speed=1.05,music="heist",lab="SCENARIU",head=("ȘASE MINUTE","ATÂT AI AVEA"),end=("SCRIE ÎN COMENTARII","CINE O ARE LA TINE"),endy=1510,seg=[
