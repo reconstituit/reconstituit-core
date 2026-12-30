@@ -1,0 +1,44 @@
+{
+ "c02_05": {
+  "hash": "105bcb9b647ca961",
+  "text": "Apoi, într-o noapte de februarie, în o mie opt sute nouăzeci și opt, în port stă ancorată o navă de război americană. Se numește Maine, ca statul american.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c05_01": {
+  "hash": "c0c524ee9f168834",
+  "text": "Aprilie, o mie nouă sute șaizeci și unu. O mie patru sute de exilați cubanezi, pregătiți de si-ai-ei, coboară pe o plajă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c05_01x": {
+  "hash": "67bd0c9b9fa6d258",
+  "text": "Aprilie, o mie nouă sute șaizeci și unu. O mie patru sute de exilați cubanezi, pregătiți de Si Ai Ei, coboară pe o plajă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c12_03": {
+  "hash": "939adb9dd7006d2e",
+  "text": "Trec aproape douăzeci de ani. Datoria crește de la un an la altul, din dobândă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c12_09": {
+  "hash": "c668e1b950f1589b",
+  "text": "În octombrie, două mii douăzeci și șase, Curtea de Conturi pune din nou cifra pe hârtie. Un miliard șapte sute patruzeci și unu de milioane de ruble transferabile. Neplătite.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c14_08": {
+  "hash": "2d9e5e7e7500f9bd",
+  "text": "Cel mai bun lucru pe care îl vinde Cuba nu e nici zahărul, nici romul. Sunt medicii.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c17_05": {
+  "hash": "88f53cf2aacb527e",
+  "text": "Iar seara apare ceva și mai important. Potrivit Ei Bi Si News, oficialii americani le-au spus liderilor din Congres că Cuba nu pregătea un atac iminent.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
