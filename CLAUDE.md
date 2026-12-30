@@ -33,7 +33,7 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 12. **Claude nu deschide videourile noastre în player** (proprietarul, 28 dec 2026, 16:15: o vizionare de câteva secunde strică retenția): nici pe YouTube (inclusiv Shorts), nici pe TikTok sau Instagram. Verificarea după publicare se face din Studio și din lista de postări; datele publice YouTube se citesc fără redare (cerere simplă a paginii, fără cont).
 
 13. **Documentarele rămân valabile și peste ani** (proprietarul, 30 dec 2026, 10:46): nicio replică, etichetă sau grafică legată de ziua publicării („azi”, „acum”, „peste două zile”, „vara asta”, „acum 128 de ani”). Se spune anul: „în 1898”, „până la 30 decembrie 2026”. La orice schimbare de replică, lista planurilor nouă se compară cu cea veche, plan cu plan.
-**Deciziile detaliate: `docs/adr/` (001 stil realist, 002 ritm și poveste, 003 oameni/obiecte/mașini, 004 arhiva la rezoluția ei, 005 autonomie, 006 standardul de la ep. 002: 10 puncte obligatorii, 007 mai multă muzică de acțiune, de la ep. 003, 008 orice obiect real în 3D se face după planuri, **009 lista greșelilor de la Cuba: nicio scenă repetată, nicio voce suprapusă, sigle și nume străine, oameni la distanță**). Se citesc înaintea oricărui episod.**
+**Deciziile detaliate: `docs/adr/` (001 stil realist, 002 ritm și poveste, 003 oameni/obiecte/mașini, 004 arhiva la rezoluția ei, 005 autonomie, 006 standardul de la ep. 002: 10 puncte obligatorii, 007 mai multă muzică de acțiune, de la ep. 003, 008 orice obiect real în 3D se face după planuri, **009 lista greșelilor de la Cuba: nicio scenă repetată, nicio voce suprapusă, sigle și nume străine, oameni la distanță**, **010 lista de la ep. 005: obiectele respectă fizica, animațiile se termină, imaginea urmează replica**). Se citesc înaintea oricărui episod.**
 
 14. **Publicare progresivă** (proprietarul, 30 dec 2026, 14:28): filmele și Short-urile se urcă **unlisted**, niciodată toate publice deodată; fiecare devine public pe rând, doar când spune proprietarul.
 
@@ -119,6 +119,9 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 
 | 2026-12-30 | **Cuba, lista proprietarului (12:26), 15 puncte** → `docs/adr/009-lista-proprietarului-cuba.md`. Planul nou: 364 de planuri, niciunul repetat; 111 imagini noi, 9 unghiuri 3D noi |
 | 2026-12-30 | **Proprietarul (12:38): Short de anunț pentru fiecare film care urmează**; vocea spune că filmul urmează și îndeamnă la abonare, ca să fii anunțat când apare |
+| 2026-12-30 | **Ep. 004 (proprietarul, 14:29–15:30): îi place; titlul „Ce faci dacă începe războiul în România? Primele 72 de ore”, miniatura „ȘI ACUM?”.** Urcat unlisted: `HPazQ0R0vTk` |
+| 2026-12-30 | **Ep. 005, 7 observații (proprietarul, 14:58)** → `docs/adr/010-lista-proprietarului-ep005.md`; planul nou are 169 de planuri, niciunul repetat |
+| 2026-12-30 | **Ep. 001: proprietarul (15:28) renunță la testul A/B; vrea o singură miniatură, originală, în genul celei de la tren.** Întâi doar idei |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
