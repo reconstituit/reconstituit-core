@@ -93,9 +93,9 @@ class Clip:
     def __init__(s,id_,o,train=False):
         p=f"{R}/train/{id_}.mp4" if train else f"{R}/clips_hd/{id_}.mp4"; p=p if os.path.exists(p) else f"{R}/clips/{id_}.mp4"
         if not os.path.exists(p): raise FileNotFoundError(p)
-        c=cv2.VideoCapture(p); s.c=c; s.n=int(c.get(7)); s.fps=c.get(5); s.i=-1; s.f=None; s.ss=o.get("ss",0)
+        c=cv2.VideoCapture(p); s.c=c; s.n=int(c.get(7)); s.fps=c.get(5); s.i=-1; s.f=None; L=(s.n-1)/s.fps; D=o.get("_d",0) or .01; s.ss=max(0.,min(o.get("ss",0),L-D)); s.rt=min(1.,(L-s.ss)/D); s.pz=o.get("pz",1.); s.px=o.get("px",.5); s.py=o.get("py",.42)  # niciun cadru înghețat
     def frame(s,k):
-        k=min(s.n-1,round((k/30+s.ss)*s.fps))
+        k=min(s.n-1,round((k/30*s.rt+s.ss)*s.fps))
         if k<s.i: s.c.set(cv2.CAP_PROP_POS_FRAMES,k); s.i=k-1
         while s.i<k:
             ok,f=s.c.read(); s.i+=1
@@ -103,6 +103,7 @@ class Clip:
         f=s.f
         if f.shape[1]!=W: h=round(W/f.shape[1]*f.shape[0]); f=cv2.resize(f,(W,h),interpolation=cv2.INTER_LANCZOS4); a=max(0,(h-H)//2); f=f[a:a+H]
         if f.shape[0]!=H: f=cv2.resize(f,(W,H))
+        if s.pz>1: w,h=int(W/s.pz),int(H/s.pz); x,y=int((W-w)*s.px),int((H-h)*s.py); f=cv2.resize(f[y:y+h,x:x+w],(W,H),interpolation=cv2.INTER_CUBIC)
         return f.copy()
 
 class Port(Img):

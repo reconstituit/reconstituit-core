@@ -22,7 +22,7 @@ def dimbg(id_,o,k=.34):
     im=fx.Img(id_,o); im.im=cv2.convertScaleAbs(cv2.GaussianBlur(im.im,(0,0),13*S),alpha=k,beta=6); return im
 class Shot:
     def __init__(s,x):
-        s.x=x; o=x["o"]; k=x["kind"]; s.k=k; s.o=o; s.n=x["t1"]-x["t0"]; s.T=Tf(x); id_=x["id"]; s.sd=fx.seed(id_); s.T0=x["t0"]/FPS
+        s.x=x; o=x["o"]; k=x["kind"]; s.k=k; s.o=o; s.n=x["t1"]-x["t0"]; o["_d"]=s.n/FPS; s.T=Tf(x); id_=x["id"]; s.sd=fx.seed(id_); s.T0=x["t0"]/FPS
         if k in("i","a"): s.k="i"; s.src=fx.Port(id_,o) if o.get("port") else fx.Img(id_,o)
         elif k in "vsm": s.src=fx.Clip(id_,o,k=="s")
         else: b=BG.get(id_,""); s.bg=(fx.Img(b[1:],{}) if b[:1]=="@" else dimbg(b,{})) if b else None

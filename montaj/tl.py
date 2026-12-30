@@ -27,6 +27,9 @@ def build():
         t=end
     tot=round(t*FPS)
     for a,b in zip(shots,shots[1:]+[dict(t0=tot)]): a["t1"]=b["t0"]
+    N={}   # același clip a doua oară = altă încadrare (camera mai aproape), nu același cadru
+    for x in shots:
+        if x["kind"]=="v": n=N[x["id"]]=N.get(x["id"],-1)+1; x["o"].setdefault("pz",(1.,1.38,1.2,1.5,1.28)[n%5]); x["o"].setdefault("px",{"left":.12,"right":.88}.get(x["o"].get("m"),.5))
     return L,shots,tot
 def check():
     L,s,tot=build(); seen={}; bad=0; real=mv=0
