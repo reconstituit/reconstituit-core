@@ -1,0 +1,32 @@
+{
+ "an4": {
+  "hash": "52824a69da2f55b1",
+  "text": "Filmul întreg, Primele șaptezeci și două de ore, apare în curând pe canal. Abonează-te, ca să fii anunțat când iese.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "an5": {
+  "hash": "d33291c482c0e592",
+  "text": "Au reușit? Filmul întreg apare în curând pe canal. Abonează-te, ca să fii anunțat când iese.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "an6": {
+  "hash": "9295d46f91bc7bbb",
+  "text": "Cum a trecut? Filmul întreg apare în curând pe canal. Abonează-te, ca să fii anunțat când iese.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "an7": {
+  "hash": "9fd62c97cfb1c16e",
+  "text": "Ziua aceea, ceas cu ceas, apare în curând pe canal. Abonează-te, ca să fii anunțat când iese filmul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "anc": {
+  "hash": "c2d07f6dfc58fa06",
+  "text": "Filmul întreg, Totul despre Cuba, apare în curând pe canal. Abonează-te, ca să fii anunțat când iese.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
