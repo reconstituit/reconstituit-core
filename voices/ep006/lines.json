@@ -28,6 +28,10 @@
   "text": "Povestea o știm dintr-un raport al Securității. Sus, pe prima pagină, scrie: strict secret."
  },
  {
+  "id": "e6b01b",
+  "text": "A fost publicat abia în iulie, două mii douăzeci și șase, după treizeci și opt de ani în arhivă."
+ },
+ {
   "id": "e6b02",
   "text": "Numele omului e acoperit cu negru. Așa că nu-l știm nici noi."
  },
@@ -84,12 +88,20 @@
   "text": "Lipsesc doisprezece centimetri."
  },
  {
+  "id": "e6c06b",
+  "text": "Iar roata de tren are o margine pe interior. Ea ține trenul pe linie. Dacia n-are așa ceva."
+ },
+ {
   "id": "e6c07",
   "text": "Cu roțile ei, mașina ar cădea de pe șină."
  },
  {
   "id": "e6c08",
   "text": "Face rost de patru jenți. Le taie și le modifică, până calcă exact pe șină."
+ },
+ {
+  "id": "e6c08b",
+  "text": "N-am găsit nicio fotografie cu ele. Le-am refăcut noi, după măsurile mașinii și ale șinei."
  },
  {
   "id": "e6c09",
@@ -136,6 +148,10 @@
   "text": "După gară. După control. De acolo mai sunt cinci kilometri."
  },
  {
+  "id": "e6d05b",
+  "text": "Dacă greșește locul, ajunge în gară. Dacă greșește ora, ajunge sub tren."
+ },
+ {
   "id": "e6d06",
   "text": "Și mai trebuie aflat când. Noaptea, imediat după un tren."
  },
@@ -150,6 +166,10 @@
  {
   "id": "e6e02",
   "text": "Înăuntru sunt el, soția și fata. Și patru jenți ciudate."
+ },
+ {
+  "id": "e6e02b",
+  "text": "Nu știm ce le-a spus. Nu știm nici dacă fata înțelegea unde merg."
  },
  {
   "id": "e6e03",
@@ -176,8 +196,16 @@
   "text": "Îl lasă să se ducă."
  },
  {
+  "id": "e6e08b",
+  "text": "Acum, aproape o tonă de mașină trebuie așezată pe două fâșii de oțel mai înguste decât o palmă."
+ },
+ {
   "id": "e6e09",
   "text": "Raportul spune scurt: prin câteva manevre, a așezat mașina pe șine."
+ },
+ {
+  "id": "e6e09b",
+  "text": "Cum anume, pe întuneric, cu familia lângă el, n-am aflat."
  },
  {
   "id": "e6e10",
@@ -196,12 +224,20 @@
   "text": "Nu știm cu ce viteză a mers. Cu patruzeci la oră, ar fi șapte minute și jumătate."
  },
  {
+  "id": "e6f02b",
+  "text": "Cât două cântece la radio."
+ },
+ {
   "id": "e6f03",
   "text": "Șapte minute și jumătate în care nu te poți ascunde nicăieri."
  },
  {
   "id": "e6f04",
   "text": "Pe laterale, cauciuc. În față, doar parbrizul."
+ },
+ {
+  "id": "e6f04b",
+  "text": "Iar dacă se oprește motorul, rămân acolo. Pe linie, la vederea tuturor."
  },
  {
   "id": "e6f05",
@@ -249,6 +285,16 @@
   "voice": "5asM3ZxsegvXfXI5vqKQ"
  },
  {
+  "id": "e6g05b",
+  "text": "A, cu trenul.",
+  "voice": "jZnpFkNYb90WJdOz4bBb"
+ },
+ {
+  "id": "e6g05c",
+  "text": "Nu, să trăiți. Cu Dacia.",
+  "voice": "5asM3ZxsegvXfXI5vqKQ"
+ },
+ {
   "id": "e6g06",
   "text": "Douăsprezece zile mai târziu, raportul ajunge la București."
  },
@@ -265,6 +311,10 @@
   "text": "Raportul nu întreabă de ce."
  },
  {
+  "id": "e6g09b",
+  "text": "Răspunsul stătea la coadă, în fiecare dimineață, la orice alimentară."
+ },
+ {
   "id": "e6g10",
   "text": "Vin însă pedepsele. Patru oameni de la Securitate și Miliție primesc câte cinci zile de arest."
  },
@@ -275,6 +325,10 @@
  {
   "id": "e6g12",
   "text": "În cincisprezece zile, lângă calea ferată trebuia să apară un post permanent. Iar grănicerii primesc o temă: cum oprești o mașină care vine pe șine, la orice ieșire din țară."
+ },
+ {
+  "id": "e6g12b",
+  "text": "Te aperi așa doar de o idee bună."
  },
  {
   "id": "e6g13",
@@ -294,7 +348,7 @@
  },
  {
   "id": "e6h04",
-  "text": "Raportul a stat ascuns treizeci și opt de ani. Numele lui e ascuns și acum."
+  "text": "Raportul nu mai e secret. Numele lui, da."
  },
  {
   "id": "e6h05",
