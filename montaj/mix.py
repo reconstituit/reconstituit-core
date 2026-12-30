@@ -59,7 +59,7 @@ for pre,(fn,lv) in getattr(plan,"AMB_ID",{}).items():   # ambianță automată s
     R=[]
     for x in SH:
         if x["id"].startswith(pre):
-            q=[x["t0"]/tl.FPS,x["t1"]/tl.FPS]
+            q=[x["t0"]/tl.FPS,x["t1"]/tl.FPS]; q[1]=min(q[1],q[0]+getattr(plan,"AMB_MAX",{}).get(x["id"],99))   # sunetul se oprește odată cu motorul
             if R and q[0]-R[-1][1]<.1: R[-1][1]=q[1]
             else: R.append(q)
     for q0,q1 in R: x=fades(G[fn](q1-q0+.9),.35,.8); put(sfx,x,q0-.15,10**((lv-loud(x))/20))
