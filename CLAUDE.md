@@ -129,6 +129,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-30 | **Cuba urcată, unlisted (proprietarul, 16:50):** `Y6xY_lX9KQQ` (https://youtu.be/Y6xY_lX9KQQ), 4K, „Totul despre Cuba \| Documentar”, miniatura „DE CE CUBA?”, 15 etichete, subtitrare RO, ecran de final 18:07 (abonare + ep. 001). Reel „Omul care nu crede orice” public pe Instagram (`Dhk3QhCuENv`), cu comentariu spre canal. Pe Instagram nu se scrie `@reconstituit`: e contul altcuiva |
 | 2026-12-30 | **Hugging Face (proprietarul, 19:04–19:05): mai are doar 6 $ credite; nu e o oprire, doar o informație.** Se folosește cu măsură: întâi 3D pe Actions, grafica din cod, arhiva și imaginile existente; pe HF numai ce intră sigur în film, iar înainte de un lot mare i se spune câte imagini și clipuri sunt |
 | 2026-12-30 | **Ep. 005 (proprietarul, 19:24): avionul trepida în primul cadru** → scenele la sol se randează din nou, fără vibrație, elicea neschimbată; regula și verificarea automată: `docs/adr/011-nimic-nu-tremura.md`. 4K nou: `ep005-4k-3` |
+| 2026-12-30 | **Cuba rămâne cum e (proprietarul, 19:37): e deja urcată, nu se mai verifică și nu se mai modifică** |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
