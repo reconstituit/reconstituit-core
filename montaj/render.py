@@ -5,8 +5,10 @@ BG=getattr(plan,"BG",{})
 S=fx.S; W,H,FPS=1920*S,1080*S,30; L,SH,TOT=tl.build(); V=tl.V; R=fx.R
 def Tf(s):
     def T(line,word,after=-1.):
-        for w,a,b in V[line]["w"]:
-            if w.strip('.,?!')==word.strip('.,?!') and a>after: return L[line][0]+a-s["t0"]/FPS
+        q=word.strip('.,?!„”').lower()
+        for ln in(line,s["line"]):   # grafica refolosită: cuvântul se caută și în replica pe care stă acum
+            for w,a,b in V.get(ln,{"w":[]})["w"]:
+                if w.strip('.,?!„”').lower()==q and a>after: return L[ln][0]+a-s["t0"]/FPS
         raise KeyError((line,word))
     return T
 def norm(w): return w

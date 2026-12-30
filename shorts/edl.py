@@ -37,7 +37,7 @@ ARO=dict(name="aro",speed=1.08,music="vault_run",head=("400 DE ARO","PE DRUMURIL
 ],sfx=[("car_gravel","m_aro_drum_v",0,-20),("crow","m_aro_chei_v",.6,-34),("tick","s3_lingura",.2,-28),("breach","s3_volga",.4,-27),("court_room","s3_proces",0,-31),("train_ride","s3_avion",0,-30)])
 TRABUC=dict(name="trabucuri",speed=1.06,music="memory_piano",head=("PEDEAPSA A SEMNAT-O","DUPĂ CE ȘI-A LUAT TRABUCURILE"),end=F,seg=[
 ("c06_01",0,99,"Kennedy alege altă armă. Taie orice comerț cu insula.",[("s4_birou",.5,1.0,1.08,1.0),("s4_lacat",.5,1.0,1.1,1.0,"Taie")],{"tag":"1962 · WASHINGTON"}),
-("c06_02",0,99,"Purtătorul lui de cuvânt a povestit mai târziu ce s-a întâmplat cu o seară înainte.",[("s4_birou",.5,1.35,1.5,1.0,None,.8)],{}),
+("c06_02",0,99,"Purtătorul lui de cuvânt a povestit mai târziu ce s-a întâmplat cu o seară înainte.",[("s4_birou",.5,1.35,1.5,1.0,None,1.2)],{}),
 ("c06_03",0,99,"Președintele îl trimite după trabucuri cubaneze. Cât mai multe.",[("s4_om",.5,1.0,1.1,1.0)],{}),
 ("c06_04",0,99,"Dimineața are peste 1000. Abia atunci semnează.",[("s4_cutie",.5,1.0,1.1,1.0),("s4_penita",.5,1.0,1.12,1.0,"Abia")],{"big":("PESTE 1.000","DE TRABUCURI","1000")}),
 ("c06_05",0,99,"Embargoul acela ține și astăzi.",[("s4_lacat",.5,1.3,1.5,1.0,None,1.6)],{"end":1,"note":"După mărturia lui Pierre Salinger, purtătorul de cuvânt"}),
