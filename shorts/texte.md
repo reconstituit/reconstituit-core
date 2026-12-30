@@ -30,3 +30,8 @@ Text: Cu o seară înainte să interzică tot ce vine din Cuba, Kennedy și-a tr
 YouTube: Omul care n-a lăsat torpila să plece #shorts
 Text: Octombrie 1962. Un submarin sovietic, aproape 50 de grade înăuntru și niciun semn de la Moscova. Potrivit mai multor mărturii, un singur ofițer s-a opus.
 #istorie #razboiulrece #cuba #documentar
+
+## 7. SINA, înaintea ep. 006
+YouTube: Cu Dacia pe calea ferată, spre graniță #shorts
+Text: Iulie 1988. În urma unui tren internațional, pe aceleași șine, vine o Dacie cu o familie înăuntru. Reconstituire după raportul Securității.
+#dacia #romania #istorie #comunism #documentar
