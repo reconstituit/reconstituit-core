@@ -17,7 +17,7 @@ UZINA=dict(name="uzina",speed=1.08,music="vault_run",head=("UZINA FANTOMĂ","PL�
 ("c18_09",0,99,"Rubla în care le-am vândut a murit. Uzina n-a trăit niciodată.",[("m_uzina_ruina4_v",.5,1.0,1.04,1.0)],{}),
 ("anc",0,99,ANC,[("m_uzina_ruina3_v",.5,1.0,1.04,1.0),("m_uzina_ruina2_v",.5,1.0,1.04,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("wind_forest","m_uzina_ruina_v",0,-29),("rain_soft","s1_hala",0,-27),("steel_door","s1_lazi",.2,-30),("sack","s1_minereu",0,-24),("raid_shouts","s1_steag",0,-34),("breach","s1_stampila",.5,-27),("money","s1_monede",.1,-26)])
-MINUTE=dict(name="sase_minute",speed=1.05,music="heist",lab="SCENARIU",head=("ȘASE MINUTE","ATÂT AI AVEA"),end=P4,seg=[
+MINUTE=dict(name="sase_minute",speed=1.05,music="heist",lab="SCENARIU",head=("ȘASE MINUTE","ATÂT AI AVEA"),end=F,seg=[
 ("a01",0,99,"1 și 52, noaptea. Telefoanele sună în tot orașul.",[("s2_bloc",.5,1.0,1.08,1.0),("s2_telefon",.5,1.0,1.1,1.0,"Telefoanele")],{"real":1}),
 ("a02",0,99,"Un om se uită la telefon. Crede că vine vântul.",[("s2_om",.5,1.0,1.08,1.0)],{"real":1}),
 ("a03",0,99,"Se culcă la loc.",[(">",)],{"real":1}),
@@ -29,7 +29,7 @@ MINUTE=dict(name="sase_minute",speed=1.05,music="heist",lab="SCENARIU",head=("Ș
 ("a11",0,99,"Adăpostul e încuiat.",[("s2_lacat",.5,1.0,1.12,1.0)],{}),
 ("a12",0,99,"Cine are cheia?",[("s2_borcan",.5,1.0,1.1,1.0)],{}),
 ("k15",0,99,"Întreabă mâine. La tine în bloc, cine are cheia?",[("s2_dumitru",.5,1.0,1.08,1.0)],{}),
-("pb4",0,99,PB4,[("v2_scara",.5,1.0,1.08,1.0),("v2_usa",.5,1.0,1.08,1.0,"Abonează-te")],{"end":1}),
+("an4",0,99,AN4,[("v2_scara",.5,1.0,1.08,1.0),("v2_usa",.5,1.0,1.08,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("phone_line","s2_telefon",0,-32),("rain_soft","s2_geam",0,-30),("tick","s2_ceas",.1,-28),("steps_leaves","s2_scara",0,-30),("steel_door","s2_lacat",.1,-24),("money","s2_borcan",0,-27)])
 ARO=dict(name="aro",speed=1.08,music="vault_run",head=("400 DE ARO","PE DRUMURILE CUBEI"),end=F,seg=[
 ("c10_01",4,99,"Trimitem și mașini. ARO.",[("m_aro_drum_v",.5,1.0,1.06,1.0,None,.4)],{}),
@@ -49,7 +49,7 @@ TRABUC=dict(name="trabucuri",speed=1.06,music="memory_piano",head=("PEDEAPSA A S
 ("c06_05",0,99,"Embargoul acela avea să țină peste 60 de ani.",[("v4_port",.5,1.0,1.08,1.0)],{"note":"După mărturia lui Pierre Salinger, purtătorul de cuvânt"}),
 ("anc",0,99,ANC,[("v4_vapor",.5,1.0,1.08,1.0),("v4_vitrina",.5,1.0,1.08,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("van_pass","s4_om",0,-29),("rain_soft","s4_om",0,-33),("cabinet","s4_cutie",.1,-25),("paper","s4_penita",.1,-26),("wire_snap","s4_lacat",.1,-30)])
-CREDE=dict(name="omul_care_nu_crede",speed=1.06,music="heist",lab="SCENARIU",head=("40 DE SECUNDE","CARE AU GOLIT UN BLOC"),end=P4,seg=[
+CREDE=dict(name="omul_care_nu_crede",speed=1.06,music="heist",lab="SCENARIU",head=("40 DE SECUNDE","CARE AU GOLIT UN BLOC"),end=F,seg=[
 ("i02",0,99,"Pe telefoane apare un filmuleț. 40 de secunde. Coloane de mașini, pe un pod.",[("s5_cade",.5,1.0,1.06,1.0),("s5_telefon",.5,1.0,1.1,1.0,"40")],{}),
 ("i03",0,99,"Au trecut podul!",[("v5_grup",.5,1.0,1.08,1.0)],{"dlg":1}),
 ("i04",0,99,"Îl trimite unul care se temea de război. Și unul care râdea de el.",[(">",),("v5_balcon",.5,1.0,1.08,1.0,"Și")],{}),
@@ -60,7 +60,7 @@ CREDE=dict(name="omul_care_nu_crede",speed=1.06,music="heist",lab="SCENARIU",hea
 ("i09",0,99,"Ce scrie pe indicatorul ăla?",[("v5_indicator",.5,1.0,1.08,1.0)],{"dlg":1}),
 ("i10",0,99,"Nu scria în română. Filmulețul era vechi. Din altă țară.",[("v5_harta",.5,1.0,1.08,1.0)],{}),
 ("i13",0,99,"I-a oprit omul care nu crede orice.",[("s5_liniste",.5,1.0,1.08,1.0)],{}),
-("pb4",0,99,PB4,[("v5_dimineata",.5,1.0,1.08,1.0),("v5_radio",.5,1.0,1.08,1.0,"Abonează-te")],{"end":1}),
+("an4",0,99,AN4,[("v5_dimineata",.5,1.0,1.08,1.0),("v5_radio",.5,1.0,1.08,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("phone_line","s5_telefon",0,-34),("raid_shouts","s5_fuga",0,-27),("steps_leaves","s5_fuga",0,-26),("tick","s5_lupa",.1,-31)])
 SUB=dict(name="umbra",speed=1.05,music="vault_run",head=("O SINGURĂ MÂNĂ RIDICATĂ","A OPRIT TORPILA NUCLEARĂ"),end=F,seg=[
 ("c07_07",1,99,"Cel mai periculos moment nu se vede. E sub apă.",[("m_sub_v",.45,1.0,1.06,1.0,None,.2)],{"tag":"27 OCTOMBRIE 1962"}),
