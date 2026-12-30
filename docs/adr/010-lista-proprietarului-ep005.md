@@ -12,3 +12,5 @@ Obligatoriu la orice episod și Short, împreună cu ADR 009.
 | 5:24 „liniște”, dar apare avionul 3D | Imaginea arată ce spune naratorul în acel moment; „liniște” = ceva nemișcat și tăcut |
 
 Control înainte de randare: `tl.py` (repetări, planuri), `suprapuneri.py`, clipuri mai scurte decât planul lor, cadre de probă pentru fiecare unghi 3D nou.
+
+**Verificare adăugată (30 dec 2026):** același vehicul arată la fel în tot filmul (model, culoare, tren de aterizare), chiar și în cadre generate separat; sunetul motorului se oprește odată cu elicea; graficele intră întregi în cadru. Se verifică pe foaia cu toate planurile, înainte de randarea 4K.
