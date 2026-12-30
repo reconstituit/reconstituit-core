@@ -1,0 +1,26 @@
+{
+ "c01_01": {
+  "hash": "b37f0a36629c33d9",
+  "text": "În Cuba, pe țărmul de est, e o uzină care n-a pornit niciodată.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c12_01": {
+  "hash": "fe2c98591949049c",
+  "text": "Pe înțelegerea din nouăzeci și cinci, pentru Cuba, apare un nume. Ricardo Cabrisas.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c16_02": {
+  "hash": "c14895a5d1fa94d1",
+  "text": "Protectorul pe care îl avea Cuba dispare într-o noapte. Și, odată cu el, petrolul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c16_11": {
+  "hash": "4f347b2879d8aa8d",
+  "text": "Liderilor cubanezi li s-ar fi oferit o ieșire: exil în Turcia. Dacă refuză, riscă soarta lui Maduro.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
