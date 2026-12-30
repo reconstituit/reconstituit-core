@@ -31,4 +31,6 @@ v4_vitrina=("A closed antique wooden cigar box on a dark presidential desk at ni
 v5_harta=("Two old kitchen hands compare a folded paper road map with a phone lying beside it, blurred unreadable map lines, warm lamp, night outside.","A finger follows a road on the map, the lamp light trembles."),
 v5_radio=("A dark kitchen in a Romanian flat at first light, an old battery radio glowing on the table beside a steaming cup, nobody in the room.","Steam rises, the radio light pulses, dawn grows in the window."),
 v6_mare=("Endless calm ocean at dawn seen from low above the water, the last ring of ripples where a submarine disappeared, golden light.","The ripples widen, the sea heaves slowly, light grows."),
+v5_balcon=("A man in a tracksuit on a small apartment balcony at night, seen from behind, laughing at the bright phone in his hand, city block windows behind him, no readable screen.","His shoulders shake with laughter, the phone light moves on his hands."),
+v6_punte=("October 1962, the wet stern deck of a grey American warship at dusk, two sailors in life vests seen from behind watch the empty sea from the rail, white wake, no numbers.","The ship rolls, spray flies over the stern, the wake spreads."),
 )

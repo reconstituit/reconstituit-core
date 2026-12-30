@@ -68,13 +68,13 @@ for s in SEG:
         if len(p)>5 and p[5]: w[q]=s["t"]+s["T"][next(i for i,c in enumerate(s["tok"]) if nrm(c)==nrm(p[5].split("#")[0]) and s["tok"][:i+1].count(c)==int((p[5]+"#1").split("#")[1]))]-.05-s0
     for p,u,v in zip(s["shots"],w,w[1:]): SH.append(dict(a=s0+u,b=s0+v,id=p[0],x=p[1],z0=p[2],z1=p[3],y=None,ss=p[6] if len(p)>6 else .15,seg=s))
 def _len(k):
-    if not os.path.exists(f"{A}/sclips/{k}.mp4"): return 9.
+    if not os.path.exists(f"{A}/sclips/{k}.mp4"): return 5.
     c=cv2.VideoCapture(f"{A}/sclips/{k}.mp4"); return (c.get(7)-1)/c.get(5)
 for x in SH:   # niciun cadru înghețat: clipul începe mai devreme sau merge puțin mai lent
     L,D=_len(x["id"]),x["b"]-x["a"]; x["ss"]=max(0.,min(x["ss"],L-D)); x["rt"]=min(1.,(L-x["ss"])/D)
 def cue(s,word): i=next(i for i,w in enumerate(s["tok"]) if nrm(w)==nrm(word)); return s["t"]+s["T"][i]
 HIT=[0.]+[cue(s,s["o"]["big"][2]) for s in SEG if s["o"].get("big")]+[s["t"]+s["d"]-1.9 for s in SEG if s["o"].get("end")]
-R_=[x["id"] for x in SH]; assert len(R_)==len(set(R_)),("CLIP REPETAT",[k for k in R_ if R_.count(k)>1]); assert max(x["b"]-x["a"] for x in SH)<5.3,"plan peste 5 s"
+R_=[x["id"] for x in SH]; assert len(R_)==len(set(R_)),("CLIP REPETAT",[k for k in R_ if R_.count(k)>1]); lung=[(x["id"],round(x["b"]-x["a"],2)) for x in SH if x["b"]-x["a"]>5.3]; assert not lung,("PLAN PESTE 5 s",lung)
 print(W_,"durata",round(TOT,2),"planuri",len(SH),"cel mai lung",round(max(x["b"]-x["a"] for x in SH),2)); [print(f"{x['a']:6.2f}-{x['b']:6.2f} {x['id']} de la {x['ss']:.2f} viteza {x['rt']:.2f}") for x in SH]
 # ---------------- sunet
 def bp(x,a,b): return sosfilt(butter(2,[a,b],"bandpass",fs=SR,output="sos"),x)

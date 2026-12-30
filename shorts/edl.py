@@ -50,7 +50,7 @@ TRABUC=dict(name="trabucuri",speed=1.06,music="memory_piano",head=("PEDEAPSA A S
 CREDE=dict(name="omul_care_nu_crede",speed=1.06,music="heist",lab="SCENARIU",head=("40 DE SECUNDE","CARE AU GOLIT UN BLOC"),end=F,seg=[
 ("i02",0,99,"Pe telefoane apare un filmuleț. 40 de secunde. Coloane de mașini, pe un pod.",[("s5_cade",.5,1.0,1.06,1.0),("s5_telefon",.5,1.0,1.1,1.0,"40")],{}),
 ("i03",0,99,"Au trecut podul!",[("v5_grup",.5,1.0,1.08,1.0)],{"dlg":1}),
-("i04",0,99,"Îl trimite unul care se temea de război. Și unul care râdea de el.",[(">",)],{}),
+("i04",0,99,"Îl trimite unul care se temea de război. Și unul care râdea de el.",[(">",),("v5_balcon",.5,1.0,1.08,1.0,"Și")],{}),
 ("i05",0,99,"În câteva minute, toată scara fuge. Genți. Copii. Cineva cade.",[("s5_fuga",.5,1.0,1.1,1.0)],{}),
 ("i06",0,99,"Irina strigă. N-o aude nimeni.",[("s5_irina",.5,1.0,1.08,1.0)],{}),
 ("i07",0,99,"Stați! Cine a filmat asta?",[(">",)],{"dlg":1}),
@@ -62,7 +62,7 @@ CREDE=dict(name="omul_care_nu_crede",speed=1.06,music="heist",lab="SCENARIU",hea
 ],sfx=[("phone_line","s5_telefon",0,-34),("raid_shouts","s5_fuga",0,-27),("steps_leaves","s5_fuga",0,-26),("tick","s5_lupa",.1,-31)])
 SUB=dict(name="umbra",speed=1.05,music="vault_run",head=("O SINGURĂ MÂNĂ RIDICATĂ","A OPRIT TORPILA NUCLEARĂ"),end=F,seg=[
 ("c07_07",1,99,"Cel mai periculos moment nu se vede. E sub apă.",[("m_sub_v",.45,1.0,1.06,1.0,None,.2)],{"tag":"27 OCTOMBRIE 1962"}),
-("c07_08",0,99,"Un submarin sovietic e hăituit de navele americane. Afară cad grenade de avertizare. Înăuntru sunt aproape 50 de grade.",[(">",),("m_sub_semnal_v",.42,1.0,1.06,1.0,"Afară",.4),("s6_radio",.5,1.0,1.1,1.0,"Înăuntru")],{}),
+("c07_08",0,99,"Un submarin sovietic e hăituit de navele americane. Afară cad grenade de avertizare. Înăuntru sunt aproape 50 de grade.",[("v6_punte",.5,1.0,1.08,1.0),("m_sub_semnal_v",.42,1.0,1.06,1.0,"Afară",.4),("s6_radio",.5,1.0,1.1,1.0,"Înăuntru")],{}),
 ("c07_09",0,99,"N-are legătură cu Moscova. Căpitanul crede că sus poate a început războiul.",[("v6_harta",.5,1.0,1.08,1.0),("v6_distrugator",.5,1.0,1.08,1.0,"Căpitanul")],{}),
 ("c07_10",0,99,"Iar americanii nu știu ce are la bord. O torpilă nucleară.",[("s6_torpila",.5,1.0,1.12,1.0)],{}),
 ("c07_11",0,99,"Potrivit mai multor mărturii, un singur ofițer se opune. Vasili Arhipov.",[("s6_sala",.5,1.0,1.12,1.0)],{}),
@@ -87,7 +87,7 @@ SINA=dict(name="pe_sine",speed=1.06,music="heist",head=("CU DACIA","PE CALEA FER
 ("an6",0,99,"Cum a trecut? Filmul întreg apare în curând pe canal. Abonează-te, ca să fii anunțat când iese.",[("d_roata_v",.5,1.0,1.04,1.0),("d_final_v",.5,1.0,1.04,1.0,"Abonează-te",.6)],{"end":1}),
 ],sfx=[("train_ride","d_tren_v",0,-20),("night_crickets","d_astept_v",0,-30),("night_crickets","d_apare_v",0,-30),("steel_door","d_langa_v",0,-34)])
 AUTOSTOP=dict(name="autostop",speed=1.06,music="vault_run",head=("CEAUȘESCU","LA AUTOSTOP"),end=F,seg=[
-("e7a01",0,99,"Un câmp de orz lângă Titu. 22 decembrie 1989.",[("p_camp_v",.5,1.0,1.04,1.0)],{}),
+("e7a01",0,99,"Un câmp de orz lângă Titu. 22 decembrie 1989.",[("p_camp_v",.5,1.0,1.04,1.0),("p_ateriz_v",.5,1.0,1.03,1.0,"22",1.6)],{}),
 ("e7a02",0,99,"La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",[("p_singur_v",.5,1.0,1.05,1.0)],{}),
 ("e7a03",0,99,"O mașină trece. Încă una trece.",[("p_trece_v",.5,1.0,1.03,1.0,None,1.0)],{}),
 ("e7a04",0,99,"Cu o oră în urmă, oamenii ăștia conduceau România.",[("p_cade_v",.5,1.0,1.03,1.0,None,.6)],{"tag":"BUCUREȘTI · 12:09"}),
