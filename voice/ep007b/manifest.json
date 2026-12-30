@@ -1,0 +1,20 @@
+{
+ "e7d05b": {
+  "hash": "1c93a00d4bc49f6c",
+  "text": "Lângă câmp e un aerodrom. Elicopterul n-a mai ajuns până la el.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e7g10b": {
+  "hash": "bcadb35ee86b3d73",
+  "text": "Ca să nu fie găsiți, milițienii dau prin stație locuri false.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e7j01b": {
+  "hash": "c2dc866fea0ffea2",
+  "text": "Când se trage, îi ascund într-un camion. Apoi, într-un transportor blindat.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
