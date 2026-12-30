@@ -122,6 +122,10 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-30 | **Ep. 004 (proprietarul, 14:29–15:30): îi place; titlul „Ce faci dacă începe războiul în România? Primele 72 de ore”, miniatura „ȘI ACUM?”.** Urcat unlisted: `HPazQ0R0vTk` |
 | 2026-12-30 | **Ep. 005, 7 observații (proprietarul, 14:58)** → `docs/adr/010-lista-proprietarului-ep005.md`; planul nou are 169 de planuri, niciunul repetat |
 | 2026-12-30 | **Ep. 001: proprietarul (15:28) renunță la testul A/B; vrea o singură miniatură, originală, în genul celei de la tren.** Întâi doar idei |
+| 2026-12-30 | **Ep. 004 PUBLIC (proprietarul, 16:09):** `HPazQ0R0vTk`. **Short „Dacă ai avea șase minute?” PUBLIC (16:24, la cererea lui):** `GjizLO3QsfQ`, video asociat ep. 004. Reel „Omul care nu crede orice”: pregătit, Share îl apasă el. Finalul „apare în curând” rămâne așa (16:14) |
+| 2026-12-30 | **Ep. 001: testul A/B șters, miniatura unică „NU EU!”** (fochistul cu brațul ridicat, aleasă la 16:13), `thumbnails/make_fochist.py` |
+| 2026-12-30 | **Cuba 4K gata: Release `cuba-4k-1`** (18:16, 1,96 GB, −14 LUFS), cu cele 15 puncte rezolvate. Titlu „Totul despre Cuba \| Documentar”, miniatura `cuba18_9_trei`. Neurcat. Randările publică acum întâi 4K-ul, iar copia de 720p nu mai intră în git (limita de 100 MB) |
+| 2026-12-30 | **Upload fără fereastră:** un Short sub 100 MB se încarcă în Studio din `raw.githubusercontent.com` (fetch + DataTransfer); Instagram blochează. Pe Instagram se alege 9:16 la „Crop” (implicit e pătrat) |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
