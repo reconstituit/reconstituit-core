@@ -106,6 +106,9 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-30 | **Ep. 004 pornit (proprietarul, 00:29): „Primele 72 de ore: dacă România ar fi atacată”**, în paralel cu Cuba; `reconstituit-ep004` (fapte, povestea v1) |
 | 2026-12-30 | **Cuba: vocea completă aprobată (proprietarul, 00:28)**, pe scenariul v8: 172 de replici noi, ~12.450 de caractere, `voices/cuba18/`; 19 replici refolosite din `reconstituit-ep003` (`plan.json`, câmpul `ref`) |
 | 2026-12-30 | **Orice domeniu (proprietarul, 00:15):** canalul poate reconstitui orice, inclusiv geografie, știință, tehnică, din România și din lume. Descrierea nouă, propusă: `brand/descriere-canal-v2.md`, aprobată la 00:16 și pusă pe YouTube, Instagram și TikTok. Reel „Trenul” public pe Instagram (al treilea) |
+| 2026-12-30 | **Noaptea 29–30 dec (fără publicare):** Cuba completă `cuba-render-1` (17:42); ep. 004 `ep004-render-1` (9:00); **ep. 005, evadarea cu AN-2** `ep005-render-1/3` (8:03); Short-uri verticale: `shorts/` (MINUTE, CREDE, TRABUC, ARO, UZINA; SUB după 3D). Pachetele: `episodes/publish/` în fiecare repo |
+| 2026-12-30 | **Ep. 006 pornit: Dacia pe șine** (1988, raportul Securității publicat de CNSAS): fapte, scenariu v2, Dacia 1310 în 3D după cote, 19 planuri. Imaginile și vocea așteaptă cota HF și creditele ElevenLabs |
+| 2026-12-30 | **Unelte comune noi:** `montaj/` (plan de cadre în text, montaj, mix), `montaj/subtitrare.py`, `montaj/miniatura.py`. Mirror-ul apt se blochează uneori în Actions: toate instalările au timeout și reîncercare; `lipire.yml` (ep. 003) lipește părțile fără apt |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
