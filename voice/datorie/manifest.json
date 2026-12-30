@@ -1,0 +1,14 @@
+{
+ "dat01": {
+  "hash": "9f2409daffa93219",
+  "text": "Cuba îi datorează României un miliard șapte sute patruzeci și unu de milioane. Și a cerut să ștergem tot.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "dat02": {
+  "hash": "dd2c81bd8141a4f0",
+  "text": "Răspunsul Havanei? Nu.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
