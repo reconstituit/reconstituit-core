@@ -35,6 +35,8 @@ Sursa de adevăr a canalului. După fiecare decizie nouă: actualizează fișier
 13. **Documentarele rămân valabile și peste ani** (proprietarul, 30 dec 2026, 10:46): nicio replică, etichetă sau grafică legată de ziua publicării („azi”, „acum”, „peste două zile”, „vara asta”, „acum 128 de ani”). Se spune anul: „în 1898”, „până la 30 decembrie 2026”. La orice schimbare de replică, lista planurilor nouă se compară cu cea veche, plan cu plan.
 **Deciziile detaliate: `docs/adr/` (001 stil realist, 002 ritm și poveste, 003 oameni/obiecte/mașini, 004 arhiva la rezoluția ei, 005 autonomie, 006 standardul de la ep. 002: 10 puncte obligatorii, 007 mai multă muzică de acțiune, de la ep. 003, 008 orice obiect real în 3D se face după planuri, **009 lista greșelilor de la Cuba: nicio scenă repetată, nicio voce suprapusă, sigle și nume străine, oameni la distanță**). Se citesc înaintea oricărui episod.**
 
+14. **Publicare progresivă** (proprietarul, 30 dec 2026, 14:28): filmele și Short-urile se urcă **unlisted**, niciodată toate publice deodată; fiecare devine public pe rând, doar când spune proprietarul.
+
 ## 4. Unelte
 | Unde | Ce |
 |---|---|
