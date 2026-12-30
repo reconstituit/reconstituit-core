@@ -60,5 +60,5 @@ SUB=dict(name="umbra",speed=1.05,music="vault_run",head=("O SINGURĂ MÂNĂ RIDI
 ("c07_09",0,99,"N-are legătură cu Moscova. Căpitanul crede că sus poate a început războiul.",[("s6_radio",.5,1.35,1.5,1.0,None,1.6),("m_sub_semnal_v",.42,1.2,1.3,1.0,"Căpitanul",2.6)],{}),
 ("c07_10",0,99,"Iar americanii nu știu ce are la bord. O torpilă nucleară.",[("s6_torpila",.5,1.0,1.12,1.0)],{}),
 ("c07_11",0,99,"Potrivit mai multor mărturii, un singur ofițer se opune. Vasili Arhipov.",[("s6_sala",.5,1.0,1.12,1.0)],{}),
-("c07_12",0,99,"El și-a micșorat mereu rolul. Dar submarinul iese la suprafață fără să tragă.",[("s6_sala",.5,1.35,1.5,1.0,None,1.8),("s6_iese",.5,1.0,1.1,1.0,"Dar")],{"end":1}),
+("c07_12",0,99,"El și-a micșorat mereu rolul. Dar submarinul iese la suprafață fără să tragă.",[("s6_sala",.5,1.35,1.5,1.0,None,1.8),("m_sub_urca_v",.5,1.0,1.1,1.0,"Dar")],{"end":1}),
 ],sfx=[("furnace","m_sub_v",0,-30),("breach","m_sub_semnal_v",.4,-20),("phone_line","s6_radio",0,-30),("coupling","s6_torpila",.2,-26),("tick","s6_sala",.1,-30)])
