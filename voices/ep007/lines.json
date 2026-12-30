@@ -1,330 +1,597 @@
 [
  {
   "id": "e7a01",
-  "text": "Un câmp de orz, lângă Titu. Douăzeci și doi decembrie, o mie nouă sute optzeci și nouă."
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "Un câmp de orz, lângă Titu. Douăzeci și doi decembrie, o mie nouă sute optzeci și nouă.",
+  "misca": "3D: câmpul, de sus, șoseaua"
  },
  {
   "id": "e7a02",
-  "text": "La marginea șoselei, doi bătrâni încearcă să oprească o mașină."
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",
+  "misca": "din spate, el cu căciulă, ea în palton"
  },
  {
   "id": "e7a03",
-  "text": "O mașină trece. Încă una trece."
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "O mașină trece. Încă una trece.",
+  "misca": "3D: mașini care nu îi iau"
  },
  {
   "id": "e7a04",
-  "text": "Cu o oră în urmă, oamenii ăștia conduceau România."
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "Cu o oră în urmă, oamenii ăștia conduceau România.",
+  "misca": "căciula, aproape"
  },
  {
   "id": "e7a05",
-  "text": "În ziua aceea, Nicolae Ceaușescu a făcut autostopul. L-au luat, pe rând, patru mașini."
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "În ziua aceea, Nicolae Ceaușescu a făcut autostopul. L-au luat, pe rând, patru mașini.",
+  "misca": "3D: patru mașini"
  },
  {
   "id": "e7a06",
-  "text": "Și fiecare șofer a căutat același lucru: un loc unde să-l lase."
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "Și fiecare șofer a căutat același lucru: un loc unde să-l lase.",
+  "misca": "un ochi în oglinda retrovizoare; TITLU"
  },
  {
   "id": "e7b01",
-  "text": "Cu o noapte înainte, în București au murit zeci de oameni. Fuseseră în stradă, împotriva lui."
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Cu o noapte înainte, în București au murit zeci de oameni. Fuseseră în stradă, împotriva lui.",
+  "misca": "lumânări pe caldarâm"
  },
  {
   "id": "e7b02",
-  "text": "Dimineața, piața din fața Comitetului Central e plină. Înainte de prânz, mulțimea intră în clădire."
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Dimineața, piața din fața Comitetului Central e plină. Înainte de prânz, mulțimea intră în clădire.",
+  "misca": "arhivă; uși care cedează"
  },
  {
   "id": "e7b03",
-  "text": "Pe acoperiș așteaptă un elicopter alb. Elicea se învârte deja."
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Pe acoperiș așteaptă un elicopter alb. Elicea se învârte deja.",
+  "misca": "3D: acoperișul, Dauphin"
  },
  {
   "id": "e7b04",
-  "text": "Urcă el și Elena. Doi oameni din conducerea partidului. Două gărzi. Trei oameni din echipaj."
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Urcă el și Elena. Doi oameni din conducerea partidului. Două gărzi. Trei oameni din echipaj.",
+  "misca": "siluete spre ușă"
  },
  {
   "id": "e7b05",
-  "text": "Nouă oameni, în șapte locuri. Cu rezervorul plin."
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Nouă oameni, în șapte locuri. Cu rezervorul plin.",
+  "misca": "3D: cabina; grafic 9 / 7"
  },
  {
   "id": "e7b06",
-  "text": "Pilotul se desprinde de acoperiș. Și elicopterul cade."
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Pilotul se desprinde de acoperiș. Și elicopterul cade.",
+  "misca": "3D: marginea acoperișului"
  },
  {
   "id": "e7b07",
-  "text": "Zece, poate doisprezece metri, în gol. Apoi prinde viteză."
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Zece, poate doisprezece metri, în gol. Apoi prinde viteză.",
+  "misca": "3D: căderea și redresarea"
  },
  {
   "id": "e7b08",
-  "text": "„De data asta am scăpat”, ar fi spus pilotul. „Vedem de acum încolo.”"
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "„De data asta am scăpat”, ar fi spus pilotul. „Vedem de acum încolo.”",
+  "misca": "mâini pe manșă"
  },
  {
   "id": "e7b09",
-  "text": "E douăsprezece și nouă minute. După douăzeci și patru de ani la putere, pleacă de pe un acoperiș."
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "E douăsprezece și nouă minute. După douăzeci și patru de ani la putere, pleacă de pe un acoperiș.",
+  "misca": "grafic: 12:09"
  },
  {
   "id": "e7c01",
-  "text": "Prima oprire e la Snagov, la palatul de pe lac."
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Prima oprire e la Snagov, la palatul de pe lac.",
+  "misca": "3D: harta; lacul"
  },
  {
   "id": "e7c02",
-  "text": "Pune mâna pe telefon. Sună în județe. Dolj. Constanța. Cluj. Argeș."
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Pune mâna pe telefon. Sună în județe. Dolj. Constanța. Cluj. Argeș.",
+  "misca": "harta; o mână pe receptor"
  },
  {
   "id": "e7c03",
-  "text": "Caută un loc unde să mai fie ascultat."
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Caută un loc unde să mai fie ascultat.",
+  "misca": "firul telefonului"
  },
  {
   "id": "e7c04",
-  "text": "Când pleacă, cei doi oameni din conducerea partidului rămân jos."
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Când pleacă, cei doi oameni din conducerea partidului rămân jos.",
+  "misca": "două siluete în pajiște"
  },
  {
   "id": "e7c05",
-  "text": "În elicopter urcă, în schimb, un pachet alb, mare. Ce era în el nu se știe nici azi."
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "În elicopter urcă, în schimb, un pachet alb, mare. Ce era în el nu se știe nici azi.",
+  "misca": "pachetul, de aproape"
  },
  {
   "id": "e7c06",
-  "text": "Iar televiziunea a anunțat deja toată țara: dictatorul a fugit."
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Iar televiziunea a anunțat deja toată țara: dictatorul a fugit.",
+  "misca": "un televizor alb-negru"
  },
  {
   "id": "e7d01",
-  "text": "La manșă e Vasile Maluțan, pilotul lui. Și pilotul vrea să scape de el."
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "La manșă e Vasile Maluțan, pilotul lui. Și pilotul vrea să scape de el.",
+  "misca": "casca, din spate"
  },
  {
   "id": "e7d02",
-  "text": "Îi spune că i-a văzut radarul. Că pot fi doborâți în orice clipă."
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Îi spune că i-a văzut radarul. Că pot fi doborâți în orice clipă.",
+  "misca": "3D: ecranul radar"
  },
  {
   "id": "e7d03",
-  "text": "Unii povestesc că a fost un șiretlic. Alții, că avertismentul chiar i se auzea în căști."
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Unii povestesc că a fost un șiretlic. Alții, că avertismentul chiar i se auzea în căști.",
+  "misca": "casca, aproape"
  },
  {
   "id": "e7d04",
-  "text": "Ceaușescu alege pământul."
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Ceaușescu alege pământul.",
+  "misca": "umbra elicopterului pe câmp"
  },
  {
   "id": "e7d05",
-  "text": "Puțin după ora unu, coboară într-un lan de orz, lângă Sălcuța. La două sute de metri de șosea."
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Puțin după ora unu, coboară într-un lan de orz, lângă Sălcuța. La două sute de metri de șosea.",
+  "misca": "3D: aterizarea"
+ },
+ {
+  "id": "e7d05b",
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Lângă câmp e un aerodrom. Elicopterul n-a mai ajuns până la el.",
+  "misca": "3D: aterizarea"
  },
  {
   "id": "e7d06",
-  "text": "Elicopterul pleacă fără ei."
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Elicopterul pleacă fără ei.",
+  "misca": "3D: se depărtează; siluete mici"
  },
  {
   "id": "e7d07",
-  "text": "Pe câmp rămân patru oameni. Până la șosea, conducătorul României merge pe jos."
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Pe câmp rămân patru oameni. Până la șosea, conducătorul României merge pe jos.",
+  "misca": "pantofi în noroi"
  },
  {
   "id": "e7e01",
-  "text": "O gardă iese în drum și face semn cu mâna."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "O gardă iese în drum și face semn cu mâna.",
+  "misca": "o mână ridicată"
  },
  {
   "id": "e7e02",
-  "text": "Se apropie un Mercedes alb. Pleacă fără ei. Vine o Dacie cu patru oameni. Nu are loc."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Se apropie un Mercedes alb. Pleacă fără ei. Vine o Dacie cu patru oameni. Nu are loc.",
+  "misca": "3D: șoseaua"
  },
  {
   "id": "e7e03",
-  "text": "După o relatare, trec douăzeci și trei de minute."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "După o relatare, trec douăzeci și trei de minute.",
+  "misca": "grafic: 23 de minute"
  },
  {
   "id": "e7e04",
-  "text": "Apoi oprește o Dacie roșie."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Apoi oprește o Dacie roșie.",
+  "misca": "3D: Dacia roșie"
  },
  {
   "id": "e7e05",
-  "text": "La volan e un medic care se întoarce de la serviciu. Îl cheamă Nicolae Decă."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "La volan e un medic care se întoarce de la serviciu. Îl cheamă Nicolae Decă.",
+  "misca": "mâini pe volan"
  },
  {
   "id": "e7e06",
-  "text": "Urcă soții Ceaușescu și o singură gardă. Cealaltă rămâne pe marginea drumului."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Urcă soții Ceaușescu și o singură gardă. Cealaltă rămâne pe marginea drumului.",
+  "misca": "3D: portierele; silueta rămasă"
  },
  {
   "id": "e7e07",
-  "text": "Medicul îl are în spate pe omul din toate tablourile."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Medicul îl are în spate pe omul din toate tablourile.",
+  "misca": "un cui și urma unui tablou pe perete"
  },
  {
   "id": "e7e08",
-  "text": "Omul din tablou vorbește despre rezistență. Vrea s-o organizeze la Târgoviște."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Omul din tablou vorbește despre rezistență. Vrea s-o organizeze la Târgoviște.",
+  "misca": "3D: harta; Dacia pe drum"
  },
  {
   "id": "e7e09",
-  "text": "Medicul are altă problemă. Cum scapă de el."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Medicul are altă problemă. Cum scapă de el.",
+  "misca": "ochii în oglindă"
  },
  {
   "id": "e7e10",
-  "text": "La Văcărești, trage pe dreapta. Spune că mașina s-a stricat. Că nu mai are benzină."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "La Văcărești, trage pe dreapta. Spune că mașina s-a stricat. Că nu mai are benzină.",
+  "misca": "acul pe zero"
  },
  {
   "id": "e7e11",
-  "text": "Benzina era la rație. Douăzeci de litri pe lună."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Benzina era la rație. Douăzeci de litri pe lună.",
+  "misca": "grafic: 20 de litri"
  },
  {
   "id": "e7e12",
-  "text": "În România lui Ceaușescu, era cea mai bună scuză din lume."
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "În România lui Ceaușescu, era cea mai bună scuză din lume.",
+  "misca": "o canistră goală"
  },
  {
   "id": "e7f01",
-  "text": "În sat, un om are o Dacie neagră. Nicolae Petrișor. Lucrează la protecția plantelor."
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "În sat, un om are o Dacie neagră. Nicolae Petrișor. Lucrează la protecția plantelor.",
+  "misca": "3D: Dacia neagră în curte"
  },
  {
   "id": "e7f02",
-  "text": "A doua mașină. Al doilea șofer care nu l-a chemat."
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "A doua mașină. Al doilea șofer care nu l-a chemat.",
+  "misca": "cheia în contact"
  },
  {
   "id": "e7f03",
-  "text": "Merg la combinatul de oțeluri din Târgoviște. Ceaușescu crede că muncitorii sunt cu el."
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Merg la combinatul de oțeluri din Târgoviște. Ceaușescu crede că muncitorii sunt cu el.",
+  "misca": "3D: harta; coșurile"
  },
  {
   "id": "e7f04",
-  "text": "Muncitorii îl huiduie. Apoi iau pietre."
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Muncitorii îl huiduie. Apoi iau pietre.",
+  "misca": "mâini, pietre"
  },
  {
   "id": "e7f05",
-  "text": "Dacia neagră o ia din loc, cu pietrele după ea."
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Dacia neagră o ia din loc, cu pietrele după ea.",
+  "misca": "3D: roata, praful"
  },
  {
   "id": "e7f06",
-  "text": "Pe drum dispare și ultima gardă. Rămân ei doi. Și un om care se pricepe la plante."
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Pe drum dispare și ultima gardă. Rămân ei doi. Și un om care se pricepe la plante.",
+  "misca": "un loc gol pe banchetă"
  },
  {
   "id": "e7f07",
-  "text": "Petrișor îi duce unde știe el: la un centru pentru plante și semințe, la marginea orașului."
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Petrișor îi duce unde știe el: la un centru pentru plante și semințe, la marginea orașului.",
+  "misca": "clădirea joasă, sere"
  },
  {
   "id": "e7f08",
-  "text": "Îi pun în două camere. El, într-una, lângă hol. Ea, în alta, alături."
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Îi pun în două camere. El, într-una, lângă hol. Ea, în alta, alături.",
+  "misca": "două uși, un hol"
  },
  {
   "id": "e7f09",
-  "text": "Omul care hotăra totul în țară așteaptă pe un scaun, să vină cineva."
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Omul care hotăra totul în țară așteaptă pe un scaun, să vină cineva.",
+  "misca": "un scaun, o căciulă pe masă"
  },
  {
   "id": "e7g01",
-  "text": "La Miliția din Târgoviște sună telefonul. O voce care nu-și spune numele: l-am văzut."
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "La Miliția din Târgoviște sună telefonul. O voce care nu-și spune numele: l-am văzut.",
+  "misca": "un disc de telefon"
  },
  {
   "id": "e7g02",
-  "text": "Șefii ezită. Un subofițer spune: „Eu mă duc să-l prind.”"
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Șefii ezită. Un subofițer spune: „Eu mă duc să-l prind.”",
+  "misca": "cheile luate de pe birou"
  },
  {
   "id": "e7g03",
-  "text": "Ia un șofer și o Dacie albă, cu aparat radar. Nu iau nicio armă."
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Ia un șofer și o Dacie albă, cu aparat radar. Nu iau nicio armă.",
+  "misca": "3D: Dacia albă"
  },
  {
   "id": "e7g04",
-  "text": "Constantin Paise are treizeci și trei de ani. Ion Enache, douăzeci și șase."
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Constantin Paise are treizeci și trei de ani. Ion Enache, douăzeci și șase.",
+  "misca": "două caschete pe bord"
  },
  {
   "id": "e7g05",
-  "text": "La centru, le spun celor doi că vine mulțimea și că trebuie să plece imediat. Ei urcă."
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "La centru, le spun celor doi că vine mulțimea și că trebuie să plece imediat. Ei urcă.",
+  "misca": "două portiere"
  },
  {
   "id": "e7g06",
-  "text": "La podul de lângă combinat, cineva îi recunoaște."
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "La podul de lângă combinat, cineva îi recunoaște.",
+  "misca": "o palmă lipită de geam"
  },
  {
   "id": "e7g07",
-  "text": "Trei sau patru mașini se iau după ei. Îi lovesc din toate părțile."
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Trei sau patru mașini se iau după ei. Îi lovesc din toate părțile.",
+  "misca": "3D: urmărirea, de sus"
  },
  {
   "id": "e7g08",
-  "text": "Mașina Miliției trece pe roșu. O dată. Încă o dată."
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Mașina Miliției trece pe roșu. O dată. Încă o dată.",
+  "misca": "un semafor"
  },
  {
   "id": "e7g09",
-  "text": "În stație, o cheamă Crizantema șapte sute optzeci și trei."
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "În stație, o cheamă Crizantema șapte sute optzeci și trei.",
+  "misca": "stația radio"
  },
  {
   "id": "e7g10",
-  "text": "Sediul e plin de oameni care îi caută chiar pe ei. Așa că ies din oraș."
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Sediul e plin de oameni care îi caută chiar pe ei. Așa că ies din oraș.",
+  "misca": "o ușă spartă; 3D: harta"
+ },
+ {
+  "id": "e7g10b",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Ca să nu fie găsiți, milițienii dau prin stație locuri false.",
+  "misca": "o ușă spartă; 3D: harta"
  },
  {
   "id": "e7h01",
-  "text": "Se opresc pe un câmp. Acoperă mașina cu paie și cu stuf. La geamuri pun fețe de pernă."
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Se opresc pe un câmp. Acoperă mașina cu paie și cu stuf. La geamuri pun fețe de pernă.",
+  "misca": "3D: mașina dispare sub stuf"
  },
  {
   "id": "e7h02",
-  "text": "Detaliile astea vin dintr-o notă scrisă de milițian. Arhiva a publicat-o abia acum, după treizeci și șapte de ani."
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Detaliile astea vin dintr-o notă scrisă de milițian. Arhiva a publicat-o abia acum, după treizeci și șapte de ani.",
+  "misca": "foaia"
  },
  {
   "id": "e7h03",
-  "text": "Cât stau acolo? După o mărturie, o oră și jumătate. După notă, patru ore."
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Cât stau acolo? După o mărturie, o oră și jumătate. După notă, patru ore.",
+  "misca": "grafic: două ceasuri"
  },
  {
   "id": "e7h04",
-  "text": "Frica nu se uită la ceas."
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Frica nu se uită la ceas.",
+  "misca": "răsuflare pe geam"
  },
  {
   "id": "e7h05",
-  "text": "La trei metri de mașină se oprește un vulpoi. Stă câteva minute. Se uită la ei. Apoi pleacă."
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "La trei metri de mașină se oprește un vulpoi. Stă câteva minute. Se uită la ei. Apoi pleacă.",
+  "misca": "vulpoiul"
  },
  {
   "id": "e7h06",
-  "text": "Ceaușescu trebuie să iasă puțin. Cere voie. Milițianul îl însoțește câțiva metri."
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Ceaușescu trebuie să iasă puțin. Cere voie. Milițianul îl însoțește câțiva metri.",
+  "misca": "o portieră întredeschisă"
  },
  {
   "id": "e7h07",
-  "text": "Se lasă seara. În stuf se aprind două faruri."
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Se lasă seara. În stuf se aprind două faruri.",
+  "misca": "farurile se aprind sub stuf"
  },
  {
   "id": "e7i01",
-  "text": "Ajung la Miliție înainte de șase. Clădirea e devastată. Intră prin curtea din spate."
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "Ajung la Miliție înainte de șase. Clădirea e devastată. Intră prin curtea din spate.",
+  "misca": "cioburi; 3D: curtea"
  },
  {
   "id": "e7i02",
-  "text": "Un subofițer sună la armată: „Obiectivul zero e la noi.”"
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "Un subofițer sună la armată: „Obiectivul zero e la noi.”",
+  "misca": "receptorul"
  },
  {
   "id": "e7i03",
-  "text": "Când înțelege unde a ajuns, Ceaușescu strigă că a fost trădat."
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "Când înțelege unde a ajuns, Ceaușescu strigă că a fost trădat.",
+  "misca": "umbra pe perete"
  },
  {
   "id": "e7i04",
-  "text": "La șase și jumătate, pleacă pe poarta din spate, într-un ARO. A patra mașină."
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "La șase și jumătate, pleacă pe poarta din spate, într-un ARO. A patra mașină.",
+  "misca": "3D: ARO"
  },
  {
   "id": "e7i05",
-  "text": "Drumul durează cinci minute. La capăt e o cazarmă."
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "Drumul durează cinci minute. La capăt e o cazarmă.",
+  "misca": "3D: farurile, poarta"
  },
  {
   "id": "e7i06",
-  "text": "De pe acoperiș până la poarta asta au trecut șase ore și douăzeci și șase de minute."
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "De pe acoperiș până la poarta asta au trecut șase ore și douăzeci și șase de minute.",
+  "misca": "grafic: 6 h 26"
  },
  {
   "id": "e7j01",
-  "text": "Urmează trei zile. O felie de brânză. Un ceai. Noaptea, focuri de armă. Cei doi se ascund sub paturi."
+  "cap": "Trei zile",
+  "cine": "N",
+  "text": "Urmează trei zile. O felie de brânză. Un ceai. Noaptea, focuri de armă. Cei doi se ascund sub paturi.",
+  "misca": "o cană de tablă; patul"
+ },
+ {
+  "id": "e7j01b",
+  "cap": "Trei zile",
+  "cine": "N",
+  "text": "Când se trage, îi ascund într-un camion. Apoi, într-un transportor blindat.",
+  "misca": "o cană de tablă; patul"
  },
  {
   "id": "e7j02",
-  "text": "Elena îl întreabă pe milițian dacă a văzut vreodată oameni slabi, sau morți de foame."
+  "cap": "Trei zile",
+  "cine": "N",
+  "text": "Elena îl întreabă pe milițian dacă a văzut vreodată oameni slabi, sau morți de foame.",
+  "misca": "două farfurii goale"
  },
  {
   "id": "e7j03",
-  "text": "Se ceartă. El îi spune: „Vezi dacă m-am luat după voi, iată unde am ajuns.”"
+  "cap": "Trei zile",
+  "cine": "N",
+  "text": "Se ceartă. El îi spune: „Vezi dacă m-am luat după voi, iată unde am ajuns.”",
+  "misca": "două siluete, spate în spate"
  },
  {
   "id": "e7j04",
-  "text": "Într-o noapte, îi oferă milițianului cinci milioane de lei, ca să-i scoată de acolo."
+  "cap": "Trei zile",
+  "cine": "N",
+  "text": "Într-o noapte, îi oferă milițianului cinci milioane de lei, ca să-i scoată de acolo.",
+  "misca": "o mână care nu ia nimic"
  },
  {
   "id": "e7j05",
-  "text": "Milițianul avea alt ordin. Dacă lucrurile scăpau de sub control, trebuia să-i omoare."
+  "cap": "Trei zile",
+  "cine": "N",
+  "text": "Milițianul avea alt ordin. Dacă lucrurile scăpau de sub control, trebuia să-i omoare.",
+  "misca": "un toc de pistol pe masă"
  },
  {
   "id": "e7j06",
-  "text": "N-a mai fost nevoie. Și n-a mai venit nicio mașină."
+  "cap": "Trei zile",
+  "cine": "N",
+  "text": "N-a mai fost nevoie. Și n-a mai venit nicio mașină.",
+  "misca": "poarta închisă"
  },
  {
   "id": "e7j07",
-  "text": "În ziua de Crăciun au fost judecați și împușcați."
+  "cap": "Trei zile",
+  "cine": "N",
+  "text": "În ziua de Crăciun au fost judecați și împușcați.",
+  "misca": "curtea goală"
  },
  {
   "id": "e7k01",
-  "text": "Pilotul găsise un câmp. Medicul, un rezervor gol. Petrișor, o cameră de lângă hol. Milițienii, un petic de stuf."
+  "cap": "Pe dreapta",
+  "cine": "N",
+  "text": "Pilotul găsise un câmp. Medicul, un rezervor gol. Petrișor, o cameră de lângă hol. Milițienii, un petic de stuf.",
+  "misca": "3D: cele patru locuri"
  },
  {
   "id": "e7k02",
-  "text": "Niciunul nu l-a înfruntat. Niciunul nu l-a salvat."
+  "cap": "Pe dreapta",
+  "cine": "N",
+  "text": "Niciunul nu l-a înfruntat. Niciunul nu l-a salvat.",
+  "misca": "oglinda, goală"
  },
  {
   "id": "e7k03",
-  "text": "Au tras pe dreapta. Și l-au lăsat să coboare."
+  "cap": "Pe dreapta",
+  "cine": "N",
+  "text": "Au tras pe dreapta. Și l-au lăsat să coboare.",
+  "misca": "3D: Dacia roșie pleacă, șoseaua goală"
  }
 ]
