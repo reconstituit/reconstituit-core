@@ -130,6 +130,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-30 | **Hugging Face (proprietarul, 19:04–19:05): mai are doar 6 $ credite; nu e o oprire, doar o informație.** Se folosește cu măsură: întâi 3D pe Actions, grafica din cod, arhiva și imaginile existente; pe HF numai ce intră sigur în film, iar înainte de un lot mare i se spune câte imagini și clipuri sunt |
 | 2026-12-30 | **Ep. 005 (proprietarul, 19:24): avionul trepida în primul cadru** → scenele la sol se randează din nou, fără vibrație, elicea neschimbată; regula și verificarea automată: `docs/adr/011-nimic-nu-tremura.md`. 4K nou: `ep005-4k-3` |
 | 2026-12-30 | **Cuba rămâne cum e (proprietarul, 19:37): e deja urcată, nu se mai verifică și nu se mai modifică** |
+| 2026-12-30 | **Short „400 de ARO în Cuba” PUBLIC pe YouTube (21:32, la cererea proprietarului):** `IdO63KGL0Nc`; același clip dat lui pentru Instagram (20:02). Video asociat nepus: Cuba e încă unlisted. Short-ul AVION gata (`renders:scurte_final/ep005_avion.mp4`) |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
