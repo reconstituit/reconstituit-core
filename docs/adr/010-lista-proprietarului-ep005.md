@@ -14,3 +14,5 @@ Obligatoriu la orice episod și Short, împreună cu ADR 009.
 Control înainte de randare: `tl.py` (repetări, planuri), `suprapuneri.py`, clipuri mai scurte decât planul lor, cadre de probă pentru fiecare unghi 3D nou.
 
 **Verificare adăugată (30 dec 2026):** același vehicul arată la fel în tot filmul (model, culoare, tren de aterizare), chiar și în cadre generate separat; sunetul motorului se oprește odată cu elicea; graficele intră întregi în cadru. Se verifică pe foaia cu toate planurile, înainte de randarea 4K.
+
+**Pronunția (30 dec 2026, 23:34, proprietarul):** „deal” se auzea „dial”. Cuvintele cu diftong scurt la început (deal, seară, leac, meargă) și cele declinate se verifică pe formanți înainte de montaj; se generează 3–4 citiri și se alege cea corectă cu aceeași durată, ca să nu se mute nimic. Doar sunetul se schimbă în 4K: workflow `sunet.yml`.
