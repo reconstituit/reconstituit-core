@@ -1,0 +1,32 @@
+# Texte pentru Shorts / Reels / TikTok (30 dec 2026)
+Un clip pe zi. Clipurile spun „povestea completă e pe canal”, deci cele din Cuba se pun după ce apare episodul. Pe YouTube: video asociat = episodul, „AI use” = Yes. Copertele: `shorts/coperte/`. Publicarea: proprietarul.
+
+## 1. UZINA (0:53), după episodul Cuba
+YouTube: România a plătit o uzină care n-a pornit niciodată #shorts
+Text: Pe țărmul Cubei stă o uzină de nichel la care a lucrat și România. N-a produs nimic. Iar datoria e într-o monedă care nu mai există.
+#romania #cuba #istorie #documentar #comunism
+
+## 2. MINUTE, după ep. 004
+YouTube: Dacă ai avea șase minute? #shorts
+Text: Galațiul a avut șase minute, pe 29 mai. În restul clipului e un scenariu, nu o predicție. Întrebarea e adevărată: la tine în bloc, cine are cheia de la adăpost?
+#romania #adapost #documentar #bloc
+
+## 3. ARO, după episodul Cuba
+YouTube: 400 de ARO în Cuba și un proces pentru o zgârietură #shorts
+Text: Un tehnician din Câmpulung a mers în Cuba să aibă grijă de aproape 400 de ARO. S-a întors acasă în opt zile după ce a cerut dreptate.
+#aro #campulung #cuba #masini #istorie
+
+## 4. CREDE, după ep. 004
+YouTube: Un filmuleț de 40 de secunde a golit un bloc #shorts
+Text: Scenariu. Un filmuleț trimis de toată lumea și verificat de un singur om. Tu ai fi dat mai departe?
+#romania #fakenews #documentar #bloc
+
+## 5. TRABUC, după episodul Cuba
+YouTube: Întâi trabucurile, apoi embargoul #shorts
+Text: Cu o seară înainte să interzică tot ce vine din Cuba, Kennedy și-a trimis omul după trabucuri. A povestit-o chiar el, purtătorul de cuvânt Pierre Salinger.
+#kennedy #cuba #istorie #documentar
+
+## 6. SUB, după episodul Cuba (nu pe TikTok: e vorba despre o torpilă)
+YouTube: Omul care n-a lăsat torpila să plece #shorts
+Text: Octombrie 1962. Un submarin sovietic, aproape 50 de grade înăuntru și niciun semn de la Moscova. Potrivit mai multor mărturii, un singur ofițer s-a opus.
+#istorie #razboiulrece #cuba #documentar
