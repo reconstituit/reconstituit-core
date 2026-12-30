@@ -59,7 +59,11 @@ TOT=t+(.6); N=int(TOT*SR); NF=int(TOT*FPS)
 for i,s in enumerate(SEG): s["end"]=SEG[i+1]["t"]-.04 if i+1<len(SEG) else TOT
 SH=[]
 for s in SEG:
-    s0=s["t"]-.04 if s is not SEG[0] else 0.; D=s["end"]-s0; w=np.cumsum([0]+[p[4] for p in s["shots"]]); w=w/w[-1]*D
+    s0=s["t"]-.04 if s is not SEG[0] else 0.
+    if s["shots"][0][0]==">":   # planul dinainte continuă; al doilea plan pornește de la cuvântul lui
+        if len(s["shots"])==1: SH[-1]["b"]=s["end"]; continue
+        p=s["shots"][1]; s0=s["t"]+s["T"][next(i for i,c in enumerate(s["tok"]) if nrm(c)==nrm(p[5]))]-.05; SH[-1]["b"]=s0; s=dict(s,shots=s["shots"][1:]); s["shots"][0]=p[:5]+(None,)+p[6:]
+    D=s["end"]-s0; w=np.cumsum([0]+[p[4] for p in s["shots"]]); w=w/w[-1]*D
     for q,p in enumerate(s["shots"]):
         if len(p)>5 and p[5]: w[q]=s["t"]+s["T"][next(i for i,c in enumerate(s["tok"]) if nrm(c)==nrm(p[5].split("#")[0]) and s["tok"][:i+1].count(c)==int((p[5]+"#1").split("#")[1]))]-.05-s0
     for p,u,v in zip(s["shots"],w,w[1:]): SH.append(dict(a=s0+u,b=s0+v,id=p[0],x=p[1],z0=p[2],z1=p[3],y=None,ss=p[6] if len(p)>6 else .15,seg=s))
@@ -70,6 +74,7 @@ for x in SH:   # niciun cadru înghețat: clipul începe mai devreme sau merge p
     L,D=_len(x["id"]),x["b"]-x["a"]; x["ss"]=max(0.,min(x["ss"],L-D)); x["rt"]=min(1.,(L-x["ss"])/D)
 def cue(s,word): i=next(i for i,w in enumerate(s["tok"]) if nrm(w)==nrm(word)); return s["t"]+s["T"][i]
 HIT=[0.]+[cue(s,s["o"]["big"][2]) for s in SEG if s["o"].get("big")]+[s["t"]+s["d"]-1.9 for s in SEG if s["o"].get("end")]
+R_=[x["id"] for x in SH]; assert len(R_)==len(set(R_)),("CLIP REPETAT",[k for k in R_ if R_.count(k)>1]); assert max(x["b"]-x["a"] for x in SH)<5.3,"plan peste 5 s"
 print(W_,"durata",round(TOT,2),"planuri",len(SH),"cel mai lung",round(max(x["b"]-x["a"] for x in SH),2)); [print(f"{x['a']:6.2f}-{x['b']:6.2f} {x['id']} de la {x['ss']:.2f} viteza {x['rt']:.2f}") for x in SH]
 # ---------------- sunet
 def bp(x,a,b): return sosfilt(butter(2,[a,b],"bandpass",fs=SR,output="sos"),x)
