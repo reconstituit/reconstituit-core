@@ -4,7 +4,10 @@ from scipy.signal import butter,sosfilt,sosfiltfilt,fftconvolve
 from scipy.io import wavfile
 HERE=os.path.dirname(os.path.abspath(__file__)); CORE,VD,SD,OUT=sys.argv[1:5]; sys.path[:0]=[os.environ.get("EP","video"),HERE,CORE+"/sound"]
 import tl,plan,heist_tracks as HT,voice_chain as VC
-SR=44100; L,SH,TOT=tl.build(); N=int(TOT/tl.FPS*SR); START={x["id"]:x["t0"]/tl.FPS for x in SH}; END={x["id"]:x["t1"]/tl.FPS for x in SH}
+SR=44100; L,SH,TOT=tl.build(); N=int(TOT/tl.FPS*SR); START={}; END={}
+for a_,x in enumerate(SH):   # prima apariție a planului; dacă planul continuă în următorul, efectul ține până la capăt
+    if x["id"] not in START: START[x["id"]]=x["t0"]/tl.FPS; END[x["id"]]=x["t1"]/tl.FPS; z=x["id"]
+    elif a_ and SH[a_-1]["id"]==x["id"]==z: END[z]=x["t1"]/tl.FPS
 def load(p): return np.frombuffer(subprocess.check_output(["ffmpeg","-v","error","-i",p,"-ac","1","-ar",str(SR),"-f","f32le","-"]),np.float32).astype(np.float64)
 def loud(x):
     e=np.sqrt(np.convolve(x*x,np.ones(2205)/2205,"same")); q=e[e>e.max()*.12]; return 20*np.log10(np.sqrt(np.mean(q**2))+1e-9)
