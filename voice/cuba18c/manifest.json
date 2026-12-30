@@ -1,0 +1,26 @@
+{
+ "c01_01": {
+  "hash": "d6e73c9e57b360d4",
+  "text": "Pe țărmul de est al Kubei e o uzină care n-a pornit niciodată.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c12_01": {
+  "hash": "1907ef7b692816ed",
+  "text": "Pe înțelegerea din nouăzeci și cinci, din partea Kubei, e un nume. Ricardo Cabrisas.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c16_02": {
+  "hash": "ec16fef7bcebefe9",
+  "text": "Protectorul Kubei dispare într-o noapte. Și, odată cu el, petrolul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "c16_11": {
+  "hash": "2851f64668802353",
+  "text": "Conducătorilor Kubei li s-ar fi oferit o ieșire: exil în Turcia. Dacă refuză, riscă soarta lui Maduro.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
