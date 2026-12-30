@@ -70,14 +70,14 @@ SUB=dict(name="umbra",speed=1.05,music="vault_run",head=("O SINGURĂ MÂNĂ RIDI
 ("anc",0,99,ANC,[("v6_zori",.5,1.0,1.08,1.0),("v6_mare",.5,1.0,1.08,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("furnace","m_sub_v",0,-30),("breach","m_sub_semnal_v",.4,-20),("phone_line","s6_radio",0,-30),("coupling","s6_torpila",.2,-26),("tick","s6_sala",.1,-30)])
 AVION=dict(name="avion",speed=1.06,music="vault_run",head=("20 DE OAMENI","5 SCAUNE"),end=F,seg=[
-("e5a02",0,99,"În avionul ăsta sunt 5 scaune. Urcă 20 de oameni.",[("m_an2_constr_v",.5,1.0,1.05,1.0)],{"tag":"LÂNGĂ ARAD · 3 IULIE 1980"}),
+("e5a02",0,99,"În avionul ăsta sunt 5 scaune. Urcă 20 de oameni.",[("m_an2_asambl_v",.5,1.0,1.05,1.0)],{"tag":"LÂNGĂ ARAD · 3 IULIE 1980"}),
 ("e5a04",0,99,"Motorul pornește și se oprește.",[("m_an2_porn_v",.5,1.0,1.05,1.0)],{}),
 ("e5a05",0,99,"Încă o dată. Se oprește iar.",[(">",)],{}),
-("e5f01",0,99,"Radarul vede ce zboară sus. Așa că Aurel zboară jos. Foarte jos.",[("m_an2_decolare_v",.5,1.0,1.04,1.0,None,1.6),("m_an2_jos_v",.5,1.0,1.04,1.0,"Așa",.2)],{}),
-("e5f02",0,99,"5 metri. 10. Cât un bloc cu 3 etaje.",[("m_an2_razant_v",.5,1.0,1.03,1.0,None,1.0)],{"big":("5 METRI","DEASUPRA PĂMÂNTULUI","5")}),
+("e5f01",0,99,"Radarul vede ce zboară sus. Așa că Aurel zboară jos. Foarte jos.",[("m_an2_peste_v",.5,1.0,1.04,1.0),("m_an2_umbra_v",.5,1.0,1.04,1.0,"Așa",.2)],{}),
+("e5f02",0,99,"5 metri. 10. Cât un bloc cu 3 etaje.",[("m_an2_jos_v",.5,1.0,1.03,1.0,None,.6)],{"big":("5 METRI","DEASUPRA PĂMÂNTULUI","5")}),
 ("e5f03",0,99,"La înălțimea asta, un stâlp poate să te oprească.",[("m_an2_cabluri_v",.5,1.0,1.04,1.0,None,.4)],{}),
 ("an5",0,99,"Au reușit? Filmul întreg apare în curând pe canal. Abonează-te, ca să fii anunțat când iese.",[("m_an2_sus_v",.5,1.0,1.04,1.0),("m_an2_porumb_v",.5,1.0,1.03,1.0,"Abonează-te",.2)],{"end":1}),
-],sfx=[("wind_forest","m_an2_constr_v",0,-30),("train_ride","m_an2_jos_v",0,-32)])
+],sfx=[("wind_forest","m_an2_asambl_v",0,-30),("train_ride","m_an2_jos_v",0,-32)])
 SINA=dict(name="pe_sine",speed=1.06,music="heist",head=("CU DACIA","PE CALEA FERATĂ"),end=F,seg=[
 ("e6a01",0,99,"Noaptea de 15 iulie 1988. Un tren internațional pleacă spre Ungaria.",[("d_astept_v",.5,1.0,1.04,1.0),("d_tren_v",.5,1.0,1.04,1.0,"Un",1.2)],{}),
 ("e6a02",0,99,"După el, pe aceleași șine, vine altceva.",[("d_apare_v",.5,1.0,1.05,1.0,None,1.4)],{}),
