@@ -60,13 +60,14 @@ for i,s in enumerate(SEG): s["end"]=SEG[i+1]["t"]-.04 if i+1<len(SEG) else TOT
 SH=[]
 for s in SEG:
     s0=s["t"]-.04 if s is not SEG[0] else 0.
+    seg0=s
     if s["shots"][0][0]==">":   # planul dinainte continuă; al doilea plan pornește de la cuvântul lui
         if len(s["shots"])==1: SH[-1]["b"]=s["end"]; continue
         p=s["shots"][1]; s0=s["t"]+s["T"][next(i for i,c in enumerate(s["tok"]) if nrm(c)==nrm(p[5]))]-.05; SH[-1]["b"]=s0; s=dict(s,shots=s["shots"][1:]); s["shots"][0]=p[:5]+(None,)+p[6:]
     D=s["end"]-s0; w=np.cumsum([0]+[p[4] for p in s["shots"]]); w=w/w[-1]*D
     for q,p in enumerate(s["shots"]):
         if len(p)>5 and p[5]: w[q]=s["t"]+s["T"][next(i for i,c in enumerate(s["tok"]) if nrm(c)==nrm(p[5].split("#")[0]) and s["tok"][:i+1].count(c)==int((p[5]+"#1").split("#")[1]))]-.05-s0
-    for p,u,v in zip(s["shots"],w,w[1:]): SH.append(dict(a=s0+u,b=s0+v,id=p[0],x=p[1],z0=p[2],z1=p[3],y=None,ss=p[6] if len(p)>6 else .15,seg=s))
+    for p,u,v in zip(s["shots"],w,w[1:]): SH.append(dict(a=s0+u,b=s0+v,id=p[0],x=p[1],z0=p[2],z1=p[3],y=None,ss=p[6] if len(p)>6 else .15,seg=seg0))
 def _len(k):
     if not os.path.exists(f"{A}/sclips/{k}.mp4"): return 5.
     c=cv2.VideoCapture(f"{A}/sclips/{k}.mp4"); return (c.get(7)-1)/c.get(5)
