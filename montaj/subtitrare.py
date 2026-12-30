@@ -25,7 +25,7 @@ def numere(x):
             n+=1; end=j+1; j+=1
             if w[-1] in ".,?!:;”": break
         v=tot+cur
-        if n and v>=10 and not(n==1 and v==10 and False):
+        if n and v>=10 and not(n==1 and v==10):
             a=re.match(r"^[„]*",W[i]).group(); b=re.search(r"[.,?!:;”]*$",W[end-1]).group(); s=str(v)
             if v>=10000 or (v>=1000 and not 1400<=v<=2100): s=f"{v:,}".replace(",",".")
             out.append(a+s+b); i=end
