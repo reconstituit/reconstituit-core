@@ -1,0 +1,56 @@
+{
+ "deal_o1": {
+  "hash": "17e7c9ba65ddea4e",
+  "text": "Un deal nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "deal_o2": {
+  "hash": "17e7c9ba65ddea4e",
+  "text": "Un deal nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "deal_o3": {
+  "hash": "17e7c9ba65ddea4e",
+  "text": "Un deal nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "deal_o4": {
+  "hash": "17e7c9ba65ddea4e",
+  "text": "Un deal nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "deal_a1": {
+  "hash": "d8576ac9dabbbffc",
+  "text": "Dealul din față nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "deal_a2": {
+  "hash": "d8576ac9dabbbffc",
+  "text": "Dealul din față nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "deal_a3": {
+  "hash": "d8576ac9dabbbffc",
+  "text": "Dealul din față nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "deal_b1": {
+  "hash": "e90d0b5010c955f0",
+  "text": "Un deal înalt nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "deal_b2": {
+  "hash": "e90d0b5010c955f0",
+  "text": "Un deal înalt nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
