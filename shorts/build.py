@@ -150,10 +150,10 @@ def draw(t,s):
         for wd,l,xx_ in (("15","15 ANI",300),("12","12 ANI",780)):
             c=cue(s,wd)
             if t>=c-.03: punch(c-.03,t,xx_,520,.5); txt(wd,xx_,560,300,RED,ol=.09); txt("ANI",xx_,680,100,WH); C.restore()
-    if o.get("note"): txt(o["note"],W/2,330,52,WH,eo(q/.25),f="Barlow Condensed",ol=.16)
+    if o.get("note"): txt(o["note"],W/2,1560,46,WH,eo(q/.25),f="Barlow Condensed",ol=.16)
     if o.get("end"):
         c=s["t"]+s["d"]-1.9
-        if t>=c: punch(c,t,W/2,400,.2); z=min(118,118*930/tw(E["end"][0],118)); txt(E["end"][0],W/2,390,z,WH); z2=min(118,118*930/tw(E["end"][1],118)); txt(E["end"][1],W/2,390+z2*1.25,z2,RED); C.restore()
+        if t>=c: ey=E.get("endy",390); punch(c,t,W/2,ey+10,.2); z=min(118,118*930/tw(E["end"][0],118)); txt(E["end"][0],W/2,ey,z,WH); z2=min(118,118*930/tw(E["end"][1],118)); txt(E["end"][1],W/2,ey+z2*1.25,z2,RED); C.restore()
     for g,G in enumerate(s["G"]):
         a=s["T"][G[0]]; b=s["T"][s["G"][g+1][0]] if g+1<len(s["G"]) else s["d"]+.12
         if a-.03<=q<b-.03 or (g==0 and -.05<q<a):

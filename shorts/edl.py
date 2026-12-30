@@ -5,7 +5,7 @@ UZINA=dict(name="uzina",speed=1.08,music="vault_run",head=("UZINA FANTOMĂ","PL�
 ("c01_01",0,99,"Pe țărmul de est al Cubei e o uzină care n-a pornit niciodată.",[("m_uzina_ruina_v",.5,1.0,1.06,1.0,None,.3)],{}),
 ("c01_02",0,99,"Hale goale. Conducte. Coșuri. În ea sunt îngropați și bani românești.",[("s1_hala",.5,1.0,1.1,1.0),("s1_hala",.5,1.45,1.6,1.0,"În",1.8)],{}),
 ("c09_04",0,99,"Iar în 1975, semnează. Noi ajutăm Cuba să facă nichel. Cuba ne plătește cu nichel.",[("s1_lazi",.5,1.0,1.08,1.0),("m_uzina_creste_v",.5,1.0,1.05,1.0,"Noi",.4),("s1_minereu",.5,1.0,1.1,1.0,"Cuba#2")],{"tag":"1975 · CEAUȘESCU LA HAVANA"}),
-("c11_01",0,99,"Decembrie 1989. Ceaușescu cade.",[("s1_steag",.5,1.0,1.1,1.0)],{}),
+("c11_01",0,99,"Decembrie 1989. Ceaușescu cade.",[("s1_steag",.5,1.0,1.1,1.0,None,2.0)],{}),
 ("c11_02",0,99,"Doi ani mai târziu dispare și Uniunea Sovietică. Iar la Las Camariocas se oprește tot.",[("m_uzina_creste_v",.35,1.3,1.4,1.0,None,3.6),("m_uzina_ruina_v",.5,1.2,1.3,1.0,"Iar",1.6)],{}),
 ("c11_08",0,99,"Și exact atunci, România face ceva greu de crezut.",[("s1_stampila",.5,1.0,1.08,1.0)],{}),
 ("c11_09",0,99,"În februarie 1995, semnează din nou. Mai trimite utilaje pentru uzina la care nu mai lucra nimeni.",[("s1_stampila",.5,1.4,1.55,1.0,None,1.6),("s1_lazi",.5,1.35,1.5,1.0,"Mai",1.6)],{"tag":"FEBRUARIE 1995"}),
@@ -13,7 +13,7 @@ UZINA=dict(name="uzina",speed=1.08,music="vault_run",head=("UZINA FANTOMĂ","PL�
 ("c12_04",0,99,"Numai că nu în dolari. Și nici în lei. În ruble transferabile. O monedă care nu mai există.",[("s1_monede",.5,1.3,1.5,1.0,None,1.4)],{}),
 ("c18_09",0,99,"Rubla în care le-am vândut a murit. Uzina n-a trăit niciodată.",[("m_uzina_ruina_v",.5,1.0,1.06,1.0,None,1.2)],{"end":1}),
 ],sfx=[("wind_forest","m_uzina_ruina_v",0,-29),("rain_soft","s1_hala",0,-27),("steel_door","s1_lazi",.2,-30),("sack","s1_minereu",0,-24),("raid_shouts","s1_steag",0,-34),("breach","s1_stampila",.5,-27),("money","s1_monede",.1,-26)])
-MINUTE=dict(name="sase_minute",speed=1.05,music="heist",lab="SCENARIU",head=("ȘASE MINUTE","ATÂT AI AVEA"),end=("CINE ARE CHEIA","LA TINE ÎN BLOC?"),seg=[
+MINUTE=dict(name="sase_minute",speed=1.05,music="heist",lab="SCENARIU",head=("ȘASE MINUTE","ATÂT AI AVEA"),end=("SCRIE ÎN COMENTARII","CINE O ARE LA TINE"),endy=1510,seg=[
 ("a01",0,99,"1 și 52, noaptea. Telefoanele sună în tot orașul.",[("s2_bloc",.5,1.0,1.08,1.0),("s2_telefon",.5,1.0,1.1,1.0,"Telefoanele")],{"real":1}),
 ("a02",0,99,"Un om se uită la telefon. Crede că vine vântul.",[("s2_om",.5,1.0,1.08,1.0)],{"real":1}),
 ("a03",0,99,"Se culcă la loc.",[("s2_om",.5,1.4,1.5,1.0,None,1.8)],{"real":1}),
@@ -37,12 +37,12 @@ ARO=dict(name="aro",speed=1.08,music="vault_run",head=("400 DE ARO","PE DRUMURIL
 ],sfx=[("car_gravel","m_aro_drum_v",0,-20),("crow","m_aro_chei_v",.6,-34),("tick","s3_lingura",.2,-28),("breach","s3_volga",.4,-27),("court_room","s3_proces",0,-31),("train_ride","s3_avion",0,-30)])
 TRABUC=dict(name="trabucuri",speed=1.06,music="memory_piano",head=("PEDEAPSA A SEMNAT-O","DUPĂ CE ȘI-A LUAT TRABUCURILE"),end=F,seg=[
 ("c06_01",0,99,"Kennedy alege altă armă. Taie orice comerț cu insula.",[("s4_birou",.5,1.0,1.08,1.0),("s4_lacat",.5,1.0,1.1,1.0,"Taie")],{"tag":"1962 · WASHINGTON"}),
-("c06_02",0,99,"Purtătorul lui de cuvânt a povestit mai târziu ce s-a întâmplat cu o seară înainte.",[("s4_birou",.5,1.35,1.5,1.0,None,1.6)],{}),
+("c06_02",0,99,"Purtătorul lui de cuvânt a povestit mai târziu ce s-a întâmplat cu o seară înainte.",[("s4_birou",.5,1.35,1.5,1.0,None,.8)],{}),
 ("c06_03",0,99,"Președintele îl trimite după trabucuri cubaneze. Cât mai multe.",[("s4_om",.5,1.0,1.1,1.0)],{}),
 ("c06_04",0,99,"Dimineața are peste 1000. Abia atunci semnează.",[("s4_cutie",.5,1.0,1.1,1.0),("s4_penita",.5,1.0,1.12,1.0,"Abia")],{"big":("PESTE 1.000","DE TRABUCURI","1000")}),
 ("c06_05",0,99,"Embargoul acela ține și astăzi.",[("s4_lacat",.5,1.3,1.5,1.0,None,1.6)],{"end":1,"note":"După mărturia lui Pierre Salinger, purtătorul de cuvânt"}),
 ],sfx=[("van_pass","s4_om",0,-29),("rain_soft","s4_om",0,-33),("cabinet","s4_cutie",.1,-25),("paper","s4_penita",.1,-26),("wire_snap","s4_lacat",.1,-30)])
-CREDE=dict(name="omul_care_nu_crede",speed=1.06,music="heist",lab="SCENARIU",head=("40 DE SECUNDE","CARE AU GOLIT UN BLOC"),end=("TU AI FI","DAT MAI DEPARTE?"),seg=[
+CREDE=dict(name="omul_care_nu_crede",speed=1.06,music="heist",lab="SCENARIU",head=("40 DE SECUNDE","CARE AU GOLIT UN BLOC"),end=("TU AI FI","DAT MAI DEPARTE?"),endy=1510,seg=[
 ("i02",0,99,"Pe telefoane apare un filmuleț. 40 de secunde. Coloane de mașini, pe un pod.",[("s5_cade",.5,1.0,1.06,1.0),("s5_telefon",.5,1.0,1.1,1.0,"40")],{}),
 ("i03",0,99,"Au trecut podul!",[("s5_telefon",.5,1.35,1.5,1.0,None,1.8)],{"dlg":1}),
 ("i04",0,99,"Îl trimite unul care se temea de război. Și unul care râdea de el.",[("s5_telefon",.4,1.2,1.3,1.0,None,.4)],{}),
@@ -50,7 +50,7 @@ CREDE=dict(name="omul_care_nu_crede",speed=1.06,music="heist",lab="SCENARIU",hea
 ("i06",0,99,"Irina strigă. N-o aude nimeni.",[("s5_irina",.5,1.0,1.08,1.0)],{}),
 ("i07",0,99,"Stați! Cine a filmat asta?",[("s5_irina",.5,1.35,1.5,1.0,None,1.4)],{"dlg":1}),
 ("i08",0,99,"Dumitru nu crede nimic pe cuvânt. Așa că nu crede nici asta.",[("s5_lupa",.5,1.0,1.1,1.0)],{}),
-("i09",0,99,"Ce scrie pe indicatorul ăla?",[("s5_lupa",.5,1.35,1.5,1.0,None,1.8)],{"dlg":1}),
+("i09",0,99,"Ce scrie pe indicatorul ăla?",[("s5_lupa",.5,1.35,1.5,1.0,None,.6)],{"dlg":1}),
 ("i10",0,99,"Nu scria în română. Filmulețul era vechi. Din altă țară.",[("s5_telefon",.5,1.5,1.7,1.0,None,2.0)],{}),
 ("i13",0,99,"I-a oprit omul care nu crede orice.",[("s5_liniste",.5,1.0,1.08,1.0)],{"end":1}),
 ],sfx=[("phone_line","s5_telefon",0,-34),("raid_shouts","s5_fuga",0,-27),("steps_leaves","s5_fuga",0,-26),("tick","s5_lupa",.1,-31)])
