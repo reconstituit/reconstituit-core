@@ -49,7 +49,7 @@ class Shot:
         if o.get("flash"):
             q=(g*1.0+.3)%1.7; v=max(0,1-q/.13) if q<.13 else 0
             if v: f=cv2.convertScaleAbs(f,alpha=1+1.1*v,beta=26*v)
-        return overlay(f,lambda c: gfx.over(c,s.x,t,d,s.T))
+        return overlay(f,lambda c: (getattr(grafice,o["g"])(c,t,d,s.T) if o.get("g") else None,gfx.over(c,s.x,t,d,s.T)))
 CUT={k:min((x["t0"] for x in SH if x["line"]==k)) for k in tl.CAPETE}  # negrul cade exact pe tăietură
 def fade(n):
     """intrări și ieșiri din negru la capetele părților"""
