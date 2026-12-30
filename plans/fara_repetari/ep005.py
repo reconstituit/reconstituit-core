@@ -1,6 +1,5 @@
 """Ep. 005: scenele care înlocuiesc repetările; m_an2_* = unghiuri 3D noi (blender/zbor3d.py)"""
 S=[
-("a04",0,"r5_elice","AN2 seen from close in front at dawn, the four-blade propeller stopped at an angle, a puff of blue-grey exhaust smoke drifting off the engine","The propeller jerks a quarter turn and stops, smoke drifts away."),
 ("a05",0,"r5_mansa","inside an old aircraft cockpit at dawn, a pilot's hand in a light rolled sleeve pressing a starter button, worn grey panel with blank round gauges, sweat on the wrist","The finger presses hard, a needle twitches and falls back."),
 ("a06",0,"r5_chei","car keys left on the brown driver's seat of an old Romanian saloon car, seen through the open window, dawn field behind","Grass moves outside, light slides over the keys."),
 ("a06",1,"r5_roua","a trampled path through tall dewy grass leading in one direction toward a blurred biplane, dawn mist","Mist drifts, wet grass blades slowly rise."),
@@ -45,7 +44,7 @@ S=[
 ("h08",0,"r5_fasie_iarba","view from a low aircraft onto a narrow strip of wet green grass between two tall cornfields, straight ahead","The strip comes closer and wider."),
 ("h08",1,"r5_iarba_uda","extreme macro of rain drops on long grass blades, corn stalks blurred behind","Drops slide down, the grass suddenly bends in a gust."),
 ("h09",0,"m_an2_ating"),("h09",1,"m_an2_porumb2"),
-("h10",0,"r5_in_porumb","AN2 standing still, tilted nose-down among broken corn stalks after a rough landing, propeller stopped, a little steam, no fire, nobody","Steam rises, a corn leaf slowly falls."),
+("h10",0,"r5_liniste","a small bird sitting on the tip of a still white-grey biplane wing resting among broken corn stalks, soft mist after rain, absolute calm, nobody","The bird turns its head, one corn leaf slowly falls, nothing else moves."),
 ("h12",0,"r5_barbat","seen from inside a dark aircraft cabin, a man's silhouette leaning out of the open door toward daylight and corn","He leans out further, light moves on his shoulder."),
 ("h13",0,"r5_palarie","an old Austrian farmer from behind in blue work apron, slowly taking off his hat in front of tall corn","He takes the hat off and nods."),
 ("h16",1,"r5_reporter","a man seen from behind sitting on a wooden chair, a radio reporter's hand holding a microphone toward him, sunny inn garden","The microphone moves closer, his head lifts a little."),
