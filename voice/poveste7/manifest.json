@@ -1,0 +1,20 @@
+{
+ "pc01": {
+  "hash": "f4d9744448b4bda0",
+  "text": "În două mii douăzeci și șase, arhiva a publicat nota unui milițian. Despre ziua în care Ceaușescu a făcut autostopul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "pc02": {
+  "hash": "0c5059bec7807230",
+  "text": "A treia mașină e a Miliției.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "pc03": {
+  "hash": "4e605f16c58a6d34",
+  "text": "Ce s-a întâmplat în mașina aia? Filmul întreg urmează să apară pe canalul de YouTube. Abonează-te, ca să fii anunțat când iese!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
