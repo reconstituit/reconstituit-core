@@ -60,3 +60,11 @@ Text: Octombrie 1962. Conducătorul României e în avion și nu știe nimic de 
 YouTube: Ziua în care Ceaușescu a făcut autostopul #shorts
 Text: 22 decembrie 1989. Cu o oră în urmă conducea România. Acum stă la marginea unei șosele și face semn mașinilor. În 2026, arhiva a publicat nota milițianului care a fost cu el în a treia mașină. Filmul întreg apare în curând pe YouTube: Reconstituit.
 #ceausescu #romania #documentar #cazreal #povestireale
+
+## 13. DEJTT, doar TikTok (31 dec 2026): fără arme, armată sau război
+`renders:scurte_final/ep003_dej_tiktok.mp4`, copertă `coperte/DEJTT.jpg`. Trimite la „Totul despre Cuba”.
+
+În 1962, Gheorghe Gheorghiu-Dej stătea la masă cu Hrușciov. Cel mai mare aliat îi ascunsese ceva uriaș. A urmat un mesaj secret la New York, afaceri cu Castro și o datorie pe care Cuba nu a plătit-o până în decembrie 2026.
+Filmul întreg e pe YouTube: caută „Reconstituit Totul despre Cuba”.
+
+#romania #istorie #gheorghiudej #cuba #documentar
