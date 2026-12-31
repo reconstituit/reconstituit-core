@@ -138,6 +138,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-31 | **Short „Autostop” gata, neurcat:** `renders:scurte_final/ep007_autostop.mp4`. Regulă: când replica vorbește despre oameni, se văd oameni (din spate, fără chip), nu decorul gol; titlul nu acoperă mâna sau capul |
 | 2026-12-31 | **Ep. 007 final: `ep007-4k-3`** (verificat plan cu plan, neurcat). Ep. 006 în randare finală, `ep006-4k-3`. Cota Hugging Face epuizată la 09:13; fără cumpărături |
 | 2026-12-31 | **Lecții de verificare:** foaia de contact se citește cu replica sub fiecare plan (așa s-au găsit: mașina greșită la replica greșită, un chip la omul fără chip, un butoi la „jenți”, mașini vechi la „2026”, zăpadă rătăcită, lampă în aer). Z-Image: dacă ceri „doar umbre” desenează și oamenii cu fețe; se cere „strictly from behind”. „hands” în stilul comun aduce mâini rătăcite |
+| 2026-12-31 | **Ep. 006 final: `ep006-4k-3`** (8:05, −14 LUFS, verificat, neurcat). „Datoria Cubei” dat proprietarului pentru TikTok (10:57), copertă cu mulți dolari, cerută la 11:06: `shorts/coperte/datoria_dolari.jpg` (ChatGPT merge din nou) |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
