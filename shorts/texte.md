@@ -68,3 +68,36 @@ Text: 22 decembrie 1989. Cu o oră în urmă conducea România. Acum stă la mar
 Filmul întreg e pe YouTube: caută canalul Reconstituit.
 
 #romania #istorie #gheorghiudej #cuba #documentar
+
+# Șase Short-uri fără arme (31 dec 2026, cerute la 22:52): merg pe YouTube, Instagram și TikTok
+Fișiere: `renders:scurte_final/`. Pe YouTube: video asociat = filmul (ep. 005 pentru avion, ep. 007 pentru Ceaușescu), când e public.
+
+## 14. AN2A, `ep005_20_de_oameni.mp4`
+YouTube: 20 de oameni au fugit din România într-un avion de stropit #shorts
+Text: 3 iulie 1980, lângă Arad. Un pilot de avion utilitar urcă 20 de oameni într-un avion făcut pentru 14 și zboară la câțiva metri de pământ, ca să nu-l vadă radarul. Filmul întreg e pe canalul de YouTube Reconstituit.
+#romania #istorie #comunism #aviatie #documentar
+
+## 15. AN2B, `ep005_vecinii.mp4`
+YouTube: Au fugit din România. Apoi au sunat exact pe cine nu trebuia #shorts
+Text: După ce au ajuns în Austria, au dat telefon acasă, unor vecini, prieteni buni. Erau chiar cei care sunaseră la Miliție. Filmul întreg e pe canalul de YouTube Reconstituit.
+#romania #istorie #comunism #securitate #documentar
+
+## 16. AN2C, `ep005_securitatea.mp4`
+YouTube: A fugit cu un avion de stropit. Securitatea l-a urmărit până în Australia #shorts
+Text: Acțiunea „Piratul”: așa a numit Securitatea povestea unui pilot care a scos 20 de oameni din România. Filmul întreg e pe canalul de YouTube Reconstituit.
+#romania #istorie #comunism #securitate #documentar
+
+## 17. CEAUA, `ep007_urca_ceausescu.mp4`
+YouTube: Ce faci dacă urcă Ceaușescu în mașina ta? #shorts
+Text: 22 decembrie 1989. Un pilot și doi șoferi îl au pe Ceaușescu lângă ei. Fiecare găsește o scuză ca să scape de el. Filmul întreg, pe canalul de YouTube Reconstituit.
+#romania #istorie #ceausescu #1989 #documentar
+
+## 18. CEAUB, `ep007_acoperis_autostop.mp4`
+YouTube: Ceaușescu, de pe acoperiș la autostop, în câteva ore #shorts
+Text: 9 oameni într-un elicopter cu 7 locuri, un pachet alb și un câmp de lângă Sălcuța. De acolo, conducătorul României a mers pe jos. Filmul întreg, pe canalul de YouTube Reconstituit.
+#romania #istorie #ceausescu #1989 #documentar
+
+## 19. CEAUC, `ep007_vulpoiul.mp4`
+YouTube: Ceaușescu, ascuns în stuf, lângă un vulpoi #shorts
+Text: O Dacie acoperită cu stuf, fețe de pernă la geamuri și un vulpoi la trei metri. Așa și-a petrecut Ceaușescu după-amiaza de 22 decembrie 1989, după nota unui milițian. Filmul întreg, pe canalul de YouTube Reconstituit.
+#romania #istorie #ceausescu #1989 #documentar
