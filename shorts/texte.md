@@ -101,3 +101,10 @@ Text: 9 oameni într-un elicopter cu 7 locuri, un pachet alb și un câmp de lâ
 YouTube: Ceaușescu, ascuns în stuf, lângă un vulpoi #shorts
 Text: O Dacie acoperită cu stuf, fețe de pernă la geamuri și un vulpoi la trei metri. Așa și-a petrecut Ceaușescu după-amiaza de 22 decembrie 1989, după nota unui milițian. Filmul întreg, pe canalul de YouTube Reconstituit.
 #romania #istorie #ceausescu #1989 #documentar
+
+## 20. Poza „Dacia pe calea ferată” (Instagram 4x5, TikTok 9x16), cerută 31 dec, 23:43
+`coperte/poza_dacia_4x5.jpg`, `poza_dacia_9x16.jpg` (`poza.py`)
+1988. Un român își pune Dacia pe calea ferată și pornește noaptea spre graniță. Povestea a rămas într-un raport al Securității. Filmul e pe canalul de YouTube Reconstituit.
+#romania #istorie #dacia #comunism #documentar
+
+Coperta avionului, cerută 23:51: `coperte/avion_a_fugit.jpg`.
