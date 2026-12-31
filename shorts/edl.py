@@ -128,14 +128,14 @@ DACIA=dict(name="dacia_povestea",speed=1.06,music="heist",head=("FUGA CU DACIA",
 ("ps02",0,99,"Cum a trecut de grăniceri? Filmul întreg urmează să apară pe canalul de YouTube. Abonează-te, ca să fii anunțat când iese!",[("d_sofer",.45,1.0,1.04,1.0,None,.4),("d_final_v",.5,1.0,1.04,1.0,"Abonează-te",.6)],{"end":1}),
 ],sfx=[("pe_sina","d_granita_v",0,-24),("pe_sina","d_roata_v",0,-24),("polizor","r6_soapte",0,-27),("tick","r6_ceas_gara",.1,-30),("train_ride","d_tren_v",0,-19),("night_crickets","d_apare_v",0,-30),("pe_sina","d_langa_v",0,-24),("pe_sina","d_lateral",0,-23),("hammer_crate","r6_bariera",.6,-28),("paper","nume",.2,-30)])
 # Ceaușescu la autostop, povestea (cerut de proprietar, 31 dec 2026, 12:08): începe cu nota publicată în 2026
-CEAUSESCU=dict(name="ceausescu_povestea",speed=1.06,music="vault_run",head=("CEAUȘESCU","LA AUTOSTOP"),end=("CURÂND PE YOUTUBE","ABONEAZĂ-TE"),seg=[
+CEAUSESCU=dict(name="ceausescu_povestea",endy=840,speed=1.06,music="vault_run",head=("CEAUȘESCU","LA AUTOSTOP"),end=("CURÂND PE YOUTUBE","ABONEAZĂ-TE"),seg=[
 ("pc01",0,99,"În 2026, arhiva a publicat nota unui milițian. Despre ziua în care Ceaușescu a făcut autostopul.",[("r7_cutie_arh",.64,1.0,1.04,1.0,None,.3),("h02_foaie",.5,1.0,1.0,1.0,"nota"),("au_mana",.5,1.0,1.04,1.0,"Despre")],{}),
 ("e7a02",0,99,"La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",[("au_drum",.5,1.0,1.05,1.0)],{"tag":"22 DECEMBRIE 1989"}),
 ("e7a04",0,99,"Cu o oră în urmă, oamenii ăștia conduceau România.",[("au_birou",.5,1.0,1.06,1.0)],{"tag":"BUCUREȘTI"}),
 ("e7d06",0,99,"Elicopterul pleacă fără ei.",[("p_pleaca_v",.5,1.0,1.03,1.0,None,1.0)],{}),
 ("e7e04",0,99,"Apoi oprește o Dacie roșie.",[("p_rosie_v",.5,1.0,1.03,1.0,None,1.7)],{}),
 ("e7e10",0,99,"La Văcărești, trage pe dreapta. Spune că mașina s-a stricat, că nu mai are benzină.",[("p_dreapta_v",.5,1.0,1.03,1.0,None,.4),("e10_ac",.5,1.0,1.0,1.0,"Spune")],{}),
-("e7f02",0,99,"A doua mașină. Al doilea șofer care nu l-a chemat.",[("p_neagra2_v",.5,1.0,1.03,1.0,None,.8)],{}),
+("e7f02",0,99,"A doua mașină. Al doilea șofer care nu l-a chemat.",[("f02_cheie",.5,1.0,1.0,1.0),("p_neagra2_v",.5,1.0,1.03,1.0,"Al",1.6)],{}),
 ("e7f04",0,99,"Muncitorii îl huiduie. Apoi iau pietre.",[("f04_pietre",.5,1.0,1.0,1.0)],{}),
 ("pc02",0,99,"A treia mașină e a Miliției.",[("p_alba_v",.5,1.0,1.03,1.0,None,.6)],{}),
 ("e7h01",0,11,"Se opresc pe un câmp. Acoperă mașina cu paie și cu stuf.",[("p_stuf_v",.5,1.0,1.03,1.0,None,.6)],{"tag":"DUPĂ NOTA MILIȚIANULUI"}),

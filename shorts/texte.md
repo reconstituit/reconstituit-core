@@ -55,3 +55,8 @@ Text: 15 iulie 1988. După trenul spre Ungaria, pe aceleași șine, vine o Dacie
 YouTube: România putea intra în război nuclear. Și nu știa #shorts
 Text: Octombrie 1962. Conducătorul României e în avion și nu știe nimic de rachetele din Cuba. Un an mai târziu, România le transmite americanilor, în secret, că nu intră într-un asemenea război. Filmul întreg, „Totul despre Cuba”, e pe canal.
 #cuba #romania #documentar #cazreal #povestireale
+
+## 12. CEAUSESCU (povestea), înaintea ep. 007 (proprietarul, 31 dec 2026, 12:08); înlocuiește 9. AUTOSTOP
+YouTube: Ziua în care Ceaușescu a făcut autostopul #shorts
+Text: 22 decembrie 1989. Cu o oră în urmă conducea România. Acum stă la marginea unei șosele și face semn mașinilor. În 2026, arhiva a publicat nota milițianului care a fost cu el în a treia mașină. Filmul întreg apare în curând pe YouTube: Reconstituit.
+#ceausescu #romania #documentar #cazreal #povestireale
