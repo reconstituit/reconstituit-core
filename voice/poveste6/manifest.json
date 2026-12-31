@@ -1,0 +1,14 @@
+{
+ "ps01": {
+  "hash": "21372a24382e6b91",
+  "text": "Un muncitor din Oradea a lucrat la ea patruzeci și opt de zile.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ps02": {
+  "hash": "5860ca4f0bf83edf",
+  "text": "Cum a trecut de grăniceri? Filmul întreg urmează să apară pe canalul de YouTube. Abonează-te, ca să fii anunțat când iese!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
