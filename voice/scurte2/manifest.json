@@ -1,0 +1,80 @@
+{
+ "av01": {
+  "hash": "62ff20196eb5169b",
+  "text": "Un pilot de stropit a scos douăzeci de oameni din România comunistă. Cu un avion făcut pentru paisprezece.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "av02": {
+  "hash": "ed5481a4b09144c6",
+  "text": "Au ajuns liberi și au sunat acasă, să dea vestea. Au sunat exact pe cine nu trebuia.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "av03": {
+  "hash": "2533bd0925f3eb4e",
+  "text": "A fugit din România cu un avion de stropit. Securitatea l-a urmărit până în Australia.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "aq1": {
+  "hash": "33a59f9251dfcfe1",
+  "text": "Cine îi pârâse la Miliție?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "aq2": {
+  "hash": "67d751d2fb82f552",
+  "text": "Cum au zburat pe sub radar?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "aq3": {
+  "hash": "dbba5781813b279c",
+  "text": "Cum a reușit să fugă?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cv01": {
+  "hash": "01488245b8fd33b6",
+  "text": "Ce faci dacă oprești mașina și urcă Ceaușescu?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cv02": {
+  "hash": "2464bd7165884b57",
+  "text": "În ziua în care a fugit, Ceaușescu era să cadă cu elicopterul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cv03": {
+  "hash": "e17b6233ba172a73",
+  "text": "Ceaușescu s-a ascuns într-o Dacie acoperită cu stuf. Și lângă ea a venit un vulpoi.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cq1": {
+  "hash": "e3bcbe4f000760db",
+  "text": "Tu ce ai fi făcut?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cq2": {
+  "hash": "52aae84f00215908",
+  "text": "Cine l-a luat de pe șosea?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cq3": {
+  "hash": "271b8f9cca99b026",
+  "text": "Cum a ajuns acolo?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cta": {
+  "hash": "52699984e3b19525",
+  "text": "Filmul întreg, pe canalul de YouTube Reconstituit. Abonează-te, ca să nu-l pierzi!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
