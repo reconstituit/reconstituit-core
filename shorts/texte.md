@@ -37,6 +37,11 @@ Text: Iulie 1988. În urma unui tren internațional, pe aceleași șine, vine o 
 #dacia #romania #istorie #comunism #documentar
 
 ## 8. DATORIE, înaintea filmului despre Cuba (cerut de proprietar, 31 dec 2026)
-YouTube: Cuba ne datorează 1,7 miliarde. Și nu vrea să plătească #shorts
+YouTube: Cuba ne datorează 1,7 miliarde. Și cere să le ștergem #shorts
 Text: Cuba îi datorează României 1.741.000.000. Nu în dolari și nici în lei: în ruble transferabile, o monedă care nu mai există.
 #romania #cuba #datorie #istorie #documentar
+
+## 9. AUTOSTOP, înaintea ep. 007
+YouTube: Ziua în care Ceaușescu a făcut autostopul #shorts
+Text: 22 decembrie 1989. Cu o oră în urmă conducea România. Acum stă pe marginea unei șosele, lângă Titu, și încearcă să oprească o mașină.
+#romania #istorie #decembrie1989 #comunism #documentar

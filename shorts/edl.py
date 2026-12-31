@@ -89,14 +89,14 @@ SINA=dict(name="pe_sine",speed=1.06,music="heist",head=("CU DACIA","PE CALEA FER
 ("an6",0,99,"Cum a trecut? Filmul întreg apare în curând pe canal. Abonează-te, ca să fii anunțat când iese.",[("d_roata_v",.5,1.0,1.04,1.0),("d_final_v",.5,1.0,1.04,1.0,"Abonează-te",.6)],{"end":1}),
 ],sfx=[("train_ride","d_tren_v",0,-20),("night_crickets","d_astept_v",0,-30),("night_crickets","d_apare_v",0,-30),("steel_door","d_langa_v",0,-34)])
 AUTOSTOP=dict(name="autostop",speed=1.06,music="vault_run",head=("CEAUȘESCU","LA AUTOSTOP"),end=F,seg=[
-("e7a01",0,99,"Un câmp de orz lângă Titu. 22 decembrie 1989.",[("p_camp_v",.5,1.0,1.04,1.0),("p_ateriz_v",.5,1.0,1.03,1.0,"22",1.6)],{}),
-("e7a02",0,99,"La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",[("p_singur_v",.5,1.0,1.05,1.0)],{}),
+("e7a01",0,99,"Un câmp de orz lângă Titu. 22 decembrie 1989.",[("au_mana",.5,1.0,1.04,1.0,None,.0),("p_ateriz_v",.5,1.0,1.03,1.0,"22",1.6)],{}),
+("e7a02",0,99,"La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",[("au_drum",.5,1.0,1.05,1.0)],{}),
 ("e7a03",0,99,"O mașină trece. Încă una trece.",[("p_trece_v",.5,1.0,1.03,1.0,None,1.0)],{}),
-("e7a04",0,99,"Cu o oră în urmă, oamenii ăștia conduceau România.",[("p_cade_v",.5,1.0,1.03,1.0,None,.6)],{"tag":"BUCUREȘTI · 12:09"}),
+("e7a04",0,99,"Cu o oră în urmă, oamenii ăștia conduceau România.",[("au_birou",.5,1.0,1.06,1.0)],{"tag":"BUCUREȘTI"}),
 ("e7a05",0,99,"În ziua aceea, Nicolae Ceaușescu a făcut autostopul. L-au luat, pe rând, 4 mașini.",[("p_rosie_v",.5,1.0,1.03,1.0,None,.8),("p_patru_v",.5,1.0,1.04,1.0,"L-au",.6)],{}),
 ("e7a06",0,99,"Și fiecare șofer a căutat același lucru: un loc unde să-l lase.",[("p_dreapta_v",.5,1.0,1.03,1.0,None,.4)],{}),
 ("an7",0,99,"Ziua aceea, ceas cu ceas, apare în curând pe canal. Abonează-te, ca să fii anunțat când iese filmul.",[("p_drum_s_v",.5,1.0,1.03,1.0),("p_faruri_v",.5,1.0,1.03,1.0,"Abonează-te",.6)],{"end":1}),
-],sfx=[("wind_forest","p_camp_v",0,-29),("van_pass","p_trece_v",.2,-24),("car_gravel","p_dreapta_v",.6,-26),("night_crickets","p_faruri_v",0,-31)])
+],sfx=[("wind_forest","au_drum",0,-29),("van_pass","p_trece_v",.2,-24),("car_gravel","p_dreapta_v",.6,-26),("night_crickets","p_faruri_v",0,-31)])
 # Datoria Cubei (cerut de proprietar, 31 dec 2026, 01:34). Cifra: 1.741.566.698 ruble transferabile (Ministerul Finanțelor, Profit.ro, Curtea de Conturi); valoarea în bani de azi nu se știe, deci nu se spune
 DATORIE=dict(name="datorie",speed=1.07,music="memory_piano",head=("1.741.000.000","NE DATOREAZĂ CUBA"),end=F,seg=[
 ("dat01",0,99,"Cuba îi datorează României 1 miliard 741 de milioane. Și a cerut să ștergem tot.",[("dt_teanc",.5,1.0,1.05,1.0),("dt_guma",.5,1.0,1.06,1.0,"Și",.3)],{}),
