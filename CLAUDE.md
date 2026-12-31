@@ -148,6 +148,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-31 | **Short „Ceaușescu la autostop” gata (51 s), trimis proprietarului (16:15), nepublicat:** `renders:scurte_final/ep007_povestea.mp4`, copertă `shorts/coperte/CEAUSESCU.jpg`, texte 12. Solul măsurat: la granița dintre joburi imaginea nu mai sare |
 | 2026-12-31 | **Ep. 006 urcat, unlisted (proprietarul, 18:05):** `wV1s7MRznMQ` (https://youtu.be/wV1s7MRznMQ), 4K `ep006-4k-4`, „Au fugit din România comunistă”, miniatura „CU DACIA PE CALEA FERATĂ” (ideea lui, 16:22), ecran de final spre ep. 002. Când devine public: „video asociat” la Short-urile `bW1pSKsGjg4` și `hPGSFgoAZBY`. Concurență: Inspector Gristwick a urcat același subiect pe 30 dec |
 | 2026-12-31 | **Short pentru TikTok, „Moscova i-a ascuns ceva uriaș” (cerut 18:47):** 59 s, Gheorghiu-Dej, fără arme, soldați sau război; se încheie cu miniatura filmului și „Caută: Reconstituit, Totul despre Cuba”. EDL `DEJTT`, texte 13. Trimis proprietarului |
+| 2026-12-31 | **Ep. 001: miniatură nouă, „L-A TĂIAT!” (proprietarul, 21:01: „fără test A/B”)**, același fochist; `reconstituit-ep001/thumbnails/gard_5_l_a_taiat.jpg` (`make_gard.py`), pusă pe `5kGdhE8_C9Q`. „TAIE-L!” cu fochistul nu s-a folosit: omul real a fost achitat |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
