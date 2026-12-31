@@ -1,0 +1,32 @@
+{
+ "td01": {
+  "hash": "3c03a87bd35a42c5",
+  "text": "În avionul ăsta e un om căruia Moscova i-a ascuns ceva. Ceva uriaș.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "td02": {
+  "hash": "a75cd73c3e5d137f",
+  "text": "Cel mai mare aliat al lui nu-i spusese nimic.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "td03": {
+  "hash": "b6944b6a5997950b",
+  "text": "Mesajul, povestit de un diplomat american: România nu știuse nimic. Și nu se lasă târâtă după Moscova.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "td04": {
+  "hash": "4253dea12b6ba028",
+  "text": "Din nichel, n-am găsit nicio urmă. A rămas datoria: un miliard șapte sute patruzeci și unu de milioane de ruble transferabile.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "td05": {
+  "hash": "cfbcaf6cd00300c3",
+  "text": "Ce i-a ascuns Moscova? Și unde sunt banii României? Filmul întreg e pe YouTube. Caută: Reconstituit, Totul despre Cuba!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
