@@ -136,6 +136,8 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2026-12-31 | **Șapte Short-uri urcate, unlisted (proprietarul, 01:29: „absolut toate care sunt gata”):** trabucuri `5HT4Yeq6qXE`, uzina `697zOITAuCI`, submarinul `8pT4rF7OfPY`, „nu crede” `o43YJcsTqLE`, avionul `TmtcZqmg67k`, pe șine `hPGSFgoAZBY`, ciocanul `0gVmAFwOr0g` |
 | 2026-12-31 | **Short „Datoria Cubei” (cerut 01:34), PROGRAMAT public pe 31 dec, 08:00 (proprietarul, 02:20):** `nzX6XQrC3wA`, 45 s. Reel „Trabucurile lui Kennedy” dat proprietarului pentru Instagram (01:33) |
 | 2026-12-31 | **Short „Autostop” gata, neurcat:** `renders:scurte_final/ep007_autostop.mp4`. Regulă: când replica vorbește despre oameni, se văd oameni (din spate, fără chip), nu decorul gol; titlul nu acoperă mâna sau capul |
+| 2026-12-31 | **Ep. 007 final: `ep007-4k-3`** (verificat plan cu plan, neurcat). Ep. 006 în randare finală, `ep006-4k-3`. Cota Hugging Face epuizată la 09:13; fără cumpărături |
+| 2026-12-31 | **Lecții de verificare:** foaia de contact se citește cu replica sub fiecare plan (așa s-au găsit: mașina greșită la replica greșită, un chip la omul fără chip, un butoi la „jenți”, mașini vechi la „2026”, zăpadă rătăcită, lampă în aer). Z-Image: dacă ceri „doar umbre” desenează și oamenii cu fețe; se cere „strictly from behind”. „hands” în stilul comun aduce mâini rătăcite |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
