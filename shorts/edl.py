@@ -159,7 +159,7 @@ DEJ=dict(name="dej",speed=1.06,music="vault_run",head=("RĂZBOI NUCLEAR","ȘI RO
 ],sfx=[("paper","n_consiliu",.3,-31),("phone_line","c08_04",0,-30),("diesel_idle","c08_05",0,-28),("rain_soft","n_diplomat",0,-28),("rain_soft","n_bucuresti62",0,-31),("cell_door","n_usa",.5,-30),("coupling","c08_12",.3,-28),("motor_vechi","m_aro_drum_v",0,-28)])
 
 # TikTok, fără arme, armată sau război în voce, text și imagine (proprietarul, 31 dec 2026, 18:47)
-DEJTT=dict(name="dejtt",speed=1.08,music="heist",head=("MOSCOVA I-A ASCUNS","CEVA URIAȘ"),end=("TOTUL DESPRE CUBA","FILMUL E PE YOUTUBE"),src={"dej":"FOTO: ARHIVELE NAȚIONALE ALE ROMÂNIEI, 1962","card":"FILMUL COMPLET, PE YOUTUBE"},seg=[
+DEJTT=dict(name="dejtt",speed=1.08,music="heist",head=("MOSCOVA I-A ASCUNS","CEVA URIAȘ"),end=("FILMUL E PE YOUTUBE","CAUTĂ: RECONSTITUIT"),src={"dej":"FOTO: ARHIVELE NAȚIONALE ALE ROMÂNIEI, 1962","card":"FILMUL COMPLET, PE YOUTUBE"},seg=[
 ("td01",0,99,"În avionul ăsta e un om căruia Moscova i-a ascuns ceva. Ceva uriaș.",[("s3_avion",.5,1.0,1.10,1.0),("c08_01",(.40,.55),1.0,1.04,1.0,"om")],{}),
 ("c08_01",3,12,"Gheorghe Gheorghiu-Dej, conducătorul României. Se întoarce din Asia.",[("dej",.5,1.0,1.05,1.0),("c08_04",.62,1.0,1.06,1.0,"Se")],{}),
 ("c08_02",0,99,"Pe 23 octombrie stă la masă cu Hrușciov, la Kremlin.",[("c08_02",(.54,.38),1.0,1.03,1.0)],{"tag":"1962"}),
@@ -170,5 +170,5 @@ DEJTT=dict(name="dejtt",speed=1.08,music="heist",head=("MOSCOVA I-A ASCUNS","CEV
 ("c08_12",0,99,"Dar de aici, România începe să joace la două capete. Vorbește cu americanii. Și face afaceri cu Castro.",[("c08_12",.60,1.0,1.05,1.0),("n_receptie",.36,1.0,1.05,1.0,"Vorbește"),("n_afaceri",(.62,.50),1.0,1.04,1.0,"Și")],{}),
 ("c09_04",1,99,"În 1975 semnează. Noi ajutăm Cuba să facă nichel. Cuba ne plătește cu nichel.",[("n_semnare75",.50,1.0,1.05,1.0),("n_ambalare",.42,1.0,1.04,1.0,"Noi"),("s1_minereu",.5,1.0,1.05,1.0,"Cuba#2")],{}),
 ("td04",0,99,"Din nichel, n-am găsit nicio urmă. A rămas datoria: 1 miliard 741 de milioane de ruble transferabile.",[("dt_nisip",.5,1.0,1.05,1.0),("dt_teanc",.5,1.0,1.05,1.0,"A"),("v1_seif",.5,1.0,1.06,1.0,"de#2")],{"big":("1.741.000.000","RUBLE TRANSFERABILE","1")}),
-("td05",0,99,"Ce i-a ascuns Moscova? Și unde sunt banii României? Filmul întreg e pe YouTube. Caută: Reconstituit, Totul despre Cuba!",[("m_uzina_ruina_v",.5,1.0,1.04,1.0),("card",.5,1.0,1.0,1.0,"Filmul")],{"end":1}),
+("td06",0,99,"Ce i-a ascuns Moscova? Și unde sunt banii României? Filmul întreg e pe YouTube. Caută canalul Reconstituit!",[("m_uzina_ruina_v",.5,1.0,1.04,1.0),("card",.5,1.0,1.0,1.0,"Filmul")],{"end":1}),
 ],sfx=[("steel_door","dt_usa",.9,-28),("rain_soft","n_diplomat",0,-28),("cell_door","n_usa",.5,-30),("coupling","c08_12",.3,-28),("sack","dt_nisip",0,-30),("steel_door","v1_seif",.2,-28),("money","dt_teanc",.1,-30)])

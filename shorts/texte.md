@@ -65,6 +65,6 @@ Text: 22 decembrie 1989. Cu o oră în urmă conducea România. Acum stă la mar
 `renders:scurte_final/ep003_dej_tiktok.mp4`, copertă `coperte/DEJTT.jpg`. Trimite la „Totul despre Cuba”.
 
 În 1962, Gheorghe Gheorghiu-Dej stătea la masă cu Hrușciov. Cel mai mare aliat îi ascunsese ceva uriaș. A urmat un mesaj secret la New York, afaceri cu Castro și o datorie pe care Cuba nu a plătit-o până în decembrie 2026.
-Filmul întreg e pe YouTube: caută „Reconstituit Totul despre Cuba”.
+Filmul întreg e pe YouTube: caută canalul Reconstituit.
 
 #romania #istorie #gheorghiudej #cuba #documentar
