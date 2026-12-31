@@ -45,3 +45,8 @@ Text: Cuba îi datorează României 1.741.000.000. Nu în dolari și nici în le
 YouTube: Ziua în care Ceaușescu a făcut autostopul #shorts
 Text: 22 decembrie 1989. Cu o oră în urmă conducea România. Acum stă pe marginea unei șosele, lângă Titu, și încearcă să oprească o mașină.
 #romania #istorie #decembrie1989 #comunism #documentar
+
+## 10. DACIA (povestea), înaintea ep. 006 (ordinea scenelor: proprietarul, 31 dec 2026, 12:04)
+YouTube: A fugit din România cu Dacia, pe calea ferată #shorts
+Text: 15 iulie 1988. După trenul spre Ungaria, pe aceleași șine, vine o Dacie cu o familie înăuntru. Un muncitor din Oradea a lucrat la ea 48 de zile. Filmul întreg apare în curând pe YouTube.
+#dacia #romania #documentar #cazreal #povestireale

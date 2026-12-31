@@ -110,3 +110,20 @@ DATORIE=dict(name="datorie",speed=1.07,music="memory_piano",head=("1.741.000.000
 ("dat02",0,99,"Răspunsul Havanei? Nu.",[("dt_usa",.5,1.0,1.04,1.0)],{}),
 ("anc",0,99,ANC,[("dt_dosar",.5,1.0,1.04,1.0),("dt_malecon",.5,1.0,1.04,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("money","dt_teanc",.1,-30),("sack","dt_nisip",0,-30),("steel_door","dt_roata",.2,-32),("steel_door","dt_usa",.9,-26),("rain_soft","dt_malecon",0,-30)])
+
+# Povestea Daciei (ordinea scenelor: proprietarul, 31 dec 2026, 12:04)
+DACIA=dict(name="dacia_povestea",speed=1.06,music="heist",head=("FUGA CU DACIA","PE CALEA FERATĂ"),end=("CURÂND PE YOUTUBE","ABONEAZĂ-TE"),seg=[
+("e6f09",0,99,"O Dacie a ieșit din România pe calea ferată.",[("d_granita_v",.5,1.0,1.04,1.0,None,.7)],{}),
+("ps01",0,99,"Un muncitor din Oradea a lucrat la ea 48 de zile.",[("d_roata_v",.5,1.0,1.04,1.0)],{}),
+("e6c08",0,99,"Face rost de 4 jenți. Le taie și le modifică, până calcă exact pe șină.",[("patru",.5,1.0,1.0,1.0),("r6_soapte",.42,1.0,1.05,1.0,"Le"),("d_banda2",.60,1.0,1.04,1.0,"calcă")],{}),
+("e6a01",0,99,"Noaptea de 15 iulie 1988. Un tren internațional pleacă spre Ungaria.",[("r6_ceas_gara",.39,1.0,1.05,1.0),("d_tren_v",.5,1.0,1.04,1.0,"Un",1.2)],{}),
+("e6a02",0,99,"După el, pe aceleași șine, vine altceva.",[("d_apare_v",.5,1.0,1.05,1.0,None,1.4)],{}),
+("e6a03",0,99,"O Dacie!",[("d_apare2",.54,1.0,1.03,1.0,None,3.4)],{}),
+("e6a04",0,99,"Fără locomotivă, fără bilet, cu o familie înăuntru.",[("d_langa_v",.5,1.0,1.03,1.0,None,.5),("trei",.5,1.0,1.0,1.0,"cu",0.)],{"tag":"DUPĂ RAPORTUL SECURITĂȚII"}),
+("e6f07",0,99,"Ordinul era întâi somația, apoi focul.",[("d_foisor_v",.5,1.0,1.04,1.0,None,.8)],{}),
+("e6f08",0,99,"Directorul de la arhivă spune că au fost luați prin surprindere. Nu l-au putut opri.",[("d_lateral",(.45,.52),1.0,1.03,1.0,None,.2),("d_spate",.58,1.0,1.04,1.0,"Nu")],{}),
+("e6g12",12,24,"Iar grănicerii primesc o temă: cum oprești o mașină care vine pe șine?",[("r6_bariera",(.76,.40),1.0,1.04,1.0)],{"tag":"DUPĂ FUGA LUI"}),
+("e6g13",0,99,"Toate astea, pentru o singură Dacie.",[("d_intreg2",(.52,.54),1.0,1.04,1.0)],{}),
+("e6b02",0,99,"Numele omului e acoperit cu negru. Așa că nu-l știm nici noi.",[("nume",.5,1.0,1.0,1.0)],{}),
+("ps02",0,99,"Cum a trecut de grăniceri? Filmul întreg urmează să apară pe canalul de YouTube. Abonează-te, ca să fii anunțat când iese!",[("d_sofer",.45,1.0,1.04,1.0,None,.4),("d_final_v",.5,1.0,1.04,1.0,"Abonează-te",.6)],{"end":1}),
+],sfx=[("pe_sina","d_granita_v",0,-24),("pe_sina","d_roata_v",0,-24),("polizor","r6_soapte",0,-27),("tick","r6_ceas_gara",.1,-30),("train_ride","d_tren_v",0,-19),("night_crickets","d_apare_v",0,-30),("pe_sina","d_langa_v",0,-24),("pe_sina","d_lateral",0,-23),("hammer_crate","r6_bariera",.6,-28),("paper","nume",.2,-30)])
