@@ -50,3 +50,8 @@ Text: 22 decembrie 1989. Cu o oră în urmă conducea România. Acum stă pe mar
 YouTube: A fugit din România cu Dacia, pe calea ferată #shorts
 Text: 15 iulie 1988. După trenul spre Ungaria, pe aceleași șine, vine o Dacie cu o familie înăuntru. Un muncitor din Oradea a lucrat la ea 48 de zile. Filmul întreg apare în curând pe YouTube.
 #dacia #romania #documentar #cazreal #povestireale
+
+## 11. DEJ, România în criza rachetelor (proprietarul, 31 dec 2026, 13:16), trimite la „Totul despre Cuba” (public)
+YouTube: România putea intra în război nuclear. Și nu știa #shorts
+Text: Octombrie 1962. Conducătorul României e în avion și nu știe nimic de rachetele din Cuba. Un an mai târziu, România le transmite americanilor, în secret, că nu intră într-un asemenea război. Filmul întreg, „Totul despre Cuba”, e pe canal.
+#cuba #romania #documentar #cazreal #povestireale

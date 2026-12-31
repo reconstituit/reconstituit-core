@@ -146,13 +146,13 @@ CEAUSESCU=dict(name="ceausescu_povestea",speed=1.06,music="vault_run",head=("CEA
 ],sfx=[("paper","r7_cutie_arh",.3,-29),("paper","h02_foaie",.1,-30),("wind_forest","au_drum",0,-29),("car_gravel","p_dreapta_v",.6,-26),("van_pass","p_alba_v",.1,-25),("sack","p_stuf_v",.6,-29),("wind_forest","r7_vulpe",0,-29),("car_leave","p_aro_d_v",0,-28)])
 # România în criza rachetelor (cerut de proprietar, 31 dec 2026, 13:16): începe cu minutul 7 din „Totul despre Cuba”, filmul e public
 DEJ=dict(name="dej",speed=1.06,music="vault_run",head=("RĂZBOI NUCLEAR","ȘI ROMÂNIA NU ȘTIA"),end=("TOTUL DESPRE CUBA","FILMUL E PE CANAL"),src={"dej":"FOTO: ARHIVELE NAȚIONALE ALE ROMÂNIEI, 1962","rusk":"FOTO: YOICHI OKAMOTO, NATIONAL ARCHIVES (SUA)"},seg=[
-("c08_01",0,99,"În avion e Gheorghe Gheorghiu-Dej, conducătorul României. Se întoarce din Asia. De rachete nu știe nimic.",[("c08_01",.70,1.0,1.05,1.0),("dej",.5,1.0,1.0,1.0,"conducătorul"),("m_racheta2",.56,1.0,1.04,1.0,"De")],{}),
-("c08_02",0,99,"Pe 23 octombrie stă la masă cu Hrușciov, la Kremlin.",[("c08_02",.54,1.0,1.06,1.0)],{"tag":"1962"}),
+("c08_01",0,99,"În avion e Gheorghe Gheorghiu-Dej, conducătorul României. Se întoarce din Asia. De rachete nu știe nimic.",[("c08_01",(.40,.62),1.0,1.03,1.0),("dej",.5,1.0,1.0,1.0,"conducătorul"),("m_racheta2",.54,1.0,1.04,1.0,"De")],{}),
+("c08_02",0,99,"Pe 23 octombrie stă la masă cu Hrușciov, la Kremlin.",[("c08_02",(.54,.38),1.0,1.03,1.0)],{"tag":"1962"}),
 ("c08_03",0,99,"Cu o seară înainte, toată lumea aflase de la televizor.",[("n_tv62",.50,1.0,1.06,1.0)],{}),
-("c08_04",0,99,"Iar la București se întâmplase deja ceva.",[("c08_04",.68,1.0,1.06,1.0)],{}),
+("c08_04",0,99,"Iar la București se întâmplase deja ceva.",[("c08_04",.62,1.0,1.06,1.0)],{}),
 ("c08_05",0,99,"Militarii sovietici puseseră armata română în alertă. Conducerea țării a aflat după.",[("c08_05",(.34,.62),1.0,1.03,1.0),("n_consiliu",(.22,.36),1.0,1.04,1.0,"Conducerea")],{}),
 ("c08_06",0,99,"România putea intra într-un război nuclear fără să o întrebe nimeni.",[("n_bucuresti62",(.18,.52),1.0,1.03,1.0)],{}),
-("c08_07",0,99,"Un an mai târziu, la New York, ministrul de externe Corneliu Mănescu cere o discuție între patru ochi.",[("c08_07",.80,1.0,1.05,1.0),("n_usa",.60,1.0,1.06,1.0,"cere")],{"tag":"1963"}),
+("c08_07",0,99,"Un an mai târziu, la New York, ministrul de externe Corneliu Mănescu cere o discuție între patru ochi.",[("c08_07",.80,1.0,1.05,1.0),("n_usa",.60,1.0,1.06,1.0,"ministrul")],{}),
 ("c08_09",0,99,"Mesajul, așa cum l-a povestit un diplomat american: România n-a știut de rachete. Și nu intră într-un război pornit de sovietici.",[("rusk",.5,1.0,1.0,1.0),("n_salon",(.24,.72),1.0,1.03,1.0,"România"),("n_diplomat",.58,1.0,1.06,1.0,"Și")],{}),
 ("c08_12",0,99,"Dar de aici, România începe să joace la două capete. Vorbește cu americanii. Și face afaceri cu Castro.",[("c08_12",.60,1.0,1.05,1.0),("n_receptie",.36,1.0,1.05,1.0,"Vorbește"),("n_afaceri",(.62,.50),1.0,1.04,1.0,"Și")],{}),
 ("pd01",0,99,"Ce a câștigat România din afacerile astea? Povestea întreagă e în filmul „Totul despre Cuba”, pe canalul de YouTube. Abonează-te, ca să nu pierzi următoarea reconstituire!",[("m_uzina_ruina2_v",.5,1.0,1.04,1.0),("m_aro_drum_v",.5,1.0,1.04,1.0,"Povestea"),("m_uzina_ruina3_v",.5,1.0,1.04,1.0,"Abonează-te")],{"end":1}),
