@@ -35,3 +35,8 @@ Text: Octombrie 1962. Un submarin sovietic, aproape 50 de grade înăuntru și n
 YouTube: Cu Dacia pe calea ferată, spre graniță #shorts
 Text: Iulie 1988. În urma unui tren internațional, pe aceleași șine, vine o Dacie cu o familie înăuntru. Reconstituire după raportul Securității.
 #dacia #romania #istorie #comunism #documentar
+
+## 8. DATORIE, înaintea filmului despre Cuba (cerut de proprietar, 31 dec 2026)
+YouTube: Cuba ne datorează 1,7 miliarde. Și nu vrea să plătească #shorts
+Text: Cuba îi datorează României 1.741.000.000. Nu în dolari și nici în lei: în ruble transferabile, o monedă care nu mai există.
+#romania #cuba #datorie #istorie #documentar

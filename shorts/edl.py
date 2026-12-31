@@ -97,3 +97,16 @@ AUTOSTOP=dict(name="autostop",speed=1.06,music="vault_run",head=("CEAUȘESCU","L
 ("e7a06",0,99,"Și fiecare șofer a căutat același lucru: un loc unde să-l lase.",[("p_dreapta_v",.5,1.0,1.03,1.0,None,.4)],{}),
 ("an7",0,99,"Ziua aceea, ceas cu ceas, apare în curând pe canal. Abonează-te, ca să fii anunțat când iese filmul.",[("p_drum_s_v",.5,1.0,1.03,1.0),("p_faruri_v",.5,1.0,1.03,1.0,"Abonează-te",.6)],{"end":1}),
 ],sfx=[("wind_forest","p_camp_v",0,-29),("van_pass","p_trece_v",.2,-24),("car_gravel","p_dreapta_v",.6,-26),("night_crickets","p_faruri_v",0,-31)])
+# Datoria Cubei (cerut de proprietar, 31 dec 2026, 01:34). Cifra: 1.741.566.698 ruble transferabile (Ministerul Finanțelor, Profit.ro, Curtea de Conturi); valoarea în bani de azi nu se știe, deci nu se spune
+DATORIE=dict(name="datorie",speed=1.07,music="memory_piano",head=("1.741.000.000","NE DATOREAZĂ CUBA"),end=F,seg=[
+("dat01",0,99,"Cuba îi datorează României 1 miliard 741 de milioane. Și a cerut să ștergem tot.",[("dt_teanc",.5,1.0,1.05,1.0),("dt_guma",.5,1.0,1.06,1.0,"Și",.3)],{}),
+("c12_04",0,99,"Numai că nu în dolari. Și nici în lei. În ruble transferabile. O monedă care nu mai există.",[("dt_ghiseu",.5,1.0,1.05,1.0),("dt_nisip",.5,1.0,1.05,1.0,"ruble",.2)],{"big":("RUBLE","TRANSFERABILE","ruble")}),
+("c09_07",0,99,"În 82, România mai deschide un credit. 84 de milioane de ruble.",[("dt_port",.5,1.0,1.04,1.0,None,.3)],{"tag":"30 SEPTEMBRIE 1982"}),
+("c09_08",0,99,"Utilaje. Piese. Specialiști. Totul pe datorie.",[("dt_roata",.5,1.0,1.06,1.0)],{}),
+("c11_10",0,99,"Cuba promite nichel. Din a doua jumătate a lui 97.",[("dt_mina",.5,1.0,1.05,1.0)],{"tag":"LEGEA 103 DIN 1995"}),
+("c11_12",0,99,"Dacă a venit vreodată vreun gram, n-am găsit nicio urmă.",[("dt_chei",.5,1.0,1.05,1.0)],{}),
+("c12_05",0,99,"Cât înseamnă în bani adevărați? Nimeni nu știe.",[("dt_masina",.5,1.0,1.05,1.0)],{}),
+("c12_07",0,99,"În 2018, România încearcă altfel. Să fie plătită în medicamente împotriva cancerului.",[("v1_semneaza",.5,1.0,1.06,1.0),("dt_fiole",.5,1.0,1.05,1.0,"Să")],{"tag":"DECEMBRIE 2018"}),
+("dat02",0,99,"Răspunsul Havanei? Nu.",[("dt_usa",.5,1.0,1.04,1.0)],{}),
+("anc",0,99,ANC,[("dt_dosar",.5,1.0,1.04,1.0),("dt_malecon",.5,1.0,1.04,1.0,"Abonează-te")],{"end":1}),
+],sfx=[("money","dt_teanc",.1,-30),("sack","dt_nisip",0,-30),("steel_door","dt_roata",.2,-32),("steel_door","dt_usa",.9,-26),("rain_soft","dt_malecon",0,-30)])
