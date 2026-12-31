@@ -165,7 +165,7 @@ def draw(t,s,sid=""):
         if a-.03<=q<b-.03 or (g==0 and -.05<q<a):
             ws=[s["tok"][i].upper() for i in G]
             if o.get("dlg"): ws[0]=("„" if g==0 else "")+ws[0]; ws[-1]+=("”" if g==len(s["G"])-1 else "")
-            z=112; full=" ".join(ws); z=min(z,z*930/tw(full,z)); x=W/2-tw(full,z)/2; k=1+.10*np.exp(-(q-a+.03)*18); C.save(); C.translate(W/2,1300); C.scale(k,k); C.translate(-W/2,-1300)
+            z=112; full=" ".join(ws); z=min(z,z*930/tw(full,z)); x=W/2-tw(full,z)/2; k=1+.10*np.exp(-max(0,q-a+.03)*18); C.save(); C.translate(W/2,1300); C.scale(k,k); C.translate(-W/2,-1300)
             for i,w in zip(G,ws): on=q>=s["T"][i]-.03 and (i+1>G[-1] or q<s["T"][i+1]-.03); txt(w,x,1330,z,ORG if on else WH,1,"l"); x+=tw(w+" ",z)
             C.restore(); break
 if len(sys.argv)>5:

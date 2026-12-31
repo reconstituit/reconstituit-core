@@ -90,7 +90,7 @@ SINA=dict(name="pe_sine",speed=1.06,music="heist",head=("CU DACIA","PE CALEA FER
 ],sfx=[("train_ride","d_tren_v",0,-20),("night_crickets","d_astept_v",0,-30),("night_crickets","d_apare_v",0,-30),("steel_door","d_langa_v",0,-34)])
 AUTOSTOP=dict(name="autostop",speed=1.06,music="vault_run",head=("CEAUȘESCU","LA AUTOSTOP"),end=F,seg=[
 ("e7a01",0,99,"Un câmp de orz lângă Titu. 22 decembrie 1989.",[("au_mana",.5,1.0,1.04,1.0,None,.0),("p_ateriz_v",.5,1.0,1.03,1.0,"22",1.6)],{}),
-("e7a02",0,99,"La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",[("p_singur_v",.5,1.0,1.03,1.0,None,.3)],{}),
+("e7a02",0,99,"La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",[("au_drum",.5,1.0,1.05,1.0)],{}),
 ("e7a03",0,99,"O mașină trece. Încă una trece.",[("p_trece_v",.5,1.0,1.03,1.0,None,1.0)],{}),
 ("e7a04",0,99,"Cu o oră în urmă, oamenii ăștia conduceau România.",[("au_birou",.5,1.0,1.06,1.0)],{"tag":"BUCUREȘTI"}),
 ("e7a05",0,99,"În ziua aceea, Nicolae Ceaușescu a făcut autostopul. L-au luat, pe rând, 4 mașini.",[("p_rosie_v",.5,1.0,1.03,1.0,None,.8),("p_patru_v",.5,1.0,1.04,1.0,"L-au",.6)],{}),
@@ -130,7 +130,7 @@ DACIA=dict(name="dacia_povestea",speed=1.06,music="heist",head=("FUGA CU DACIA",
 # Ceaușescu la autostop, povestea (cerut de proprietar, 31 dec 2026, 12:08): începe cu nota publicată în 2026
 CEAUSESCU=dict(name="ceausescu_povestea",endy=840,speed=1.06,music="vault_run",head=("CEAUȘESCU","LA AUTOSTOP"),end=("CURÂND PE YOUTUBE","ABONEAZĂ-TE"),seg=[
 ("pc01",0,99,"În 2026, arhiva a publicat nota unui milițian. Despre ziua în care Ceaușescu a făcut autostopul.",[("r7_cutie_arh",.64,1.0,1.04,1.0,None,.3),("h02_foaie",.5,1.0,1.0,1.0,"nota"),("au_mana",.5,1.0,1.04,1.0,"Despre")],{}),
-("e7a02",0,99,"La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",[("p_singur_v",.5,1.0,1.03,1.0,None,.3)],{"tag":"22 DECEMBRIE 1989"}),
+("e7a02",0,99,"La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",[("au_drum",.5,1.0,1.05,1.0)],{"tag":"22 DECEMBRIE 1989"}),
 ("e7a04",0,99,"Cu o oră în urmă, oamenii ăștia conduceau România.",[("au_birou",.5,1.0,1.06,1.0)],{"tag":"BUCUREȘTI"}),
 ("e7d06",0,99,"Elicopterul pleacă fără ei.",[("p_pleaca_v",.5,1.0,1.03,1.0,None,1.0)],{}),
 ("e7e04",0,99,"Apoi oprește o Dacie roșie.",[("p_rosie_v",.5,1.0,1.03,1.0,None,1.7)],{}),
@@ -139,7 +139,7 @@ CEAUSESCU=dict(name="ceausescu_povestea",endy=840,speed=1.06,music="vault_run",h
 ("e7f04",0,99,"Muncitorii îl huiduie. Apoi iau pietre.",[("f04_pietre",.5,1.0,1.0,1.0)],{}),
 ("pc02",0,99,"A treia mașină e a Miliției.",[("p_alba_v",.5,1.0,1.03,1.0,None,.6)],{}),
 ("e7h01",0,11,"Se opresc pe un câmp. Acoperă mașina cu paie și cu stuf.",[("p_stuf_v",.5,1.0,1.03,1.0,None,.6)],{"tag":"DUPĂ NOTA MILIȚIANULUI"}),
-("e7h05",0,8,"La 3 metri de mașină se oprește un vulpoi.",[("r7_vulpe",(.66,.72),1.0,1.05,1.0,None,.3)],{"tag":"DUPĂ NOTA MILIȚIANULUI"}),
+("e7h05",0,8,"La 3 metri de mașină se oprește un vulpoi.",[("r7_vulpe",(.42,.50),1.0,1.05,1.0,None,.3)],{"tag":"DUPĂ NOTA MILIȚIANULUI"}),
 ("e7i01",0,5,"Ajung la miliție înainte de 6.",[("i01_curte",.5,1.0,1.0,1.0)],{}),
 ("e7i03",0,99,"Când înțelege unde a ajuns, Ceaușescu strigă că a fost trădat.",[("i03_umbra",.5,1.0,1.0,1.0)],{}),
 ("pc03",0,99,"Ce s-a întâmplat în mașina aia? Filmul întreg urmează să apară pe canalul de YouTube. Abonează-te, ca să fii anunțat când iese!",[("g04_bord",.5,1.0,1.0,1.0),("p_aro_d_v",.5,1.0,1.03,1.0,"Filmul",.4),("t_autostop",.5,1.0,1.0,1.0,"Abonează-te")],{"end":1}),
@@ -207,7 +207,7 @@ AN2B=dict(name="an2_vecinii",speed=1.05,music="vault_run",head=("AU SUNAT ACASĂ
 ("cta",0,99,CTA,[("m_an2_jos_v",.5,1.0,1.03,1.0,None,.6),("m_an2_cabluri_v",.5,1.0,1.04,1.0,"Abonează-te",.4)],{"end":1}),
 ],sfx=[("phone_line","h18_cabina",.2,-31),("phone_line","d02_umbra",0,-32),("tick","d05_furca",.2,-30),("cell_door","r5_receptor_jos",.6,-29)])
 AN2C=dict(name="an2_securitatea",speed=1.05,music="memory_piano",head=("URMĂRIT DE SECURITATE","PÂNĂ ÎN AUSTRALIA"),end=FIN,seg=[
-("av03",0,99,"A fugit din România cu un avion de stropit. Securitatea l-a urmărit până în Australia.",[("m_an2_razant_v",.5,1.0,1.04,1.0,None,.3),("r5_umbra_aus",(.60,.54),1.0,1.05,1.0,"Securitatea")],{}),
+("av03",0,99,"A fugit din România cu un avion de stropit. Securitatea l-a urmărit până în Australia.",[("m_an2_jos_v",.5,1.0,1.03,1.0,None,.6),("r5_umbra_aus",(.60,.54),1.0,1.05,1.0,"Securitatea")],{}),
 ("e5i01",0,99,"La București, povestea lor primește alt nume: acțiunea „Piratul”.",[("i01_stampila",.60,1.0,1.04,1.0)],{"tag":"1980"}),
 ("e5i02",0,99,"Securitatea îi vrea înapoi. Ambasadorul cere extrădarea.",[("i02_mapa",(.40,.55),1.0,1.04,1.0),("r5_ambasada",.76,1.0,1.04,1.0,"Ambasadorul")],{}),
 ("e5i04",0,99,"Austria îl judecă pe pilot, fiindcă a luat avionul fără voie: trei luni cu suspendare.",[("i04_tribunal",.52,1.0,1.05,1.0),("m_an2_porumb_v",.5,1.0,1.03,1.0,"trei",.2)],{}),
@@ -229,12 +229,12 @@ CEAUA=dict(name="ceausescu_soferii",endy=840,speed=1.05,music="heist",head=("URC
 ("e7e09",0,99,"Medicul are altă problemă. Cum scapă de el?",[("r7_maini_volan",.58,1.0,1.04,1.0)],{}),
 ("e7e10",0,99,"La Văcărești, trage pe dreapta. Spune că mașina s-a stricat, că nu mai are benzină.",[("p_dreapta_v",.5,1.0,1.03,1.0,None,.4),("e10_ac",.5,1.0,1.0,1.0,"Spune")],{}),
 ("e7e12",0,99,"În România lui Ceaușescu, era cea mai bună scuză din lume.",[("e12_canistra",.5,1.0,1.0,1.0)],{}),
-("e7f07",0,99,"Petrișor îi duce unde știe el: la un centru pentru plante și semințe, la marginea orașului.",[("p_neagra2_v",.5,1.0,1.03,1.0,None,1.6),("g05_geam",.5,1.0,1.0,1.0,"la")],{"tag":"A DOUA MAȘINĂ"}),
+("e7f07",0,99,"Petrișor îi duce unde știe el: la un centru pentru plante și semințe, la marginea orașului.",[("p_neagra2_v",.5,1.0,1.03,1.0,None,1.6),("f09_borcane",.5,1.0,1.0,1.0,"la")],{"tag":"A DOUA MAȘINĂ"}),
 ("e7f09",0,99,"Omul care hotăra totul în țară așteaptă pe un scaun să vină cineva.",[("f09_scaun",.5,1.0,1.0,1.0)],{}),
 ("e7k02",0,99,"Niciunul nu l-a înfruntat. Niciunul nu l-a salvat.",[("k02_oglinda",.5,1.0,1.0,1.0)],{}),
 ("e7k03",0,99,"Au tras pe dreapta și l-au lăsat să coboare.",[("p_final",(.60,.62),1.0,1.03,1.0,None,.6)],{}),
 ("cq1",0,99,"Tu ce ai fi făcut?",[("a05_mana",.5,1.0,1.0,1.0)],{}),
-("cta",0,99,CTA,[("p_singur_v",.5,1.0,1.03,1.0,None,.3),("t_autostop",.5,1.0,1.0,1.0,"Abonează-te")],{"end":1}),
+("cta",0,99,CTA,[("e01_semn",.5,1.0,1.0,1.0),("t_autostop",.5,1.0,1.0,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("car_gravel","p_dreapta_v",.6,-26),("van_pass","p_neagra2_v",.4,-27),("wind_forest","a05_mana",0,-29),("car_leave","p_final",.3,-28)])
 CEAUB=dict(name="ceausescu_elicopterul",endy=840,speed=1.05,music="vault_run",head=("DE PE ACOPERIȘ","LA AUTOSTOP"),end=FIN,seg=[
 ("cv02",0,99,"În ziua în care a fugit, Ceaușescu era să cadă cu elicopterul.",[("p_acop",(.50,.55),1.0,1.03,1.0),("p_cade_v",.5,1.0,1.03,1.0,"era")],{"tag":"22 DECEMBRIE 1989"}),
@@ -245,7 +245,7 @@ CEAUB=dict(name="ceausescu_elicopterul",endy=840,speed=1.05,music="vault_run",he
 ("e7c05",0,99,"În elicopter urcă, în schimb, un pachet alb, mare. Ce era în el nu s-a aflat niciodată.",[("c05_pachet",.5,1.0,1.0,1.0),("r7_pachet",(.42,.50),1.0,1.04,1.0,"Ce")],{}),
 ("e7d05",0,99,"Puțin după ora 1, coboară într-un lan de orz lângă Sălcuța, la 200 de metri de șosea.",[("r7_bord",.40,1.0,1.05,1.0),("p_ateriz_v",.5,1.0,1.03,1.0,"coboară",.6)],{}),
 ("e7d06",0,99,"Elicopterul pleacă fără ei.",[("p_pleaca_v",.5,1.0,1.03,1.0,None,1.0)],{}),
-("e7d07",0,99,"Pe câmp rămân patru oameni. Până la șosea, conducătorul României merge pe jos.",[("c03_fir",.5,1.0,1.0,1.0),("d07_pantofi",.5,1.0,1.0,1.0,"Până")],{}),
+("e7d07",0,99,"Pe câmp rămân patru oameni. Până la șosea, conducătorul României merge pe jos.",[("d07_pantofi",.5,1.0,1.0,1.0)],{}),
 ("e7e01",0,99,"O gardă iese în drum și face semn cu mâna.",[("e01_semn",.5,1.0,1.0,1.0)],{}),
 ("e7e02",0,99,"Se apropie un Mercedes alb. Pleacă fără ei. Vine o Dacie cu patru oameni. Nu are loc.",[("e02_mercedes",.5,1.0,1.0,1.0),("p_trece2",(.55,.50),1.0,1.03,1.0,"Vine",.9)],{}),
 ("cq2",0,99,"Cine l-a luat de pe șosea?",[("p_rosie_v",.5,1.0,1.03,1.0,None,1.7)],{}),
@@ -256,12 +256,12 @@ CEAUC=dict(name="ceausescu_stuful",endy=840,speed=1.05,music="memory_piano",head
 ("e7h01",12,99,"La geamuri pun fețe de pernă.",[("h01_perna",.5,1.0,1.0,1.0)],{"tag":"DUPĂ NOTA MILIȚIANULUI"}),
 ("e7h03",0,99,"Cât stau acolo? După o mărturie, o oră și jumătate. După notă, patru ore.",[("h03_paie",.5,1.0,1.0,1.0)],{"tag":"22 DECEMBRIE 1989"}),
 ("e7h04",0,99,"Frica nu se uită la ceas.",[("h04_abur",.5,1.0,1.0,1.0)],{}),
-("e7h05",0,99,"La 3 metri de mașină se oprește un vulpoi. Stă câteva minute, se uită la ei, apoi pleacă.",[("r7_vulpe",(.42,.50),1.0,1.05,1.0,None,.3),("r7_stuf",.44,1.0,1.04,1.0,"apoi")],{}),
+("e7h05",0,99,"La 3 metri de mașină se oprește un vulpoi. Stă câteva minute, se uită la ei, apoi pleacă.",[("r7_vulpe",(.53,.55),1.0,1.05,1.0,None,.3),("r7_stuf",.44,1.0,1.04,1.0,"apoi")],{}),
 ("e7h06",0,99,"Ceaușescu trebuie să iasă puțin. Cere voie. Milițianul îl însoțește câțiva metri.",[("h06_portiera",.5,1.0,1.0,1.0),("h06_camp",.5,1.0,1.0,1.0,"Milițianul")],{}),
 ("e7h07",0,99,"Se lasă seara. În stuf se aprind două faruri.",[("p_faruri_v",.5,1.0,1.03,1.0,None,.2)],{}),
 ("e7i01",0,6,"Ajung la miliție înainte de 6.",[("i01_curte",.5,1.0,1.0,1.0)],{"tag":"TÂRGOVIȘTE"}),
 ("e7i03",0,99,"Când înțelege unde a ajuns, Ceaușescu strigă că a fost trădat.",[("i03_umbra",.5,1.0,1.0,1.0)],{}),
 ("e7j04",0,99,"Într-o noapte, îi oferă milițianului 5 milioane de lei, ca să-i scoată de acolo.",[("j04_mana",.5,1.0,1.0,1.0)],{"big":("5.000.000","DE LEI","5")}),
 ("cq3",0,99,"Cum a ajuns acolo?",[("p_acop",(.50,.55),1.0,1.03,1.0)],{}),
-("cta",0,99,CTA,[("p_singur_v",.5,1.0,1.03,1.0,None,.3),("t_autostop",.5,1.0,1.0,1.0,"Abonează-te")],{"end":1}),
+("cta",0,99,CTA,[("d07_pantofi",.5,1.0,1.0,1.0),("t_autostop",.5,1.0,1.0,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("sack","p_stuf_v",.6,-29),("wind_forest","r7_vulpe",0,-29),("steps_leaves","h06_camp",.1,-29),("night_crickets","p_faruri_v",0,-32),("steel_door","i03_umbra",.2,-28)])
