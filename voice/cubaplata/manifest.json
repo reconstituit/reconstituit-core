@@ -1,0 +1,38 @@
+{
+ "np01": {
+  "hash": "926b120cdaca1e9b",
+  "text": "N-au plătit! România a băgat bani într-o uzină din Cuba. N-a pornit niciodată.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "np02": {
+  "hash": "aafe1464bcd9955f",
+  "text": "În o mie nouă sute șaptezeci și doi, Ceaușescu îl plimbă pe Fidel Castro prin fabrici. Vrea nichel.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "np03": {
+  "hash": "452bf228a0ee3481",
+  "text": "Dar de ce au atacat americanii Cuba?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "np04": {
+  "hash": "ca1101cb41f58489",
+  "text": "America îi taie comerțul. Pentru mai bine de șaizeci de ani.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "np05": {
+  "hash": "cc701c3a2d6081ba",
+  "text": "În ianuarie, două mii douăzeci și șase, insula rămâne și fără petrolul din Venezuela. Iar în decembrie, americanii atacă portul Havana.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "np06": {
+  "hash": "1800c50f32481197",
+  "text": "Cine are dreptate? Și unde sunt banii noștri? Filmul întreg e deja pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
