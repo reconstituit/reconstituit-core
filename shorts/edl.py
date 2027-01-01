@@ -335,7 +335,7 @@ SIGILIU=dict(name="sigiliul",speed=1.06,music="vault_run",hy=900,head=("AU INTRA
 ],sfx=[("wagon_door","c5_slide",.1,-26),("wire_snap","a4_cut",.9,-25),("police_radio","a5_checkpoint",0,-30),("car_leave","d5_car",0,-32),("steps_leaves","d7_dog",0,-28),("cell_door","e5_corridor",.2,-26),("furnace","e4_fire",0,-27),("lab_hum","g8_cell",0,-31),("van_pass","g1_vans",0,-27),("court_room","h2_court",0,-31),("night_crickets","c3_hole",0,-34)])
 
 # 1 ian 2027, 19:58 (proprietarul): ceferistul din miniatura „E RUPT!”, el pe tot parcursul, trenul care trece; altă poveste: unde s-a deschis ușa? Fără arme, lăzi militare sau vinovați
-CEFERIST=dict(name="ceferistul",speed=1.07,music="heist",hy=980,hz=92,hd=2.6,head=("E RUPT!","TRENUL PĂZIT DE 10 JANDARMI"),end=("FILMUL E PE YOUTUBE","CAUTĂ: RECONSTITUIT"),src={"card_rupt":"FILMUL COMPLET, PE YOUTUBE"},seg=[
+CEFERIST=dict(name="ceferistul",speed=1.07,music="heist",hy=980,hz=92,hd=2.6,head=("E RUPT!",""),end=("FILMUL E PE YOUTUBE","CAUTĂ: RECONSTITUIT"),src={"card_rupt":"FILMUL COMPLET, PE YOUTUBE"},seg=[
 ("X1",0,0,"E rupt! Veniți repede! Aici!",[("er_striga",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
 ("ce01",0,99,"Iulie 2011. Giurgiu, ultima gară dinainte de graniță. Un ceferist ia trenul la rând. La vagonul 13, se oprește.",[("r_gara",(.42,.62),1.0,1.03,1.0,None,.2),("er_merge",.5,1.0,1.0,1.0,"Un",0.)],{}),
 ("ce02",0,99,"Sigiliul e rupt. Ușa e deschisă. Lipsesc 4 lăzi. Iar în trenul ăsta călătoreau 10 jandarmi.",[("er_sigiliu",.5,1.0,1.0,1.0,None,0.),("er_gol",.5,1.0,1.0,1.0,"Lipsesc",0.),("s_guards_n",.5,1.0,1.04,1.0,"Iar",0.)],{"big":("10 JANDARMI","ERAU ÎN TREN","10"),"by":-60}),
@@ -349,7 +349,7 @@ CEFERIST=dict(name="ceferistul",speed=1.07,music="heist",hy=980,hz=92,hd=2.6,hea
 ],sfx=[("steps_ballast","er_merge",0,-28),("wire_snap","er_sigiliu",.2,-25),("wagon_door","er_gol",0,-28),("train_pass","r_cimpie",.6,-27),("car_gravel","v_cans",0,-31),("train_ride","v_gend",0,-31),("steps_leaves","g1_search",0,-30),("train_pass","er_trece",0,-24),("train_ride","tren_a",0,-28)])
 
 # 1 ian 2027, 20:07 (proprietarul): fermierul din miniatura „M-A STROPIT!” și avionul în prima scenă; poveste nouă: evadarea camuflată în zbor de stropit. Filmul e încă unlisted: „apare în curând”
-STROPIT=dict(name="m_a_stropit",speed=1.07,music="vault_run",hy=1088,endy=900,hz=80,hd=2.6,head=("M-A STROPIT!","ÎN AVION ERAU 20 DE FUGARI"),end=("URMEAZĂ PE YOUTUBE","CAUTĂ: RECONSTITUIT"),src={"card_stropit":"FILMUL ÎNTREG, ÎN CURÂND"},seg=[
+STROPIT=dict(name="m_a_stropit",speed=1.07,music="vault_run",hy=1088,endy=900,hz=80,hd=2.6,head=("M-A STROPIT!",""),end=("URMEAZĂ PE YOUTUBE","CAUTĂ: RECONSTITUIT"),src={"card_stropit":"FILMUL ÎNTREG, ÎN CURÂND"},seg=[
 ("X6",0,0,"M-a stropit! Avionul ăla m-a stropit!",[("st_striga",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
 ("ms01",0,99,"Cine vedea avionul ăsta știa ce face. Stropește culturile. Pe asta s-a bazat și pilotul.",[("st_lan",.5,1.0,1.0,1.0,None,0.),("m_an2_stropit",(.50,.60),1.0,1.0,1.0,"Stropește",.5),("b01_pilot",(.30,.36),1.0,1.03,1.0,"Pe",.2)],{}),
 ("ms02",0,99,"Pe 3 iulie 1980, la bord avea 20 de oameni. Fugeau din România.",[("e02_interior",(.46,.56),1.0,1.03,1.0,None,.2),("m_an2_cabluri_v",.5,1.0,1.0,1.0,"Fugeau",.3)],{"big":("20 DE OAMENI","ÎNTR-UN AVION DE STROPIT","20"),"by":-60}),

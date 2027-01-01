@@ -148,7 +148,7 @@ def draw(t,s,sid=""):
     o=s["o"]; lab=E["src"][sid] if sid in E.get("src",{}) else "DIALOG INVENTAT" if o.get("dlg") and E.get("lab") else "RECONSTITUIRE" if o.get("real") else E.get("lab","RECONSTITUIRE"); C.set_source_rgba(0,0,0,.38); w=tw(lab,30,"Barlow Condensed"); C.rectangle(56,168,w+56,48); C.fill(); C.arc(78,192,6,0,7); C.set_source_rgba(*ORG,.9); C.fill(); C.move_to(94,202); C.set_source_rgba(1,1,1,.85); C.show_text(lab)
     hd,hy=E.get("hd",2.9),E.get("hy",420)
     if t<hd and E.get("head"):   # cârligul, vizibil din primul cadru
-        a=1 if t<hd-.3 else max(0,1-(t-hd+.3)/.3); punch(0,t,W/2,hy+10,.04); z=min(190,190*960/tw(E["head"][0],190)); txt(E["head"][0],W/2,hy,z,E.get("hc",RED),a); z2=min(E.get("hz",120),E.get("hz",120)*960/tw(E["head"][1],E.get("hz",120))); txt(E["head"][1],W/2,hy+z2*1.22,z2,RED if "hc" in E else WH,a); C.restore()
+        a=1 if t<hd-.3 else max(0,1-(t-hd+.3)/.3); punch(0,t,W/2,hy+10,.04); z=min(190,190*960/tw(E["head"][0],190)); txt(E["head"][0],W/2,hy,z,E.get("hc",RED),a); z2=min(E.get("hz",120),E.get("hz",120)*960/max(1,tw(E["head"][1],E.get("hz",120)))); E["head"][1] and txt(E["head"][1],W/2,hy+z2*1.22,z2,RED if "hc" in E else WH,a); C.restore()
     q=t-s["t"]
     if o.get("big"):
         c=cue(s,o["big"][2])
