@@ -1,0 +1,56 @@
+{
+ "ce01": {
+  "hash": "7cf68d78a845f1ed",
+  "text": "Iulie, două mii unsprezece. Giurgiu, ultima gară dinainte de graniță. Un ceferist ia trenul la rând. La vagonul treisprezece, se oprește.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ce02": {
+  "hash": "e8135dbdc175ab5f",
+  "text": "Sigiliul e rupt. Ușa e deschisă. Lipsesc patru lăzi. Iar în trenul ăsta călătoreau zece jandarmi.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ce03": {
+  "hash": "4a0a386b3c7b7623",
+  "text": "Unde s-a deschis ușa? De la Brașov până aici, trenul oprise sau încetinise de vreo zece ori.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ce04": {
+  "hash": "311f42653ab87942",
+  "text": "Primul bănuit e mecanicul. Oprise în câmp, lângă o mașină. Dar el vindea motorină.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ce05": {
+  "hash": "5ca447e8587b1814",
+  "text": "Jandarmii spun că, la Rădulești, toate sigiliile erau întregi. Deci ușa s-a deschis după aceea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ce06": {
+  "hash": "3992836ca3b0835a",
+  "text": "Numai că lăzile apar în partea cealaltă. Lângă București. Trei dintre ele, într-o fântână secată.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ce07": {
+  "hash": "6d18f1ed1c8cc49a",
+  "text": "Iar pe acolo trenul trecuse înainte. Atunci, pe unde mersese cu ușa deschisă? Și cum de n-a văzut nimeni?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ce08": {
+  "hash": "f1da84e128eae89e",
+  "text": "Cine a luat lăzile? La răspunsul ăsta nu te-ai fi gândit.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ce09": {
+  "hash": "d9745fd63cbba17b",
+  "text": "Filmul întreg e pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
