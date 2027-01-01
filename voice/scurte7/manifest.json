@@ -46,5 +46,11 @@
   "text": "Ce s-a furat din clădirea aceea? Și s-a găsit tot? Filmul întreg e pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",
   "voice": "t4BC7dZYcd5rQUJlgolT",
   "model": "eleven_v4"
+ },
+ "cg11": {
+  "hash": "9982577546b41317",
+  "text": "Au furat dintr-o clădire păzită. Iar sigiliul, pe ușă, era întreg.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
  }
 }
