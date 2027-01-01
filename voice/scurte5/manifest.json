@@ -1,0 +1,20 @@
+{
+ "dn01": {
+  "hash": "5dba14d5a91f5b04",
+  "text": "A pus Dacia pe calea ferată și a fugit din România. Cu familia înăuntru.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "dn02": {
+  "hash": "e475e30353aa72ec",
+  "text": "Ca să stea pe șină, Daciei îi lipsesc doisprezece centimetri.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "dn03": {
+  "hash": "c0dc5a05eb3ccd2f",
+  "text": "Mai sunt cinci kilometri până la graniță. Ce s-a întâmplat acolo? Filmul întreg e deja pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
