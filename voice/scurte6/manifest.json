@@ -1,0 +1,20 @@
+{
+ "gd01": {
+  "hash": "0ef086149dfde3f8",
+  "text": "Gheorghe Gheorghiu-Dej. Conducea România și nu știa ce se pregătește în Cuba. Dar tu, cât știi despre insula asta?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "gd02": {
+  "hash": "b37d96bba4d421a7",
+  "text": "America îi plătește Cubei chirie pentru un colț de insulă. Patru mii optzeci și cinci de dolari. Pe an.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "gd03": {
+  "hash": "40171379860a9f7d",
+  "text": "Și ce legătură are România cu toate astea? Filmul întreg e deja pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
