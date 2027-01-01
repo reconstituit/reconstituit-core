@@ -150,3 +150,9 @@ TikTok: Sigiliul era rupt, iar în tren erau zece jandarmi. 🚂 Unde s-a deschi
 Instagram: „M-a stropit!” ✈️ Toți știau ce face avionul ăsta: stropește culturile. Pe 3 iulie 1980, la bord erau 20 de oameni care fugeau din România. Filmul întreg apare în curând pe YouTube, pe canalul Reconstituit. Linkul canalului e în bio. Abonează-te, ca să-l vezi printre primii! #romania #istorie #avion #documentar #povestireale
 Facebook: același text, cu https://www.youtube.com/@reconstituit în loc de „Linkul canalului e în bio”
 TikTok: Toți credeau că stropește culturile. ✈️ La bord erau 20 de oameni care fugeau din România. Filmul apare în curând pe YouTube. Caută: Reconstituit #romania #istorie #avion #documentar #povestireale
+
+## 29. DECE, „DE CE CUBA?” (filmul despre Cuba; cerut 1 ian 2027, 21:05), `scurte_final/ep003_de_ce_cuba.mp4`, 53 s. Avioanele 3D în prima scenă; fără bombe sau arme în imagine, voce, text. Nu se trimite la Promote pe TikTok (politician)
+Titlu YouTube: De ce a atacat Trump Cuba? Patru explicații #shorts (video asociat: filmul despre Cuba)
+Instagram: De ce a atacat Trump Cuba? 🇨🇺 Sunt patru explicații, iar una dintre ele a spus-o chiar el. Povestea începe însă mult mai devreme, tot noaptea, în portul Havanei. Filmul întreg e pe YouTube, pe canalul Reconstituit. Linkul e în bio. Abonează-te, ca să nu pierzi următoarea poveste! #cuba #istorie #documentar #havana #reconstituire
+Facebook: același text, cu https://youtu.be/Y6xY_lX9KQQ în loc de „Linkul e în bio”
+TikTok: De ce a atacat Trump Cuba? Patru explicații, pe scurt. 🇨🇺 Filmul întreg e pe YouTube. Caută: Reconstituit #cuba #istorie #documentar #havana #reconstituire

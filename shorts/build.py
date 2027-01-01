@@ -158,7 +158,7 @@ def draw(t,s,sid=""):
         for wd,l,xx_ in (("15","15 ANI",300),("12","12 ANI",780)):
             c=cue(s,wd)
             if t>=c-.03: punch(c-.03,t,xx_,520,.5); txt(wd,xx_,560,300,RED,ol=.09); txt("ANI",xx_,680,100,WH); C.restore()
-    if o.get("note") and (not o.get("na") or t>=cue(s,o["na"])): txt(o["note"],W/2,1560,46,WH,eo((t-(cue(s,o["na"]) if o.get("na") else s["t"]))/.25),f="Barlow Condensed",ol=.16)
+    if o.get("note") and not (o.get("nz") and t>=cue(s,o["nz"])) and (not o.get("na") or t>=cue(s,o["na"])): txt(o["note"],W/2,1560,46,WH,eo((t-(cue(s,o["na"]) if o.get("na") else s["t"]))/.25),f="Barlow Condensed",ol=.16)
     if o.get("end"):
         c=s["t"]+s["d"]-1.9
         if t>=c: ey=E.get("endy",390); punch(c,t,W/2,ey+10,.2); z=min(118,118*930/tw(E["end"][0],118)); txt(E["end"][0],W/2,ey,z,WH); z2=min(118,118*930/tw(E["end"][1],118)); txt(E["end"][1],W/2,ey+z2*1.25,z2,RED); C.restore()
@@ -167,8 +167,8 @@ def draw(t,s,sid=""):
         if a-.03<=q<b-.03 or (g==0 and -.05<q<a):
             ws=[s["tok"][i].upper() for i in G]
             if o.get("dlg"): ws[0]=("„" if g==0 else "")+ws[0]; ws[-1]+=("”" if g==len(s["G"])-1 else "")
-            z=112; full=" ".join(ws); z=min(z,z*930/tw(full,z)); x=W/2-tw(full,z)/2; k=1+.10*np.exp(-max(0,q-a+.03)*18); C.save(); C.translate(W/2,1300); C.scale(k,k); C.translate(-W/2,-1300)
-            for i,w in zip(G,ws): on=q>=s["T"][i]-.03 and (i+1>G[-1] or q<s["T"][i+1]-.03); txt(w,x,1330,z,ORG if on else WH,1,"l"); x+=tw(w+" ",z)
+            z=112; full=" ".join(ws); z=min(z,z*930/tw(full,z)); x=W/2-tw(full,z)/2; k=1+.10*np.exp(-max(0,q-a+.03)*18); yb=o["sy"][1] if o.get("sy") and sid==o["sy"][0] else 1330; C.save(); C.translate(W/2,yb-30); C.scale(k,k); C.translate(-W/2,30-yb)
+            for i,w in zip(G,ws): on=q>=s["T"][i]-.03 and (i+1>G[-1] or q<s["T"][i+1]-.03); txt(w,x,yb,z,ORG if on else WH,1,"l"); x+=tw(w+" ",z)
             C.restore(); break
 if len(sys.argv)>5:
     for v in sys.argv[5:]: cv2.imwrite(f"/tmp/st_{W_}_{float(v):05.1f}.jpg",frame(int(float(v)*FPS)))
