@@ -1,0 +1,14 @@
+{
+ "vn01": {
+  "hash": "ff3845ccc0997523",
+  "text": "A fugit din România cu un avion de stropit. La bord erau douăzeci de oameni. Apoi au sunat acasă, pe cine nu trebuia.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "vn02": {
+  "hash": "97767b1b359581e7",
+  "text": "Filmul întreg urmează să apară pe YouTube, pe canalul Reconstituit. Abonează-te, ca să afli când se postează!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
