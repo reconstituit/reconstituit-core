@@ -132,3 +132,10 @@ TikTok: Daciei îi lipseau 12 centimetri ca să stea pe șină. 🚗🛤️ Film
 **Titlu:** Gheorghe Gheorghiu-Dej nu știa ce se pregătește în Cuba #shorts
 **Descriere:** Mafia la Hotel Nacional, cecurile ținute într-un sertar, Fidel Castro la București și Ceaușescu la Havana. Ce legătură are România cu toate astea? Filmul întreg e pe canal: https://youtu.be/Y6xY_lX9KQQ — Abonează-te, ca să nu pierzi următoarea poveste. #romania #cuba #istorie
 Foto: Arhivele Naționale ale României, 1962; Casa Albă, 2016.
+
+## 26. SIGILIU, `ep001_sigiliul.mp4` (1 ian 2027, 18:10; YouTube, TikTok, Facebook, Instagram). Ciorogârla ca enigmă, fără arme. Copertă `coperte/SIGILIU.jpg`
+**YouTube, titlu:** Au intrat fără să rupă sigiliul. 76.000 de polițiști i-au căutat #shorts (video asociat: ep. 001)
+**YouTube, descriere:** Ianuarie 2009, o clădire păzită, într-o pădure de lângă București. Gardul e tăiat, lacătele au dispărut, dar sigiliul e întreg. Cine a intrat? Filmul întreg e pe canal: https://youtu.be/5kGdhE8_C9Q Abonează-te, ca să nu pierzi următoarea poveste. #romania #ciorogarla #documentar
+**Instagram:** Gardul era tăiat. Lacătele dispăruseră. Dar sigiliul de pe ușă era întreg. 🔍 76.000 de polițiști au plecat pe urmele hoților, iar răspunsul era deja într-o bază de date. Ce s-a furat din clădirea aceea? Filmul întreg e pe YouTube, pe canalul Reconstituit. Linkul e în bio. Abonează-te, ca să nu pierzi următoarea poveste! #romania #ciorogarla #documentar #cazreal #povestireale
+**Facebook:** același text, cu https://youtu.be/5kGdhE8_C9Q în loc de „Linkul e în bio”
+**TikTok:** Gardul era tăiat. Lacătele dispăruseră. Dar sigiliul era întreg. 🔍 Ce s-a furat din clădirea aceea? Filmul întreg e pe YouTube. Caută: Reconstituit #romania #ciorogarla #documentar #cazreal #povestireale
