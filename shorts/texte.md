@@ -119,3 +119,6 @@ Foto Fidel Castro: Warren K. Leffler, Library of Congress, 1959.
 ## 22. AN2D, `ep005_urmeaza.mp4` (1 ian 2027, 13:08; pentru Promote pe TikTok). Primul cadru = coperta `avion_a_fugit.jpg`, în mișcare (`shorts/primul_avion.py`)
 Instagram: A fugit din România cu un avion de stropit. La bord erau 20 de oameni. ✈️ Au zburat la câțiva metri de pământ, au trecut două granițe, apoi au sunat acasă pe cine nu trebuia. Filmul întreg urmează pe YouTube, pe canalul Reconstituit. Abonează-te, ca să afli când se postează! Link în bio. #romania #istorie #aviatie #documentar
 TikTok: A fugit din România cu un avion de stropit. La bord erau 20 de oameni. ✈️ Filmul întreg urmează pe YouTube. Caută: Reconstituit și abonează-te, ca să afli când se postează! #romania #istorie #aviatie #documentar
+
+## 23. DACIA pe Facebook (primul Reel al paginii, proprietarul, 1 ian 2027, 14:16), `ep006_povestea.mp4`
+Au pus Dacia pe calea ferată și au fugit din România. 🚗🛤️ 15 iulie 1988: după trenul spre Ungaria, pe aceleași șine, vine o Dacie cu o familie înăuntru. Un muncitor din Oradea a lucrat la ea 48 de zile. Filmul întreg apare în curând pe YouTube, pe canalul Reconstituit. Abonează-te, ca să afli când se postează: https://www.youtube.com/@reconstituit #dacia #romania #istorie #documentar
