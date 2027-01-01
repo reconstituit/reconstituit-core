@@ -1,0 +1,56 @@
+{
+ "X6": {
+  "hash": "e68c9cd1df6780bc",
+  "text": "[shouting, outraged] M-a stropit! Avionul ăla m-a stropit!",
+  "voice": "5asM3ZxsegvXfXI5vqKQ",
+  "model": "eleven_v4"
+ },
+ "ms01": {
+  "hash": "1efff0d2154e6b66",
+  "text": "Cine vedea avionul ăsta știa ce face. Stropește culturile. Pe asta s-a bazat și pilotul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ms02": {
+  "hash": "2edf4a5f052dd184",
+  "text": "Pe trei iulie, o mie nouă sute optzeci, la bord avea douăzeci de oameni. Fugeau din România.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ms03": {
+  "hash": "8f239996e417d28b",
+  "text": "Nu s-au ascuns. Au zburat la vedere, la câțiva metri de pământ, ca un avion aflat la muncă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ms04": {
+  "hash": "6c7c340d9eefebfd",
+  "text": "În Ungaria, oamenii de pe câmp ridicau mâna și îl salutau. Avioane la fel stropeau și la ei.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ms05": {
+  "hash": "f7a058d562e9d839",
+  "text": "Înăuntru mirosea a chimicale. Copiilor li se făcea rău. Iar benzina era pe terminate.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ms06": {
+  "hash": "f7258a7fcedb92ec",
+  "text": "În Austria, avionul s-a oprit într-un lan de porumb. Țăranii au alergat spre el. Nu știau cine e înăuntru.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ms07": {
+  "hash": "ca78c193139f21ae",
+  "text": "Iar acasă, în România, cineva îi dăduse deja de gol. Cine? Exact cine nu te aștepți.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "ms08": {
+  "hash": "d82f2093bff4b582",
+  "text": "Filmul întreg apare în curând pe YouTube, pe canalul Reconstituit. Abonează-te, ca să-l vezi printre primii!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
