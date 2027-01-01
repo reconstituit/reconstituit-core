@@ -1,0 +1,44 @@
+{
+ "kb01": {
+  "hash": "795773c25e673c5d",
+  "text": "Patru avioane, în noapte. La capătul drumului, Cuba. Ordinul l-a dat Donald Trump. De ce?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "kb02": {
+  "hash": "518c278031b6ae77",
+  "text": "Explicația lui: la Havana se construia ceva care putea zbura până în America. Până în Florida sunt doar o sută cincizeci de kilometri.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "kb03": {
+  "hash": "c80620d13de3afa0",
+  "text": "Numai că doi politicieni americani, informați chiar de guvern, spun că n-au văzut niciun pericol iminent. Iar Havana neagă totul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "kb04": {
+  "hash": "f2468fe4af191789",
+  "text": "A doua explicație: presiunea. Din ianuarie, insula rămâne fără petrol. Apoi, fără lumină. Iar liderilor li s-ar fi oferit exilul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "kb05": {
+  "hash": "ca4b2b036aa6d795",
+  "text": "A treia: Trump vrea alt regim la Havana. Asta a spus-o chiar el.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "kb06": {
+  "hash": "0fec647d4f3a738b",
+  "text": "A patra vine de la adversarii lui: că voia să pară puternic. E o acuzație, nu o dovadă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "kb07": {
+  "hash": "8aa62e39e235683f",
+  "text": "Care e cea adevărată? Poate mai multe deodată. Dar povestea începe mult mai devreme. Tot noaptea, tot în portul Havanei.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
