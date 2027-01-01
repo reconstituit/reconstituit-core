@@ -127,3 +127,8 @@ Au pus Dacia pe calea ferată și au fugit din România. 🚗🛤️ 15 iulie 19
 Instagram: Daciei îi lipseau 12 centimetri ca să stea pe șină. 🚗🛤️ A lucrat la ea 48 de zile, apoi și-a urcat familia și a pornit spre graniță. Ce s-a întâmplat pe ultimii 5 kilometri? Filmul întreg e pe YouTube, pe canalul Reconstituit: „Au fugit din România comunistă”. Linkul e în bio. Abonează-te, ca să nu pierzi următoarea poveste! #dacia #romania #istorie #documentar #povestireale
 Facebook: același text, fără „Linkul e în bio”, cu https://youtu.be/wV1s7MRznMQ
 TikTok: Daciei îi lipseau 12 centimetri ca să stea pe șină. 🚗🛤️ Filmul întreg e pe YouTube. Caută: Reconstituit, „Au fugit din România comunistă” #dacia #romania #istorie #documentar #povestireale
+
+## 25. DEJNUME, `ep003_gheorghiu_dej_povestea_cubei.mp4` (1 ian 2027, 16:48; YouTube). Secvențe din film nefolosite în alte Short-uri; fără arme. Copertă `coperte/DEJNUME.jpg`
+**Titlu:** Gheorghe Gheorghiu-Dej nu știa ce se pregătește în Cuba #shorts
+**Descriere:** Mafia la Hotel Nacional, cecurile ținute într-un sertar, Fidel Castro la București și Ceaușescu la Havana. Ce legătură are România cu toate astea? Filmul întreg e pe canal: https://youtu.be/Y6xY_lX9KQQ — Abonează-te, ca să nu pierzi următoarea poveste. #romania #cuba #istorie
+Foto: Arhivele Naționale ale României, 1962; Casa Albă, 2016.

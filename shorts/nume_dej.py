@@ -10,6 +10,6 @@ low=1-.45*np.clip((np.linspace(0,1,H)[:,None,None]-.42)/.12,0,1)
 for i in range(N):
     u=i/(N-1); d=min(1,(i+8)/22); f=warm*m+(cold*d+g*(1-d))*(1-m); k=H/im.shape[0]*(1.04+.14*u); cx,cy=(318-8*u)*s,(330-10*u)*s
     ty=min(0,max(H-im.shape[0]*k,H/2-cy*k)); q=cv2.warpAffine(f,np.float32([[k,0,W/2-cx*k],[0,k,ty]]),(W,H),flags=cv2.INTER_LANCZOS4,borderMode=cv2.BORDER_REPLICATE)*low
-    Q=Image.fromarray(q.clip(0,255).astype(np.uint8)[...,::-1].copy()); C0=Q.copy(); a=np.asarray(scrie(Q,[("GHEORGHE",200,WH),("GHEORGHIU-DEJ",190,RD)],860)); p.stdin.write(a.tobytes())
+    Q=Image.fromarray(q.clip(0,255).astype(np.uint8)[...,::-1].copy()); C0=Q.copy(); a=np.asarray(Q); p.stdin.write(a.tobytes())
     if CV and i==70: scrie(C0,[("GHEORGHE",215,WH),("GHEORGHIU-DEJ",195,RD),("ȘI POVESTEA CUBEI",125,WH)],980).save(CV,quality=95)
 p.stdin.close(); p.wait()
