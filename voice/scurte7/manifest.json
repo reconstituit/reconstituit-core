@@ -1,0 +1,50 @@
+{
+ "cg01": {
+  "hash": "f8f6b4e591fcf05f",
+  "text": "Au furat dintr-o clădire păzită. Iar sigiliul de pe ușă a rămas întreg.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cg02": {
+  "hash": "6df4b2226d7b1da0",
+  "text": "Ianuarie două mii nouă, o pădure de lângă București. Gardul e tăiat. Lacătele au dispărut. Singurul bec e ars.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cg03": {
+  "hash": "15c6d2db202e03e6",
+  "text": "Pe urmele hoților pleacă șaptezeci și șase de mii de polițiști. Verifică aproape șase sute cincizeci de mii de oameni. Nimic.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cg04": {
+  "hash": "398fa8942a4a814b",
+  "text": "Așa că bănuiala cade pe cei dinăuntru. Trei sunt arestați. Unul e fochistul. Omul de la cazane.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cg05": {
+  "hash": "4ed939533673e9bc",
+  "text": "Dar, în laborator, o urmă nu se potrivește cu nimeni. Cineva fusese acolo. Și nimeni nu știa cine.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cg06": {
+  "hash": "1a83dab8c2596280",
+  "text": "Aproape un an mai târziu, poliția ajunge la alți oameni. Unul dintre hoți era deja în baza națională de date genetice. Pentru o tâlhărie.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cg07": {
+  "hash": "776d38485ae28eb9",
+  "text": "Crezi că fochistul scapă? Nu. Un tribunal îl condamnă pentru furt. Abia după opt luni, e achitat.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "cg08": {
+  "hash": "b6cc1741abc8e5d9",
+  "text": "Ce s-a furat din clădirea aceea? Și s-a găsit tot? Filmul întreg e pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
