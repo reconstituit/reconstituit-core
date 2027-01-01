@@ -308,3 +308,17 @@ DACIA2=dict(name="dacia_e_pe_youtube",speed=1.06,music="heist",head=("DACIA","PE
 ("e6e10",0,99,"Din clipa asta nu mai poate întoarce. Nu mai poate vira.",[("d_pe_linie2",(.68,.66),1.0,1.04,1.0),("d_sina_fuge",.52,1.0,1.0,1.0,"mai#2")],{}),
 ("dn03",0,99,"Mai sunt 5 kilometri până la graniță. Ce s-a întâmplat acolo? Filmul întreg e deja pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",[("d_langa_v",.5,1.0,1.03,1.0,None,.3),("d_foisor_v",.5,1.0,1.04,1.0,"Ce",.8),("card",.5,1.0,1.05,1.0,"Filmul",0.),("d_final_v",.5,1.0,1.04,1.0,"Abonează-te",.6)],{"end":1}),
 ],sfx=[("pe_sina","d_fata",0,-24),("polizor","r6_soapte",0,-27),("hammer_crate","f_lumina",.3,-31),("night_crickets","d_drum",0,-29),("cric","f_cric",0,-28),("train_ride","d_astept_v",.4,-19),("pe_sina","d_sina_fuge",0,-23),("pe_sina","d_langa_v",0,-24)])
+# 1 ian 2027, 16:48 (proprietarul): secvențe din filmul despre Cuba, diferite de ce s-a postat; primul cadru = Gheorghiu-Dej, cu numele mare; fără arme; pentru YouTube
+DEJNUME=dict(name="dej_povestea_cubei",speed=1.08,music="memory_piano",end=("FILMUL E PE CANAL","ABONEAZĂ-TE!"),src={"dej2":"FOTO: ARHIVELE NAȚIONALE ALE ROMÂNIEI, 1962","obama16b":"FOTO: CASA ALBĂ, 22 MARTIE 2016","card":"FILMUL COMPLET, PE CANAL"},seg=[
+("gd01",0,99,"Gheorghe Gheorghiu-Dej. Conducea România și nu știa ce se pregătește în Cuba. Dar tu, cât știi despre insula asta?",[("dej2",.5,1.0,1.0,1.0),("c03_02",(.78,.60),1.0,1.04,1.0,"Dar")],{}),
+("c04_01",0,99,"Crăciunul lui 1946. La Hotel Nacional sosesc niște domni foarte bine îmbrăcați.",[("c04_01",(.25,.62),1.0,1.04,1.0),("n_palarii",.34,1.0,1.05,1.0,"niște")],{"tag":"HAVANA"}),
+("c04_02",0,99,"Sunt șefii mafiei americane. Au venit să împartă banii.",[("c04_02",(.35,.72),1.0,1.04,1.0)],{}),
+("gd04",0,99,"America plătește chirie în Cuba, pentru un colț de insulă. 4.085 de dolari. Pe an.",[("n_cec",.50,1.0,1.05,1.0),("d_chair",(.30,.62),1.0,1.03,1.0,"4.085")],{"big":("4.085 $","PE AN","4.085")}),
+("c02_14",8,99,"După Revoluție, Cuba a încasat unul singur. Din greșeală, spunea Fidel Castro.",[("c02_14",(.50,.36),1.0,1.04,1.0)],{}),
+("c02_15",0,99,"Pe celelalte le ținea într-un sertar.",[("c02_15",(.48,.60),1.0,1.05,1.0,None,.1)],{}),
+("c09_01",0,99,"Mai 1972. Pe aeroportul din București coboară Fidel Castro.",[("c09_01",(.42,.74),1.0,1.04,1.0)],{"tag":"BUCUREȘTI"}),
+("c09_03",0,99,"Anul următor, Ceaușescu se duce el la Havana. Primește o medalie.",[("n_escorta",(.35,.62),1.0,1.04,1.0),("c09_03",.50,1.0,1.06,1.0,"Primește")],{"tag":"HAVANA, 1973"}),
+("c11_06",0,99,"În vara lui 94, oamenii pun pe apă orice plutește. Uși. Butoaie. Anvelope.",[("n_pluta",.58,1.0,1.04,1.0),("c11_06",(.35,.52),1.0,1.04,1.0,"Uși")],{"tag":"1994"}),
+("c13_06",0,99,"Vine chiar el la Havana. Primul președinte american după aproape 90 de ani.",[("obama16b",.5,1.0,1.0,1.0)],{"tag":"BARACK OBAMA, 2016"}),
+("gd03",0,99,"Și ce legătură are România cu toate astea? Filmul întreg e deja pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",[("n_vapor_ro",(.40,.66),1.0,1.04,1.0),("card",.5,1.0,1.0,1.0,"Filmul"),("n_malecon_auto",(.25,.42),1.0,1.04,1.0,"Abonează-te")],{"end":1}),
+],sfx=[("van_pass","c04_01",0,-30),("rain_soft","n_palarii",0,-29),("tick","c04_02",.2,-28),("paper","n_cec",.3,-29),("paper","c02_14",.2,-28),("cabinet","c02_15",.1,-26),("rain_soft","c09_01",0,-31),("car_gravel","n_malecon_auto",0,-31)])
