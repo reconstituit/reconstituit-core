@@ -122,3 +122,8 @@ TikTok: A fugit din România cu un avion de stropit. La bord erau 20 de oameni. 
 
 ## 23. DACIA pe Facebook (primul Reel al paginii, proprietarul, 1 ian 2027, 14:16), `ep006_povestea.mp4`
 Au pus Dacia pe calea ferată și au fugit din România. 🚗🛤️ 15 iulie 1988: după trenul spre Ungaria, pe aceleași șine, vine o Dacie cu o familie înăuntru. Un muncitor din Oradea a lucrat la ea 48 de zile. Filmul întreg apare în curând pe YouTube, pe canalul Reconstituit. Abonează-te, ca să afli când se postează: https://www.youtube.com/@reconstituit #dacia #romania #istorie #documentar
+
+## 24. DACIA2, `ep006_e_pe_youtube.mp4` (1 ian 2027, 15:40): anunță că filmul e pe YouTube. Copertă `coperte/DACIA2.jpg`
+Instagram: Daciei îi lipseau 12 centimetri ca să stea pe șină. 🚗🛤️ A lucrat la ea 48 de zile, apoi și-a urcat familia și a pornit spre graniță. Ce s-a întâmplat pe ultimii 5 kilometri? Filmul întreg e pe YouTube, pe canalul Reconstituit: „Au fugit din România comunistă”. Linkul e în bio. Abonează-te, ca să nu pierzi următoarea poveste! #dacia #romania #istorie #documentar #povestireale
+Facebook: același text, fără „Linkul e în bio”, cu https://youtu.be/wV1s7MRznMQ
+TikTok: Daciei îi lipseau 12 centimetri ca să stea pe șină. 🚗🛤️ Filmul întreg e pe YouTube. Caută: Reconstituit, „Au fugit din România comunistă” #dacia #romania #istorie #documentar #povestireale

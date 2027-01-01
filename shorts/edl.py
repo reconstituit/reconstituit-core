@@ -295,3 +295,16 @@ AN2D=dict(name="an2_urmeaza",speed=1.07,music="heist",raw=("an2_primul",),end=("
 ("e5h19",0,99,"Erau chiar vecinii care sunaseră la Miliție.",[("r5_receptor_jos",(.42,.52),1.0,1.05,1.0)],{}),
 ("vn02",0,99,"Filmul întreg urmează să apară pe YouTube, pe canalul Reconstituit. Abonează-te, ca să afli când se postează!",[("m_an2_razant_v",.5,1.0,1.04,1.0,None,.6),("m_an2_sus_v",.5,1.0,1.04,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("motor_vechi","an2_primul",0,-27),("phone_line","h18_cabina",.2,-31),("phone_line","d02_umbra",0,-32),("train_ride","m_an2_cabluri_v",0,-32),("steps_leaves","m_an2_porumb_v",.6,-28),("cell_door","r5_receptor_jos",.6,-29)])
+# 1 ian 2027, 15:40 (proprietarul): Dacia, clipul care anunță că filmul e deja pe YouTube; altă poveste decât DACIA: cum a făcut-o
+DACIA2=dict(name="dacia_e_pe_youtube",speed=1.06,music="heist",head=("DACIA","PE CALEA FERATĂ"),end=("FILMUL E PE YOUTUBE","CAUTĂ: RECONSTITUIT"),src={"card":"FILMUL COMPLET, PE YOUTUBE"},seg=[
+("dn01",0,99,"A pus Dacia pe calea ferată și a fugit din România. Cu familia înăuntru.",[("d_fata",(.47,.49),1.0,1.0,1.0,None,.1),("trei",.5,1.0,1.0,1.0,"Cu",0.)],{}),
+("dn02",0,99,"Ca să stea pe șină, Daciei îi lipsesc 12 centimetri.",[("d_ecart",(.31,.34),1.0,1.0,1.0,None,.3)],{"big":("12 CM","ÎI LIPSESC","12")}),
+("e6c08",0,99,"Face rost de 4 jenți. Le taie și le modifică, până calcă exact pe șină.",[("patru",.5,1.0,1.0,1.0),("r6_soapte",.42,1.0,1.05,1.0,"Le"),("d_banda2",.60,1.0,1.04,1.0,"calcă")],{}),
+("e6d01",0,99,"Lucrează 48 de zile.",[("f_lumina",.5,1.0,1.0,1.0)],{"tag":"ORADEA, 1988"}),
+("e6d02",0,99,"Din stradă, putea fi orice om care își repară Dacia. Pe atunci, toți și-o reparau.",[("f_strada",.5,1.0,1.0,1.0),("r6_capote",(.36,.42),1.0,1.04,1.0,"Pe")],{}),
+("e6e03",0,99,"Ajung la trecere. El stinge farurile.",[("d_drum",(.44,.48),1.0,1.0,1.0,None,1.35),("d_astept2",.50,1.0,1.0,1.0,"stinge")],{"tag":"15 IULIE, NOAPTEA"}),
+("e6e04",0,99,"Patru roți de schimbat. Pe întuneric. Fără să scape o cheie.",[("f_cheie",.5,1.0,1.0,1.0),("f_cric",.5,1.0,1.0,1.0,"Fără")],{}),
+("e6e07",0,99,"Trenul 313. Trece la câțiva metri de ei.",[("d_astept_v",.5,1.0,1.03,1.0,None,.6)],{}),
+("e6e10",0,99,"Din clipa asta nu mai poate întoarce. Nu mai poate vira.",[("d_pe_linie2",(.68,.66),1.0,1.04,1.0),("d_sina_fuge",.52,1.0,1.0,1.0,"mai#2")],{}),
+("dn03",0,99,"Mai sunt 5 kilometri până la graniță. Ce s-a întâmplat acolo? Filmul întreg e deja pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",[("d_langa_v",.5,1.0,1.03,1.0,None,.3),("d_foisor_v",.5,1.0,1.04,1.0,"Ce",.8),("card",.5,1.0,1.05,1.0,"Filmul",0.),("d_final_v",.5,1.0,1.04,1.0,"Abonează-te",.6)],{"end":1}),
+],sfx=[("pe_sina","d_fata",0,-24),("polizor","r6_soapte",0,-27),("hammer_crate","f_lumina",.3,-31),("night_crickets","d_drum",0,-29),("cric","f_cric",0,-28),("train_ride","d_astept_v",.4,-19),("pe_sina","d_sina_fuge",0,-23),("pe_sina","d_langa_v",0,-24)])
