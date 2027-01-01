@@ -139,3 +139,14 @@ Foto: Arhivele Naționale ale României, 1962; Casa Albă, 2016.
 **Instagram:** Gardul era tăiat. Lacătele dispăruseră. Dar sigiliul de pe ușă era întreg. 🔍 76.000 de polițiști au plecat pe urmele hoților, iar răspunsul era deja într-o bază de date. Ce s-a furat din clădirea aceea? Filmul întreg e pe YouTube, pe canalul Reconstituit. Linkul e în bio. Abonează-te, ca să nu pierzi următoarea poveste! #romania #ciorogarla #documentar #cazreal #povestireale
 **Facebook:** același text, cu https://youtu.be/5kGdhE8_C9Q în loc de „Linkul e în bio”
 **TikTok:** Gardul era tăiat. Lacătele dispăruseră. Dar sigiliul era întreg. 🔍 Ce s-a furat din clădirea aceea? Filmul întreg e pe YouTube. Caută: Reconstituit #romania #ciorogarla #documentar #cazreal #povestireale
+
+## 27. CEFERIST, „E RUPT!” (ep. 002; cerut 1 ian 2027, 19:58), `scurte_final/ep002_ceferistul.mp4`, 56 s, fără arme
+Titlu YouTube: Sigiliul era rupt. Zece jandarmi păzeau trenul #shorts
+Instagram: „E rupt! Veniți repede!” 🚂 Iulie 2011. La vagonul 13, sigiliul e rupt, ușa e deschisă și lipsesc patru lăzi. În tren călătoreau zece jandarmi. Unde s-a deschis ușa? Filmul întreg e pe YouTube, pe canalul Reconstituit. Linkul e în bio. Abonează-te, ca să nu pierzi următoarea poveste! #romania #tren #cfr #documentar #cazreal
+Facebook: același text, cu https://youtu.be/YzIQJ-E-KVM în loc de „Linkul e în bio”
+TikTok: Sigiliul era rupt, iar în tren erau zece jandarmi. 🚂 Unde s-a deschis ușa? Filmul întreg e pe YouTube. Caută: Reconstituit #romania #tren #cfr #documentar #cazreal
+
+## 28. STROPIT, „M-A STROPIT!” (ep. 005; cerut 1 ian 2027, 20:07), `scurte_final/ep005_m_a_stropit.mp4`, 49 s, fără arme. Filmul e unlisted: textul spune „în curând”
+Instagram: „M-a stropit!” ✈️ Toți știau ce face avionul ăsta: stropește culturile. Pe 3 iulie 1980, la bord erau 20 de oameni care fugeau din România. Filmul întreg apare în curând pe YouTube, pe canalul Reconstituit. Linkul canalului e în bio. Abonează-te, ca să-l vezi printre primii! #romania #istorie #avion #documentar #povestireale
+Facebook: același text, cu https://www.youtube.com/@reconstituit în loc de „Linkul canalului e în bio”
+TikTok: Toți credeau că stropește culturile. ✈️ La bord erau 20 de oameni care fugeau din România. Filmul apare în curând pe YouTube. Caută: Reconstituit #romania #istorie #avion #documentar #povestireale
