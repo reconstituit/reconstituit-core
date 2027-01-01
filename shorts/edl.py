@@ -265,3 +265,17 @@ CEAUC=dict(name="ceausescu_stuful",endy=840,speed=1.05,music="memory_piano",head
 ("cq3",0,99,"Cum a ajuns acolo?",[("p_acop",(.50,.55),1.0,1.03,1.0)],{}),
 ("cta",0,99,CTA,[("d07_pantofi",.5,1.0,1.0,1.0),("t_autostop",.5,1.0,1.0,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("sack","p_stuf_v",.6,-29),("wind_forest","r7_vulpe",0,-29),("steps_leaves","h06_camp",.1,-29),("night_crickets","p_faruri_v",0,-32),("steel_door","i03_umbra",.2,-28)])
+
+# Cerut de proprietar (1 ian 2027, 12:12): rezumatul filmului despre Cuba, fără nicio armă (TikTok); filmul e deja public
+PLATIT=dict(name="n_au_platit",speed=1.07,music="vault_run",head=("N-AU PLĂTIT!","ROMÂNIA ȘI CUBA"),end=("FILMUL E PE YOUTUBE","CAUTĂ: RECONSTITUIT"),src={"castro59b":"FOTO: WARREN K. LEFFLER, LIBRARY OF CONGRESS, 1959","card":"FILMUL COMPLET, PE YOUTUBE"},seg=[
+("np01",0,99,"N-au plătit! România a băgat bani într-o uzină din Cuba. N-a pornit niciodată.",[("striga",.5,1.0,1.0,1.0),("m_uzina_ruina_v",.5,1.0,1.05,1.0,"N-a",.3)],{}),
+("np02",0,99,"În 1972, Ceaușescu îl plimbă pe Fidel Castro prin fabrici. Vrea nichel.",[("c09_02",(.66,.74),1.0,1.04,1.0),("n_nichel",.50,1.0,1.05,1.0,"Vrea")],{"tag":"1972"}),
+("c09_04",1,99,"În 1975 semnează. Noi ajutăm Cuba să facă nichel. Cuba ne plătește cu nichel.",[("n_semnare75",.50,1.0,1.05,1.0),("n_ambalare",.42,1.0,1.04,1.0,"Noi"),("c09_04",.45,1.0,1.04,1.0,"Cuba#2")],{}),
+("td04",0,99,"Din nichel, n-am găsit nicio urmă. A rămas datoria: 1 miliard 741 de milioane de ruble transferabile.",[("dt_nisip",.5,1.0,1.05,1.0),("dt_teanc",.5,1.0,1.05,1.0,"A"),("v1_seif",.5,1.0,1.06,1.0,"de#2")],{"big":("1.741.000.000","RUBLE TRANSFERABILE","1")}),
+("np03",0,99,"Dar de ce au atacat americanii Cuba?",[("e_window",.55,1.0,1.06,1.0)],{}),
+("c04_15",0,99,"Fidel Castro ia puterea. Apoi ia și firmele americane. Hoteluri, rafinării, nichel. Aproape 2 miliarde de dolari.",[("castro59b",.5,1.0,1.0,1.0),("c04_15",(.30,.45),1.0,1.04,1.0,"Apoi"),("n_bancnote",.55,1.0,1.05,1.0,"Aproape")],{"tag":"1959"}),
+("np04",0,99,"America îi taie comerțul. Pentru mai bine de 60 de ani.",[("f_chain",.38,1.0,1.05,1.0)],{}),
+("np05",0,99,"În ianuarie 2026, insula rămâne și fără petrolul din Venezuela. Iar în decembrie, americanii atacă portul Havana.",[("b_tanker",(.70,.80),1.0,1.04,1.0),("d_storm",(.62,.70),1.0,1.05,1.0,"Iar")],{"tag":"2026"}),
+("c17_11",0,99,"Trump spune că a oprit un pericol. Cuba, că pericolul a fost inventat.",[("n_tv26",(.18,.32),1.0,1.04,1.0),("d_guard",(.28,.40),1.0,1.04,1.0,"Cuba")],{}),
+("np06",0,99,"Cine are dreptate? Și unde sunt banii noștri? Filmul întreg e deja pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",[("c18_10",.48,1.0,1.04,1.0),("m_uzina_ruina3_v",.5,1.0,1.04,1.0,"Și"),("card",.5,1.0,1.0,1.0,"Filmul"),("m_uzina_ruina4_v",.5,1.0,1.04,1.0,"Abonează-te")],{"end":1}),
+],sfx=[("steel_door","v1_seif",.2,-28),("sack","dt_nisip",0,-30),("money","dt_teanc",.1,-30),("cell_door","f_chain",.3,-29),("rain_soft","d_storm",0,-27)])

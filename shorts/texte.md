@@ -108,3 +108,10 @@ Text: O Dacie acoperită cu stuf, fețe de pernă la geamuri și un vulpoi la tr
 #romania #istorie #dacia #comunism #documentar
 
 Coperta avionului, cerută 23:51: `coperte/avion_a_fugit.jpg`.
+
+## 21. „N-au plătit” (EDL `PLATIT`, 1 ian 2027; YouTube, Instagram, TikTok; fără arme). Copertă `coperte/PLATIT.jpg`
+**YouTube, titlu:** N-au plătit! Ce a pierdut România în Cuba #shorts
+**YouTube, descriere:** România a băgat bani într-o uzină de nichel din Cuba. N-a pornit niciodată, iar datoria a rămas: 1,741 miliarde de ruble transferabile. Și de ce au atacat americanii Cuba? Filmul întreg e deja pe canal: https://youtu.be/Y6xY_lX9KQQ — Abonează-te, ca să nu pierzi următoarea poveste. #cuba #romania #istorie
+Foto Fidel Castro: Warren K. Leffler, Library of Congress, 1959.
+**Instagram:** România a băgat bani într-o uzină din Cuba. N-a pornit niciodată, iar banii nu s-au mai întors. 🇷🇴🇨🇺 Ce a căutat Ceaușescu acolo și de ce au atacat americanii insula? Filmul întreg e deja pe YouTube, pe canalul Reconstituit: „De ce au atacat americanii Cuba”. Link în bio. Abonează-te! #istorie #romania #cuba #ceausescu #documentar
+**TikTok:** România a băgat bani într-o uzină din Cuba. N-a pornit niciodată. 💸 Filmul întreg e deja pe YouTube. Caută: Reconstituit #istorie #romania #cuba #ceausescu #documentar
