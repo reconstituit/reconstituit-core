@@ -115,3 +115,7 @@ Coperta avionului, cerută 23:51: `coperte/avion_a_fugit.jpg`.
 Foto Fidel Castro: Warren K. Leffler, Library of Congress, 1959.
 **Instagram:** România a băgat bani într-o uzină din Cuba. N-a pornit niciodată, iar banii nu s-au mai întors. 🇷🇴🇨🇺 Ce a căutat Ceaușescu acolo și de ce au atacat americanii insula? Filmul întreg e deja pe YouTube, pe canalul Reconstituit: „De ce au atacat americanii Cuba”. Link în bio. Abonează-te! #istorie #romania #cuba #ceausescu #documentar
 **TikTok:** România a băgat bani într-o uzină din Cuba. N-a pornit niciodată. 💸 Filmul întreg e deja pe YouTube. Caută: Reconstituit #istorie #romania #cuba #ceausescu #documentar
+
+## 22. AN2D, `ep005_urmeaza.mp4` (1 ian 2027, 13:08; pentru Promote pe TikTok). Primul cadru = coperta `avion_a_fugit.jpg`, în mișcare (`shorts/primul_avion.py`)
+Instagram: A fugit din România cu un avion de stropit. La bord erau 20 de oameni. ✈️ Au zburat la câțiva metri de pământ, au trecut două granițe, apoi au sunat acasă pe cine nu trebuia. Filmul întreg urmează pe YouTube, pe canalul Reconstituit. Abonează-te, ca să afli când se postează! Link în bio. #romania #istorie #aviatie #documentar
+TikTok: A fugit din România cu un avion de stropit. La bord erau 20 de oameni. ✈️ Filmul întreg urmează pe YouTube. Caută: Reconstituit și abonează-te, ca să afli când se postează! #romania #istorie #aviatie #documentar

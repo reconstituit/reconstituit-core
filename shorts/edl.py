@@ -279,3 +279,19 @@ PLATIT=dict(name="n_au_platit",speed=1.07,music="vault_run",head=("N-AU PLĂTIT!
 ("c17_11",0,99,"Trump spune că a oprit un pericol. Cuba, că pericolul a fost inventat.",[("n_tv26",(.18,.32),1.0,1.04,1.0),("d_guard",(.28,.40),1.0,1.04,1.0,"Cuba")],{}),
 ("np06",0,99,"Cine are dreptate? Și unde sunt banii noștri? Filmul întreg e deja pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!",[("c18_10",.48,1.0,1.04,1.0),("m_uzina_ruina3_v",.5,1.0,1.04,1.0,"Și"),("card",.5,1.0,1.0,1.0,"Filmul"),("m_uzina_ruina4_v",.5,1.0,1.04,1.0,"Abonează-te")],{"end":1}),
 ],sfx=[("steel_door","v1_seif",.2,-28),("sack","dt_nisip",0,-30),("money","dt_teanc",.1,-30),("cell_door","f_chain",.3,-29),("rain_soft","d_storm",0,-27)])
+# 1 ian 2027, 13:08 (proprietarul): avionul zboară din primul cadru, apoi povestea; filmul urmează, abonează-te ca să afli când apare
+AN2D=dict(name="an2_urmeaza",speed=1.07,music="heist",raw=("an2_primul",),end=("URMEAZĂ PE YOUTUBE","CAUTĂ: RECONSTITUIT"),seg=[
+("vn01",0,99,"A fugit din România cu un avion de stropit. La bord erau 20 de oameni. Apoi au sunat acasă, pe cine nu trebuia.",[("an2_primul",.5,1.0,1.0,1.0,None,.3),("h18_cabina",(.62,.68),1.0,1.05,1.0,"Apoi")],{}),
+("e5d01",0,99,"E două noaptea. La Reșița, un vecin ridică telefonul.",[("d01_disc",(.62,.70),1.0,1.04,1.0)],{"tag":"3 IULIE 1980"}),
+("e5d02",0,99,"Spune Miliției că familia de alături pregătește o fugă.",[("d02_umbra",.56,1.0,1.05,1.0)],{}),
+("e5a02",0,99,"În avionul ăsta sunt 5 scaune. Urcă 20 de oameni.",[("a02_urca",(.42,.52),1.0,1.04,1.0)],{"tag":"LÂNGĂ ARAD"}),
+("e5e01",0,99,"6:55. Motorul s-a înecat de trei ori. A patra oară, prinde.",[("m_an2_porn_v",.5,1.0,1.04,1.0)],{}),
+("e5f01",0,99,"Radarul vede ce zboară sus. Așa că Aurel zboară jos. Foarte jos.",[("m_an2_peste_v",.5,1.0,1.04,1.0),("m_an2_umbra_v",.5,1.0,1.04,1.0,"Așa",.2)],{}),
+("e5f02",0,99,"5 metri. 10. Cât un bloc cu 3 etaje.",[("m_an2_cabluri_v",.5,1.0,1.03,1.0,None,.3)],{"big":("5 METRI","DEASUPRA PĂMÂNTULUI","5")}),
+("e5h01",0,99,"Trec și a doua graniță. Acum trebuie doar să coboare.",[("h02_dealuri",(.42,.62),1.0,1.04,1.0)],{"tag":"AUSTRIA"}),
+("e5h05",0,99,"Acul benzinei se lasă spre zero.",[("h05_zero",(.60,.80),1.0,1.05,1.0)],{}),
+("e5h09",0,99,"Roțile ating. Avionul alunecă, intră în porumb și aproape se răstoarnă.",[("m_an2_porumb_v",.5,1.0,1.03,1.0,None,.2)],{}),
+("e5h18",0,99,"Una dintre familii dă un telefon în România, unor vecini, prieteni buni. Să le spună că au ajuns cu bine.",[("r5_telefon_hol",(.62,.66),1.0,1.04,1.0),("r5_geam_mat",.48,1.0,1.04,1.0,"unor")],{}),
+("e5h19",0,99,"Erau chiar vecinii care sunaseră la Miliție.",[("r5_receptor_jos",(.42,.52),1.0,1.05,1.0)],{}),
+("vn02",0,99,"Filmul întreg urmează să apară pe YouTube, pe canalul Reconstituit. Abonează-te, ca să afli când se postează!",[("m_an2_razant_v",.5,1.0,1.04,1.0,None,.6),("m_an2_sus_v",.5,1.0,1.04,1.0,"Abonează-te")],{"end":1}),
+],sfx=[("motor_vechi","an2_primul",0,-27),("phone_line","h18_cabina",.2,-31),("phone_line","d02_umbra",0,-32),("train_ride","m_an2_cabluri_v",0,-32),("steps_leaves","m_an2_porumb_v",.6,-28),("cell_door","r5_receptor_jos",.6,-29)])

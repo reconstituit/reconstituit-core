@@ -139,13 +139,14 @@ def frame(n):
     s,j=cache["s"]; u=(t-x["a"])/(x["b"]-x["a"]); X=x["x"] if not isinstance(x["x"],tuple) else x["x"][0]+(x["x"][1]-x["x"][0])*(3*u*u-2*u**3); z=(x["z0"]+(x["z1"]-x["z0"])*u)*(1+.09*np.exp(-(t-x["a"])*15)*(i>0)); hit=min((t-c for c in HIT if t>=c),default=9)
     im=s[min(len(s)-1,int(((t-x["a"])*x["rt"]+x["ss"])*j))]; cx=X*im.shape[1]
     h,w=im.shape[:2]; ch=h/z; cw=ch*W/H; cx=min(max(cx,cw/2),w-cw/2); cy=h*(x["y"] or (.5 if z<1.3 else .47)); cy=min(max(cy,ch/2),h-ch/2); sh=9*np.exp(-hit*9); dx,dy=sh*np.sin(t*91),sh*np.cos(t*77); k=H/ch
+    if x["id"] in E.get("raw",()): return cv2.resize(im,(W,H))
     f=cv2.warpAffine(im,np.float32([[k,0,W/2-cx*k+dx],[0,k,H/2-cy*k+dy]]),(W,H),flags=cv2.INTER_AREA if k<1 else cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT); f=cv2.LUT(f,LUT); f=cv2.multiply(f,VG,scale=1/255)
     if hit<.12 and t>.2: f=cv2.convertScaleAbs(f,alpha=1+.4*(1-hit/.12),beta=14*(1-hit/.12))
     g=n%6; f=cv2.subtract(cv2.add(f,GP[g]),GM[g])
     C.save(); C.set_operator(cairo.OPERATOR_CLEAR); C.paint(); C.restore(); C.set_operator(cairo.OPERATOR_OVER); draw(t,x["seg"],x["id"]); surf.flush(); a=BUF[...,3]; al=cv2.merge([255-a]*3); return cv2.add(cv2.multiply(f,al,scale=1/255),cv2.cvtColor(BUF,cv2.COLOR_BGRA2BGR))
 def draw(t,s,sid=""):
     o=s["o"]; lab=E["src"][sid] if sid in E.get("src",{}) else "DIALOG INVENTAT" if o.get("dlg") and E.get("lab") else "RECONSTITUIRE" if o.get("real") else E.get("lab","RECONSTITUIRE"); C.set_source_rgba(0,0,0,.38); w=tw(lab,30,"Barlow Condensed"); C.rectangle(56,168,w+56,48); C.fill(); C.arc(78,192,6,0,7); C.set_source_rgba(*ORG,.9); C.fill(); C.move_to(94,202); C.set_source_rgba(1,1,1,.85); C.show_text(lab)
-    if t<2.9:   # cârligul, vizibil din primul cadru
+    if t<2.9 and E.get("head"):   # cârligul, vizibil din primul cadru
         a=1 if t<2.6 else 1-(t-2.6)/.3; punch(0,t,W/2,430,.04); z=min(190,190*960/tw(E["head"][0],190)); txt(E["head"][0],W/2,420,z,RED,a); z2=min(120,120*960/tw(E["head"][1],120)); txt(E["head"][1],W/2,420+z2*1.22,z2,WH,a); C.restore()
     q=t-s["t"]
     if o.get("big"):
