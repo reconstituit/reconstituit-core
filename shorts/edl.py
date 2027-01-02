@@ -445,3 +445,13 @@ LOCO3=dict(name="loco_cinci_minute",speed=1.06,music="heist",**_L,seg=[
 ("l506",0,99,"Un stâlp. Atât era granița. Au ajuns la el?",[("p_stalp2_v",.5,1.0,1.0,1.0,None,0.)],{}),
 ("lo08",0,99,_F,[("card8",.5,1.0,1.0,1.0),("v_urca2",.5,1.0,1.03,1.0,"Abonează-te",0.)],{"end":1}),
 ],sfx=[("loco_ralanti","v_urca3",0,-27),("loco_mers","p_viteza_v",0,-27),("caini","v_caine",0,-25),("macaz","p_limba_v",.3,-26),("vant_camp","p_foisor1_v",0,-30),("marfar","p_marfar_v",0,-23),("loco_mers","v_stalpul",0,-30),("loco_trece","p_stalp2_v",0,-22)])
+
+# 2 ian 2027, 13:11 (proprietarul): ep. 005 e public; Short-urile cu avionul trimit direct la film („e pe YouTube”), nu mai spun „urmează”
+_ACUM="Filmul întreg e pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!"
+def _acum(E,nume,ultimul,src=None,**k):
+    D=dict(E,name=nume,end=FIN,**k); D["seg"]=E["seg"][:-1]+[("ce09",0,99,_ACUM,[("card_avion",.5,1.0,1.0,1.0),ultimul],{"end":1})]
+    D["src"]={"card_avion":"FILMUL ÎNTREG, PE YOUTUBE"}; return D
+AN2D2=_acum(AN2D,"an2_acum",("m_an2_sus_v",.5,1.0,1.04,1.0,"Abonează-te"))
+STROPIT2=_acum(STROPIT,"m_a_stropit_acum",("st_sterge",.5,1.0,1.0,1.0,"Abonează-te",0.))
+AN2C2=_acum(AN2C,"an2_securitatea_acum",("m_an2_sus_v",.5,1.0,1.04,1.0,"Abonează-te"),raw=("an2_primul",),head=None)
+AN2C2["seg"][0]=AN2C["seg"][0][:4]+([("an2_primul",.5,1.0,1.0,1.0,None,.3),("r5_umbra_aus",(.60,.54),1.0,1.05,1.0,"Securitatea")],{})
