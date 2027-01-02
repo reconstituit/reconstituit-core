@@ -4,5 +4,131 @@
   "text": "[whispering hoarsely, urgent, tense] Urcă! Urcă, bă, mai repede!",
   "voice": "jZnpFkNYb90WJdOz4bBb",
   "model": "eleven_v4"
+ },
+ "lo01": {
+  "hash": "78622d95680c2a68",
+  "text": "Au furat o locomotivă. Nu ca s-o vândă. Șapte oameni vor să fugă cu ea din România.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lo02": {
+  "hash": "9c0a7fbd5592a9c1",
+  "text": "Jimbolia, anii șaptezeci. De aici până la graniță, trei kilometri și jumătate de linie dreaptă. Iar mecanicul doarme la treizeci de metri.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lo03": {
+  "hash": "0d47c1c8e42c96e4",
+  "text": "Apasă pe buton. Motorul tușește și tace.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lo04": {
+  "hash": "2ad20269d2788dc7",
+  "text": "Mai încearcă o dată. Acum pornește și se aude în toată strada. Nu se mai pot întoarce.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lo05": {
+  "hash": "b2c9e9cdf5fbdc6e",
+  "text": "Frânele merg cu aer, iar aerul se strânge în câteva minute. Așa că au de ales: stau și îi prinde cineva, sau pleacă fără frâne.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lo06": {
+  "hash": "feab92493d016ca1",
+  "text": "Pleacă. Patruzeci și cinci de tone, prin noapte, spre graniță. Și nu se pot opri.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lo07": {
+  "hash": "da3222c886e4cb67",
+  "text": "Ce-i așteaptă la capătul liniei?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lo08": {
+  "hash": "7a5f4a465fde53be",
+  "text": "Filmul întreg urmează să apară pe YouTube, pe canalul Reconstituit. Abonează-te, ca să primești notificarea când apare!",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lm01": {
+  "hash": "f6301a3aaf961883",
+  "text": "Mecanicul își ținea locomotiva la poartă, ca pe o Dacie. Și tot orașul știa.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lm02": {
+  "hash": "9d66fa7ba9c55522",
+  "text": "Într-o noapte, în timp ce el doarme, șapte oameni urcă în cabină. Vor să fugă cu ea din România.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lm03": {
+  "hash": "df78656e6badc66e",
+  "text": "Pornesc motorul. Dar locomotiva stă pe o linie moartă. Cineva trebuie să coboare și să schimbe macazul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lm04": {
+  "hash": "be248f39c150cda6",
+  "text": "Două șine se mută cu o palmă. Locomotiva iese din spatele casei și dispare în noapte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lm05": {
+  "hash": "56c232262aadc445",
+  "text": "Dimineața, omul deschide geamul. La poartă a rămas doar șina.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lm06": {
+  "hash": "fbd75611f2aeb4a2",
+  "text": "Locomotiva lui era deja în altă țară, abandonată pe linie. Iar el trebuia să explice cum a pierdut patruzeci și cinci de tone.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "lm07": {
+  "hash": "aba1df3001b9872e",
+  "text": "Cum au trecut granița, fără să-i oprească nimeni?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "l501": {
+  "hash": "fac8773ab97461c8",
+  "text": "Au furat o locomotivă. Și au cinci minute ca să scape din România.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "l502": {
+  "hash": "803f6d6d2878db46",
+  "text": "Sunt șapte oameni. Planul lor are trei probleme. Unu: face zgomot. Doi: nu poate ocoli pe nimeni. Trei: la început, nu are frâne.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "l503": {
+  "hash": "a18ce9807e737f33",
+  "text": "Pe câmp sunt foișoare, câini și sârmă. Toate caută un om care se târăște. Nu o locomotivă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "l504": {
+  "hash": "424c2f0567fde5d4",
+  "text": "Pe linia asta treceau marfare. Numai că marfarul are vagoane. Asta nu trage nimic.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "l505": {
+  "hash": "907a7f5f40793288",
+  "text": "Ultimul kilometru. Acum au aer în frâne. Și nu mai vor să frâneze.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "l506": {
+  "hash": "605ed73f68045d68",
+  "text": "Un stâlp. Atât era granița. Au ajuns la el?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
  }
 }
