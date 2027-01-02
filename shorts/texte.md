@@ -177,3 +177,8 @@ Facebook: același text, cu https://www.youtube.com/@reconstituit în loc de „
 TikTok: Aveau cinci minute ca să scape din România. Cu o locomotivă furată. 🚂 Face zgomot, nu poate ocoli și, la început, nu are frâne. Filmul întreg apare în curând pe YouTube. Caută: Reconstituit și abonează-te, ca să primești notificarea! #romania #istorie #tren #jimbolia #documentar
 Instagram: Cinci minute. Atât face o locomotivă furată din Jimbolia până la graniță. 🚂 Face zgomot, nu poate ocoli pe nimeni și, la început, nu are frâne. Au ajuns la stâlp? Filmul întreg apare în curând pe YouTube, pe canalul Reconstituit. Linkul canalului e în bio. Abonează-te, ca să primești notificarea când apare! #romania #istorie #tren #jimbolia #documentar
 Facebook: același text, cu https://www.youtube.com/@reconstituit în loc de „Linkul canalului e în bio”
+
+## 36. Ep. 005 e public (2 ian 2027, 13:10): textele Short-urilor cu avionul, varianta „e pe canal”
+YouTube (`C-Q6U90bj74`, `zjeOJhBg_HA`, `TmtcZqmg67k`): Filmul întreg e pe canal: „Cum au fugit din România cu un avion de stropit” https://youtu.be/8LiDsjPK-Wc
+Instagram, Facebook: „M-a stropit!” ✈️ Toți știau ce face avionul ăsta: stropește culturile. Pe 3 iulie 1980, la bord erau 20 de oameni care fugeau din România. Filmul întreg e pe YouTube, pe canalul Reconstituit: „Cum au fugit din România cu un avion de stropit”. #romania #istorie #avion #documentar #povestireale
+TikTok: Toți credeau că stropește culturile. ✈️ La bord erau 20 de oameni care fugeau din România. Filmul întreg e pe YouTube. Caută: Reconstituit #romania #istorie #avion #documentar #povestireale

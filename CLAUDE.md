@@ -173,6 +173,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2027-01-02 | **Ep. 007 urcat, unlisted (proprietarul, 00:33):** `Qkbc0tjgerU`, „Ultimele ore de libertate ale lui Ceaușescu”, miniatura „FĂCEAU AUTOSTOPUL” (01:04, în locul lui „SUNT EI!”). **Subiect nou în discuție: fuga cu trenul pe la Jimbolia** (locomotiva Ceramica, fără document; saltul în marfar, aprilie 1982, cu carte): `research/fuga-cu-trenul-2027-01-02.md`. ChatGPT pe Mac nu răspundea în fundal; imaginile s-au făcut pe HF (2 Z-Image + 2 Qwen-Image-Edit) |
 | 2027-01-02 | **Patru Short-uri Ceaușescu urcate, unlisted (proprietarul, 01:10):** `Bc4sjnNJMuw`, `wjQlIzYuqmA`, `8Y6_J5iQgSs`, `amcHjVywq-g`; video asociat: de pus când ep. 007 e public. **Trei Short-uri noi** (`AUTO2`, `TREI`, `PRIND`, 01:09) trimise lui, neurcate |
 | 2027-01-02 | **Ep. 008 pornit (proprietarul, 01:29): locomotiva furată de la Jimbolia**, repo `reconstituit-ep008`. Nu se urcă nimic până nu vede el filmul |
+| 2027-01-02 | **Ep. 005 PUBLIC (făcut de proprietar, 13:10):** `8LiDsjPK-Wc`. Textele Short-urilor cu avionul, pregătite: `shorts/texte.md` 36, de pus cu acordul lui |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
