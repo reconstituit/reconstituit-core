@@ -159,3 +159,7 @@ TikTok: De ce a atacat Trump Cuba? Patru explicații, pe scurt. 🇨🇺 Filmul 
 
 ## 30–32. Ceaușescu, trei Short-uri noi (cerute 2 ian 2027, 01:09), trimise proprietarului, neurcate
 `AUTO2` „FĂCEAU AUTOSTOPUL” 52 s · `TREI` „MAI AU 3 ZILE” 54 s · `PRIND` „MĂ DUC SĂ-L PRIND!” 51 s. Trimit la film („urmează pe YouTube”), fără verdict politic. Nu se trimit la Promote pe TikTok. Se refac cu `build.py <EDL>`.
+
+### 18, text actualizat (2 ian 2027, 11:36; filmul e unlisted)
+TikTok: De pe acoperiș la autostop, în câteva ore. 🚁 22 decembrie 1989: Ceaușescu pleacă din București cu un elicopter supraîncărcat, iar după-amiaza ajunge pe marginea unei șosele. Cine l-a luat cu mașina? Filmul întreg apare în curând pe YouTube. Caută: Reconstituit și abonează-te, ca să afli când apare! #romania #istorie #1989 #ceausescu #documentar
+Instagram și Facebook: „Dimineața conducea o țară. După-amiaza făcea autostopul. 🚁 …” (trimis în chat)
