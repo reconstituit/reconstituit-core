@@ -407,11 +407,11 @@ PRIND=dict(name="ceausescu_ma_duc",speed=1.06,music="heist",hy=690,hd=3.0,endy=9
 ],sfx=[("steps_leaves","ca_umar",0,-33),("phone_line","r7_cabina",0,-31),("van_pass","p_alba_v",.1,-26),("car_leave","p_urm",0,-27),("car_gravel","p_urm2",.1,-24),("van_pass","p_semafor",0,-26),("court_room","g05_geam",0,-31),("sack","p_stuf_v",.6,-29),("night_crickets","p_faruri_v",0,-33),("wind_forest","h06_portiera",0,-31)])
 
 # 2 ian 2027, 11:33 (proprietarul): trei Short-uri înaintea ep. 008. Prima scenă: hoții urcă în locomotivă, titlu „AU FURAT LOCOMOTIVA!”; filmul urmează pe YouTube, abonare pentru notificare. Fără arme în imagine, voce ori text
-_L=dict(hy=330,hz=150,hd=3.2,endy=900,head=("AU FURAT","LOCOMOTIVA!"),end=URM,src={"card8":"FILMUL ÎNTREG, ÎN CURÂND"})
+_L=dict(hy=330,hc=(.93,.13,.10),hz=190,hd=3.2,endy=900,head=("AU FURAT","LOCOMOTIVA!"),end=URM,src={"card8":"FILMUL ÎNTREG, ÎN CURÂND"})
 _F="Filmul întreg urmează să apară pe YouTube, pe canalul Reconstituit. Abonează-te, ca să primești notificarea când apare!"
 LOCO1=dict(name="loco_povestea",speed=1.05,music="heist",**_L,seg=[
 ("X8",0,0,"Urcă! Urcă, bă, mai repede!",[("v_urca1",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
-("lo01",0,99,"Au furat o locomotivă. Nu ca s-o vândă. 7 oameni vor să fugă cu ea din România.",[(">",),("p_singura_v",.5,1.0,1.0,1.0,"7",.3)],{}),
+("lo01",0,99,"Au furat o locomotivă. Nu ca s-o vândă. 7 oameni vor să fugă cu ea din România.",[("v_urca3",.5,1.0,1.0,1.0,None,.2),("p_singura_v",.5,1.0,1.0,1.0,"7",.3)],{}),
 ("lo02",0,99,"Jimbolia, anii '70. De aici până la graniță, trei kilometri și jumătate de linie dreaptă. Iar mecanicul doarme la 30 de metri.",[("p_harta2_v",.5,1.0,1.0,1.0,None,.2),("v_doarme",.5,1.0,1.03,1.0,"Iar",0.)],{"tag":"JIMBOLIA, ANII ’70"}),
 ("lo03",0,99,"Apasă pe buton. Motorul tușește și tace.",[("c_buton",.45,1.0,1.03,1.0,None,0.)],{}),
 ("e8d08",0,99,"Nu pornește!",[("v_nuporneste",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
