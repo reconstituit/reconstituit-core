@@ -1,0 +1,560 @@
+{
+ "e8a01": {
+  "hash": "2bac0c2b92719d94",
+  "text": "[shouting, desperate, outraged] Mi-au furat locomotiva!",
+  "voice": "5asM3ZxsegvXfXI5vqKQ",
+  "model": "eleven_v4"
+ },
+ "e8a02": {
+  "hash": "4906e282364b0e3b",
+  "text": "Jimbolia, a doua jumătate a anilor șaptezeci. Seara, aici stătea o locomotivă de patruzeci și cinci de tone.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8a03": {
+  "hash": "6462bdd67dacaedf",
+  "text": "Dimineața, a rămas doar șina.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8a04": {
+  "hash": "77c88fd6f27aadd1",
+  "text": "N-au luat-o ca s-o vândă. Au luat-o ca să fugă cu ea din România.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8a05": {
+  "hash": "5cfd8216aa1d5b89",
+  "text": "Erau șapte. În față aveau câțiva kilometri de linie și o graniță la care se trăgea.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8a06": {
+  "hash": "92eedf67bed77f36",
+  "text": "Iar locomotiva avea trei probleme. Face zgomot. Nu poate ocoli. Și, la început, nu poate frâna.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8b01": {
+  "hash": "a6585670e1706495",
+  "text": "Jimbolia e ultimul oraș dinaintea Iugoslaviei. Aici, granița nu e un râu și nu e un munte. E un câmp.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8b02": {
+  "hash": "8385049c1767e013",
+  "text": "Șaptezeci și șase de kilometri de sector. Câini. Foișoare. Sârme subțiri, legate de cutii goale și de rachete de semnalizare.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8b03": {
+  "hash": "438b8ef97dd5a292",
+  "text": "Între o mie nouă sute optzeci și unu și optzeci și cinci, peste șaisprezece mii de oameni au încercat să treacă ilegal granițele țării. Au reușit puțin peste șase mii.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8b04": {
+  "hash": "0b1bb90fa6c67544",
+  "text": "În câmpul ăsta exista o singură spărtură. Calea ferată.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8b05": {
+  "hash": "ea474d604c369a7f",
+  "text": "Un om din oraș își amintește că, pe șine, frontiera era doar un stâlp.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8b06": {
+  "hash": "c72c4e256379e8a7",
+  "text": "Gara, în schimb, era păzită. Soldați înarmați, chiar între linii.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8b07": {
+  "hash": "33f8accc775f515e",
+  "text": "Numai că cei șapte nu aveau nevoie de gară.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8b08": {
+  "hash": "48a3628a4dcde0e0",
+  "text": "Uită-te pe hartă. Gara e aici. Granița, acolo. Iar între ele, de partea bună, e o fabrică.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8c01": {
+  "hash": "91742e3b827446e6",
+  "text": "Fabrica de ceramică. Coșuri, cuptoare, hale cât un cartier. Calea ferată internațională trece chiar prin mijloc.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8c02": {
+  "hash": "ca24747c07de5b81",
+  "text": "Fabrica are și locomotiva ei. Una de manevră, care mută vagoanele cu țiglă și cărămidă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8c03": {
+  "hash": "f2e484f0afb6d550",
+  "text": "Ce model era nu scrie nicăieri. Am refăcut una obișnuită în uzinele vremii: LDH, patru sute cincizeci de cai putere, făcută la București.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8c04": {
+  "hash": "aa52651c5e315230",
+  "text": "Seara, mecanicul n-o lasă în fabrică. O duce acasă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8c05": {
+  "hash": "52c3fdb657b7885e",
+  "text": "Stă în ultima casă de pe stradă, la treizeci de metri de calea ferată. Lângă casă e o linie moartă. Acolo o parchează.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8c06": {
+  "hash": "f2620c003029ec76",
+  "text": "Un om își lasă locomotiva la poartă, ca pe o Dacie. Și tot orașul știe.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8c07": {
+  "hash": "84b276b55bfeb529",
+  "text": "Într-o noapte, vin după ea șapte oameni.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8c08": {
+  "hash": "e520f76bde18b889",
+  "text": "Nu știm cum îi chema. Fețele pe care le vezi sunt inventate de noi. Locul și drumul le-am refăcut după hărți și cote.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d01": {
+  "hash": "ff35414d0cff483e",
+  "text": "Știau puțină mecanică. Așa a rămas în amintirea orașului. Puțină.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d02": {
+  "hash": "61951cf7c514ab09",
+  "text": "Ca s-o pornești, întâi urci în cabină. Treizeci de metri mai încolo, doarme mecanicul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d03": {
+  "hash": "af45806f9c174202",
+  "text": "[whispering urgently, angry] Încet, bă, că se trezește!",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "e8d04": {
+  "hash": "4a2d51bd58afe6e6",
+  "text": "Întâi, bateria. O manetă. Dacă e descărcată, noaptea se termină aici.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d05": {
+  "hash": "8a91178b02749ed6",
+  "text": "Se aprinde un bec.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d06": {
+  "hash": "59deb105feeef9fb",
+  "text": "Apoi, motorina. O pompă o împinge spre motor, iar ei așteaptă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d07": {
+  "hash": "3a453810b5eb1231",
+  "text": "Apoi, butonul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d08": {
+  "hash": "5c290e6871c7942a",
+  "text": "[shouting in panic, hoarse] Nu pornește!",
+  "voice": "2oBd4LIqqX6f8Wg1fXX2",
+  "model": "eleven_v4"
+ },
+ "e8d09": {
+  "hash": "699627efacb12dfd",
+  "text": "[hoarse, desperate, commanding] Mai dă o dată!",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "e8d10": {
+  "hash": "dad243cd587d05d4",
+  "text": "Un motor diesel rece nu pornește în șoaptă. Când prinde, se aude în toată strada.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d11": {
+  "hash": "d3e01c50759380c0",
+  "text": "De acum, nu se mai pot întoarce.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d12": {
+  "hash": "756cf0c8c5d2bae2",
+  "text": "Și totuși, locomotiva stă. N-are aer.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d13": {
+  "hash": "86ad8b2778e7f16a",
+  "text": "Frânele merg cu aer comprimat, iar compresorul abia a început să-l strângă. Îi trebuie minute.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d14": {
+  "hash": "e907547068329ebc",
+  "text": "[terrified, shouting] Nu are frâne! N-are frâne!",
+  "voice": "xHIzJ4zBhlGcvJscsdON",
+  "model": "eleven_v4"
+ },
+ "e8d15": {
+  "hash": "e5c6152398f27b12",
+  "text": "Fără aer, o locomotivă poate pleca. Dar nu se poate opri.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8d16": {
+  "hash": "5a78e178d29cdf87",
+  "text": "Au de ales. Să stea, cu motorul pornit, la treizeci de metri de un om care se trezește. Sau să plece așa.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e01": {
+  "hash": "da39d7e26adb880e",
+  "text": "Mai e ceva. Ca să iasă de pe linia moartă, cineva trebuie să coboare și să schimbe macazul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e02": {
+  "hash": "7fc3e29decf6e561",
+  "text": "[shouting over engine noise, commanding] Macazul! Dă-l peste!",
+  "voice": "jZnpFkNYb90WJdOz4bBb",
+  "model": "eleven_v4"
+ },
+ "e8e03": {
+  "hash": "ee16b9b963f427d8",
+  "text": "O pârghie de fier, o contragreutate și două șine care se mută cu o palmă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e04": {
+  "hash": "ba5ef973bb59602d",
+  "text": "Dacă rămân pe jumătate, locomotiva poate sări de pe linie.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e05": {
+  "hash": "b25b6fb7550053c9",
+  "text": "[shouting, out of breath] Merge! Urcă! Urcă!",
+  "voice": "2oBd4LIqqX6f8Wg1fXX2",
+  "model": "eleven_v4"
+ },
+ "e8e06": {
+  "hash": "fc315446e36365f6",
+  "text": "Patruzeci și cinci de tone se urnesc. Farurile stinse ar ascunde-o. Motorul, nu.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e07": {
+  "hash": "e50a7f3384f2903b",
+  "text": "Iese din spatele casei și intră pe linia internațională.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e08": {
+  "hash": "f11bdcdf6ebb560a",
+  "text": "De aici până la frontieră am măsurat pe hartă: cam trei kilometri și jumătate. Aproape perfect drepți.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e09": {
+  "hash": "5cb1a4dddd216e4b",
+  "text": "La patruzeci de kilometri pe oră, asta înseamnă cinci minute.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e10": {
+  "hash": "a56d03c6a4bb00a5",
+  "text": "Dacă vrei să știi cum fugeau oamenii din România, abonează-te. Povestea asta nu e singura.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e11": {
+  "hash": "6e6525ae5d72fe94",
+  "text": "Cinci minute în care motorul se aude peste tot câmpul. Câinii îl aud primii.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e12": {
+  "hash": "5f086fc6fae53586",
+  "text": "Dar cine se miră de un zgomot de tren pe o cale ferată?",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e13": {
+  "hash": "cab776c15b7fb6e4",
+  "text": "Aici e toată șmecheria. La sârmă, soldatul caută un om care se târăște. Nu o locomotivă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e14": {
+  "hash": "2f4c2c7f8c7527bc",
+  "text": "[young man, startled, shouting] Ce tren e ăsta?!",
+  "voice": "cD1j5eDqipyIUMIi7Q5e",
+  "model": "eleven_v4"
+ },
+ "e8e15": {
+  "hash": "70c2c28997c1d61f",
+  "text": "Pe linia asta treceau marfare spre Iugoslavia. Unuia, oamenii îi spuneau „Sârbul”.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8e16": {
+  "hash": "6a54b0548c453621",
+  "text": "Numai că marfarul are vagoane. Asta nu trage nimic.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8f01": {
+  "hash": "907a7f5f40793288",
+  "text": "Ultimul kilometru. Acum au aer în frâne. Și nu mai vor să frâneze.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8f02": {
+  "hash": "eda9640f7466f8d6",
+  "text": "În stânga și în dreapta, fâșia. Sârma. Foișorul.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8f03": {
+  "hash": "5725837ef71cca9f",
+  "text": "[shouting, panicked] Stai! Stai!",
+  "voice": "cD1j5eDqipyIUMIi7Q5e",
+  "model": "eleven_v4"
+ },
+ "e8f04": {
+  "hash": "c97a4ef18e7fc965",
+  "text": "Dacă a strigat cineva, nu știm. Dacă s-a tras, nu știm. Documentul nu spune.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8f05": {
+  "hash": "838bf3936dbd9a2a",
+  "text": "Știm doar că o locomotivă în plină viteză nu se oprește cu mâna ridicată.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8f06": {
+  "hash": "9e953499da077e8d",
+  "text": "[screaming with joy and terror] Stâlpul! Uite stâlpul!",
+  "voice": "xHIzJ4zBhlGcvJscsdON",
+  "model": "eleven_v4"
+ },
+ "e8f07": {
+  "hash": "955cc485a10c8d19",
+  "text": "Un stâlp. Atât era frontiera.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8f08": {
+  "hash": "17d383fa7f46ef77",
+  "text": "Rămâne în urmă. Și, odată cu el, România.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8g01": {
+  "hash": "6fa1ad0705303107",
+  "text": "Dincolo sunt aceeași linie, aceleași traverse, același câmp. Numai că e Iugoslavia.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8g02": {
+  "hash": "178ffdf08d275ec2",
+  "text": "Undeva, pe linie, o opresc. De data asta, frânele merg.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8g03": {
+  "hash": "701c8a0c17f04cd1",
+  "text": "Cei șapte coboară și o lasă acolo. Așa a rămas în amintirea orașului: au abandonat-o.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8g04": {
+  "hash": "8e18f95e46196254",
+  "text": "[shouting, bewildered, Serbian] Šta je ovo?!",
+  "voice": "Z1I8XGyUmANP9h72LN2z",
+  "model": "eleven_v4"
+ },
+ "e8g05": {
+  "hash": "dedd59c28f61bbe5",
+  "text": "O locomotivă românească, fără tren, fără mecanic și fără acte.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8g06": {
+  "hash": "48e49b0900091efb",
+  "text": "Iar la Jimbolia se face dimineață.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8g07": {
+  "hash": "cb4eef480d4ecf4a",
+  "text": "[yelling in disbelief, heartbroken] Unde mi-e locomotiva?!",
+  "voice": "5asM3ZxsegvXfXI5vqKQ",
+  "model": "eleven_v4"
+ },
+ "e8g08": {
+  "hash": "12c0fb26dcf4b130",
+  "text": "Omul care o parca la poartă trebuie să explice cum a pierdut patruzeci și cinci de tone.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8h01": {
+  "hash": "31bdda605b1a84ee",
+  "text": "De unde știm toate astea? Din două locuri care nu s-au întâlnit niciodată.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8h02": {
+  "hash": "777726b69fc5323b",
+  "text": "Primul e un raport al Securității, din octombrie o mie nouă sute șaptezeci și șapte. Un general înșiră cazurile grave de la graniță.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8h03": {
+  "hash": "3a32a5e1c2fa7f9c",
+  "text": "Lângă mașini care au forțat frontiera, apare un rând: la trecerea dintre Jimbolia și Kikinda, șapte oameni au ieșit din țară cu o locomotivă de manevră furată.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8h04": {
+  "hash": "1085d8a10bff3d49",
+  "text": "[older officer, stunned, angry shout] O locomotivă?!",
+  "voice": "ZGBaL8WVOi4DAUrc3Lgh",
+  "model": "eleven_v4"
+ },
+ "e8h05": {
+  "hash": "4631035408188495",
+  "text": "Al doilea e un om din Jimbolia. În două mii douăzeci și doi, a povestit ce se știa în oraș: casa, linia moartă, cei treizeci de metri.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8h06": {
+  "hash": "9a358738087b01a5",
+  "text": "Nimeni n-a scris că e aceeași noapte. Dar orașul e același, locomotiva e tot de manevră, iar finalul e la fel. Foarte probabil, e aceeași poveste.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8h07": {
+  "hash": "93df419f05a73d46",
+  "text": "Numele lor nu apar. Nici ziua. Nici ce s-a ales de ei.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8i01": {
+  "hash": "c955057a87e8a6f2",
+  "text": "Și n-au fost singurii. Din aceeași fabrică, alții au mai încercat de cel puțin două ori.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8i02": {
+  "hash": "d7e91fcfa70614e0",
+  "text": "O mie nouă sute șaptezeci și opt. Un șofer de la Ceramica plănuiește să scoată din țară douăzeci și doi de oameni. Vin opt.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8i03": {
+  "hash": "9f2ddd4f59df621f",
+  "text": "Mașina rupe gardul de sârmă. Mai are puțin. Și atunci se rupe altceva.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8i04": {
+  "hash": "baa2c258c0754911",
+  "text": "[shouting, panicked] S-a rupt! Maneta s-a rupt!",
+  "voice": "Z1I8XGyUmANP9h72LN2z",
+  "model": "eleven_v4"
+ },
+ "e8i05": {
+  "hash": "83108a384e8b384c",
+  "text": "Un știft cât un deget. Mașina rămâne fără viteze, într-o pantă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8i06": {
+  "hash": "1d3b6b4db1083925",
+  "text": "Se trage. Șoferul iese cu mâinile sus și e rănit. Un om moare pe drumul spre spital.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8i07": {
+  "hash": "abe6c2379f03e1e8",
+  "text": "Aprilie, o mie nouă sute optzeci și doi. Un băiat de optsprezece ani și doi prieteni se ascund într-un uscător al fabricii. Cineva îi dă de gol.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8i08": {
+  "hash": "7a9910882e0cd1c8",
+  "text": "Peste câteva zile, sar din mers pe marfarul spre Iugoslavia.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8i09": {
+  "hash": "cf1d1174ec810992",
+  "text": "[shouting, straining] Sari! Dă-mi mâna!",
+  "voice": "cD1j5eDqipyIUMIi7Q5e",
+  "model": "eleven_v4"
+ },
+ "e8i10": {
+  "hash": "17ea2f9debd4df4e",
+  "text": "Grănicerii trag. Mecanicul aude și apasă: accelerează.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8i11": {
+  "hash": "ee3bdef8359ac14f",
+  "text": "Trec toți trei. După închisoare și lagăr în Iugoslavia, băiatul ajunge în Germania, pe cincisprezece mai.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8k01": {
+  "hash": "11035d258c81ba92",
+  "text": "O mașină oprită de un știft. Un marfar prins din mers. Și, înaintea lor, o locomotivă lăsată la poartă.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8k02": {
+  "hash": "3189ef6f1c621bdc",
+  "text": "De la casa mecanicului până la stâlp, cinci minute pe o linie trasă parcă cu rigla.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8k03": {
+  "hash": "09d23591af422068",
+  "text": "Șapte oameni au făcut drumul ăsta o singură dată. Fără bilet, fără tren și, la început, fără frâne.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8k04": {
+  "hash": "74ade154ebf02525",
+  "text": "Iar dimineața, cineva a ieșit în poartă și s-a uitat la o șină goală.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ },
+ "e8Z": {
+  "hash": "2dd0f010d3a05468",
+  "text": "Dacia care a fugit pe calea ferată e aici. Abonează-te și scrie-ne ce poveste să refacem data viitoare.",
+  "voice": "t4BC7dZYcd5rQUJlgolT",
+  "model": "eleven_v4"
+ }
+}
