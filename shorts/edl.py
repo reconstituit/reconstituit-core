@@ -407,19 +407,19 @@ PRIND=dict(name="ceausescu_ma_duc",speed=1.06,music="heist",hy=690,hd=3.0,endy=9
 ],sfx=[("steps_leaves","ca_umar",0,-33),("phone_line","r7_cabina",0,-31),("van_pass","p_alba_v",.1,-26),("car_leave","p_urm",0,-27),("car_gravel","p_urm2",.1,-24),("van_pass","p_semafor",0,-26),("court_room","g05_geam",0,-31),("sack","p_stuf_v",.6,-29),("night_crickets","p_faruri_v",0,-33),("wind_forest","h06_portiera",0,-31)])
 
 # 2 ian 2027, 11:33 (proprietarul): trei Short-uri înaintea ep. 008. Prima scenă: hoții urcă în locomotivă, titlu „AU FURAT LOCOMOTIVA!”; filmul urmează pe YouTube, abonare pentru notificare. Fără arme în imagine, voce ori text
-_L=dict(hy=330,hc=(.93,.13,.10),hz=190,hd=3.2,endy=900,head=("AU FURAT","LOCOMOTIVA!"),end=URM,src={"card8":"FILMUL ÎNTREG, ÎN CURÂND"})
+_L=dict(hy=388,hc=(.93,.13,.10),hz=176,hd=3.2,endy=330,head=("AU FURAT","LOCOMOTIVA!"),end=URM,src={"card8":"FILMUL ÎNTREG, ÎN CURÂND"})
 _F="Filmul întreg urmează să apară pe YouTube, pe canalul Reconstituit. Abonează-te, ca să primești notificarea când apare!"
 LOCO1=dict(name="loco_povestea",speed=1.05,music="heist",**_L,seg=[
 ("X8",0,0,"Urcă! Urcă, bă, mai repede!",[("v_urca1",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
 ("lo01",0,99,"Au furat o locomotivă. Nu ca s-o vândă. 7 oameni vor să fugă cu ea din România.",[("v_urca3",.5,1.0,1.0,1.0,None,.2),("p_singura_v",.5,1.0,1.0,1.0,"7",.3)],{}),
-("lo02",0,99,"Jimbolia, anii '70. De aici până la graniță, trei kilometri și jumătate de linie dreaptă. Iar mecanicul doarme la 30 de metri.",[("p_harta2_v",.5,1.0,1.0,1.0,None,.2),("v_doarme",.5,1.0,1.03,1.0,"Iar",0.)],{"tag":"JIMBOLIA, ANII ’70"}),
+("lo02",0,99,"Jimbolia, anii '70. De aici până la graniță, trei kilometri și jumătate de linie dreaptă. Iar mecanicul doarme la 30 de metri.",[("v_parcata",.5,1.0,1.03,1.0,None,0.),("p_harta2_v",.5,1.0,1.0,1.0,"De",.2),("v_doarme",.5,1.0,1.03,1.0,"Iar",0.)],{"tag":"JIMBOLIA, ANII ’70"}),
 ("lo03",0,99,"Apasă pe buton. Motorul tușește și tace.",[("c_buton",.45,1.0,1.03,1.0,None,0.)],{}),
 ("e8d08",0,99,"Nu pornește!",[("v_nuporneste",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
 ("lo04",0,99,"Mai încearcă o dată. Acum pornește și se aude în toată strada. Nu se mai pot întoarce.",[(">",),("p_motor2_v",.5,1.0,1.0,1.0,"Acum",.9),("v_caine",.5,1.0,1.03,1.0,"Nu",0.)],{}),
 ("lo05",0,99,"Frânele merg cu aer, iar aerul se strânge în câteva minute. Așa că au de ales: stau și îi prinde cineva, sau pleacă fără frâne.",[("v_nuarefrane",.5,1.0,1.03,1.0,None,0.),("v_incet",.5,1.0,1.03,1.0,"Așa",0.)],{}),
 ("lo06",0,99,"Pleacă. 45 de tone, prin noapte, spre graniță. Și nu se pot opri.",[("p_pleaca_v",.5,1.0,1.0,1.0,None,.2),("p_viteza_v",.5,1.0,1.0,1.0,"Și",.9)],{"big":("45 DE TONE","FĂRĂ FRÂNE","45"),"by":-60}),
 ("lo07",0,99,"Ce-i așteaptă la capătul liniei?",[("p_foisor1_v",.5,1.0,1.0,1.0,None,.2)],{}),
-("lo08",0,99,_F,[("card8",.5,1.0,1.0,1.0),("v_stalpul",.5,1.0,1.03,1.0,"Abonează-te",0.)],{"end":1}),
+("lo08",0,99,_F,[("card8",.5,1.0,1.0,1.0),("v_singura",.5,1.0,1.03,1.0,"Abonează-te",0.)],{"end":1}),
 ],sfx=[("loco_ralanti","v_urca1",0,-28),("loco_mers","p_singura_v",0,-28),("sforait","v_doarme",.1,-27),("demaraj_esuat","c_buton",.5,-22),("pornire","p_motor2_v",0,-21),("caini","v_caine",0,-25),("loco_ralanti","v_nuarefrane",0,-31),("loco_trece","p_pleaca_v",0,-23),("loco_mers","p_viteza_v",0,-28),("vant_camp","p_foisor1_v",0,-30)])
 LOCO2=dict(name="loco_mecanicul",speed=1.05,music="vault_run",**_L,seg=[
 ("X9",0,0,"Încet, bă, că se trezește!",[("v_urca2",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
@@ -429,7 +429,7 @@ LOCO2=dict(name="loco_mecanicul",speed=1.05,music="vault_run",**_L,seg=[
 ("lm04",0,99,"Două șine se mută cu o palmă. Locomotiva iese din spatele casei și dispare în noapte.",[("p_limba_v",.5,1.0,1.0,1.0,None,.4),("p_pleaca_v",.5,1.0,1.0,1.0,"Locomotiva",.2)],{}),
 ("lm05",0,99,"Dimineața, omul deschide geamul. La poartă a rămas doar șina.",[("v_striga",.5,1.0,1.03,1.0,None,0.),("p_gol_v",.5,1.0,1.0,1.0,"La",.3)],{}),
 ("e8g07",0,99,"Unde mi-e locomotiva?!",[("v_gol",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
-("lm06",0,99,"Locomotiva lui era deja în altă țară, abandonată pe linie. Iar el trebuia să explice cum a pierdut 45 de tone.",[("v_sta",.5,1.0,1.03,1.0,None,0.),("v_spate",.5,1.0,1.03,1.0,"Iar",0.)],{}),
+("lm06",0,99,"Locomotiva lui era deja în altă țară, abandonată pe linie. Iar el trebuia să explice cum a pierdut 45 de tone.",[("v_sta",.5,1.0,1.03,1.0,None,0.),("v_spate",.5,1.0,1.03,1.0,"Iar",0.),("v_singura",.5,1.0,1.03,1.0,"cum",0.)],{}),
 ("lm07",0,99,"Cum au trecut granița, fără să-i oprească nimeni?",[("p_stalp2_v",.5,1.0,1.0,1.0,None,.3)],{}),
 ("lo08",0,99,_F,[("card8",.5,1.0,1.0,1.0),("v_incet",.5,1.0,1.03,1.0,"Abonează-te",0.)],{"end":1}),
 ],sfx=[("greieri","v_urca2",0,-30),("zori","v_parcata",0,-32),("sforait","v_doarme",.1,-27),("pornire","p_motor2_v",0,-22),("macaz","v_macaz",.8,-21),("macaz","p_limba_v",.3,-26),("loco_trece","p_pleaca_v",0,-24),("zori","p_gol_v",0,-29),("loco_ralanti","v_sta",0,-31),("loco_trece","p_stalp2_v",0,-22)])
@@ -437,11 +437,11 @@ LOCO3=dict(name="loco_cinci_minute",speed=1.06,music="heist",**_L,seg=[
 ("e8e05",0,99,"Merge! Urcă! Urcă!",[("v_urca3",.5,1.0,1.0,1.0,None,0.)],{"dlg":1}),
 ("l501",0,99,"Au furat o locomotivă. Și au 5 minute ca să scape din România.",[(">",),("p_viteza_v",.5,1.0,1.0,1.0,"Și",.9)],{"big":("5 MINUTE","PÂNĂ LA GRANIȚĂ","5"),"by":-60}),
 ("l502",0,99,"Sunt 7 oameni. Planul lor are 3 probleme. Unu: face zgomot. Doi: nu poate ocoli pe nimeni. Trei: la început, nu are frâne.",[("p_singura_v",.5,1.0,1.0,1.0,None,.2),("v_caine",.5,1.0,1.03,1.0,"Unu",0.),("p_limba_v",.5,1.0,1.0,1.0,"Doi",.4),("v_nuarefrane",.5,1.0,1.03,1.0,"Trei",0.)],{}),
-("l503",0,99,"Pe câmp sunt foișoare, câini și sârmă. Toate caută un om care se târăște. Nu o locomotivă.",[("p_foisor1_v",.5,1.0,1.0,1.0,None,.2),("p_pleaca_v",.5,1.0,1.0,1.0,"Nu",.4)],{}),
+("l503",0,99,"Pe câmp sunt foișoare, câini și sârmă. Toate caută un om care se târăște. Nu o locomotivă.",[("p_foisor1_v",.5,1.0,1.0,1.0,None,.2),("c_binoclu",.33,1.0,1.03,1.0,"Toate",0.),("p_pleaca_v",.5,1.0,1.0,1.0,"Nu",.4)],{}),
 ("e8e14",0,99,"Ce tren e ăsta?!",[("v_cetren",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
-("l504",0,99,"Pe linia asta treceau marfare. Numai că marfarul are vagoane. Asta nu trage nimic.",[("p_marfar_v",.5,1.0,1.0,1.0,None,.2),("v_singura",.5,1.0,1.03,1.0,"Asta",0.)],{}),
+("l504",0,99,"Pe linia asta treceau marfare. Numai că marfarul are vagoane. Asta nu trage nimic.",[("p_marfar_v",.5,1.0,1.0,1.0,None,.2),("v_singura",.5,1.0,1.03,1.0,"nu",0.)],{}),
 ("l505",0,99,"Ultimul kilometru. Acum au aer în frâne. Și nu mai vor să frâneze.",[("p_harta2_v",.5,1.0,1.0,1.0,None,1.2),("v_nuporneste",.5,1.0,1.03,1.0,"Și",0.)],{}),
 ("e8f06",0,99,"Stâlpul! Uite stâlpul!",[("v_stalpul",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
 ("l506",0,99,"Un stâlp. Atât era granița. Au ajuns la el?",[("p_stalp2_v",.5,1.0,1.0,1.0,None,0.)],{}),
-("lo08",0,99,_F,[("card8",.5,1.0,1.0,1.0),("v_urca1",.5,1.0,1.03,1.0,"Abonează-te",0.)],{"end":1}),
+("lo08",0,99,_F,[("card8",.5,1.0,1.0,1.0),("v_urca2",.5,1.0,1.03,1.0,"Abonează-te",0.)],{"end":1}),
 ],sfx=[("loco_ralanti","v_urca3",0,-27),("loco_mers","p_viteza_v",0,-27),("caini","v_caine",0,-25),("macaz","p_limba_v",.3,-26),("vant_camp","p_foisor1_v",0,-30),("marfar","p_marfar_v",0,-23),("loco_mers","v_stalpul",0,-30),("loco_trece","p_stalp2_v",0,-22)])
