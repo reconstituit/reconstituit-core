@@ -442,9 +442,9 @@ LOCO3=dict(name="loco_cinci_minute",speed=1.06,music="heist",**_L,seg=[
 ("l504",0,99,"Pe linia asta treceau marfare. Numai că marfarul are vagoane. Asta nu trage nimic.",[("p_marfar_v",.5,1.0,1.0,1.0,None,.2),("v_singura",.5,1.0,1.03,1.0,"nu",0.)],{}),
 ("l505",0,99,"Ultimul kilometru. Acum au aer în frâne. Și nu mai vor să frâneze.",[("p_harta2_v",.5,1.0,1.0,1.0,None,1.2),("v_nuporneste",.5,1.0,1.03,1.0,"Și",0.)],{}),
 ("e8f06",0,99,"Stâlpul! Uite stâlpul!",[("v_stalpul",.5,1.0,1.03,1.0,None,0.)],{"dlg":1}),
-("l506",0,99,"Un stâlp. Atât era granița. Au ajuns la el?",[("p_stalp2_v",.5,1.0,1.0,1.0,None,0.)],{}),
+("l506",0,99,"Un stâlp. Atât era granița. Au ajuns la el?",[("p_stalpgol_v",.5,1.0,1.10,1.0,None,0.)],{}),
 ("lo08",0,99,_F,[("card8",.5,1.0,1.0,1.0),("v_urca2",.5,1.0,1.03,1.0,"Abonează-te",0.)],{"end":1}),
-],sfx=[("loco_ralanti","v_urca3",0,-27),("loco_mers","p_viteza_v",0,-27),("caini","v_caine",0,-25),("macaz","p_limba_v",.3,-26),("vant_camp","p_foisor1_v",0,-30),("marfar","p_marfar_v",0,-23),("loco_mers","v_stalpul",0,-30),("loco_trece","p_stalp2_v",0,-22)])
+],sfx=[("loco_ralanti","v_urca3",0,-27),("loco_mers","p_viteza_v",0,-27),("caini","v_caine",0,-25),("macaz","p_limba_v",.3,-26),("vant_camp","p_foisor1_v",0,-30),("marfar","p_marfar_v",0,-23),("loco_mers","v_stalpul",0,-30),("vant_camp","p_stalpgol_v",0,-28)])
 
 # 2 ian 2027, 13:11 (proprietarul): ep. 005 e public; Short-urile cu avionul trimit direct la film („e pe YouTube”), nu mai spun „urmează”
 _ACUM="Filmul întreg e pe YouTube, pe canalul Reconstituit. Abonează-te, ca să nu pierzi următoarea poveste!"
