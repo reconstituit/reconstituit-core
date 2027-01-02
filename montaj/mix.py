@@ -25,8 +25,9 @@ rng=np.random.default_rng(3); ir=rng.normal(size=int(.35*SR))*np.exp(-np.linspac
 voice=np.zeros(N); act=np.zeros(N)
 for k,v in tl.V.items():
     p=f"{VD}/{k}.mp3"
-    if k not in L or not os.path.exists(p): print("lipsă voce",k); continue
-    x=VC.chain(load(p),SR).astype(np.float64); t=L[k][0]; put(voice,x,t); i=int(t*SR); act[i:i+len(x)]=1
+    fin=k==getattr(plan,"P","")+"Z"   # ADR 013: replica de abonare, pe ecranul de final
+    if (k not in L and not fin) or not os.path.exists(p): print("lipsă voce",k); continue
+    x=VC.chain(load(p),SR).astype(np.float64); t=L["Z"][0]+.5 if fin else L[k][0]; put(voice,x,t); i=int(t*SR); act[i:i+len(x)]=1
 vl=pyln.Meter(SR).integrated_loudness(voice); voice*=10**((-16-vl)/20)
 # ---- muzica: de acțiune, din când în când, la momentele-cheie (ADR 007)
 mus=np.zeros(N); A=lambda k:L[k][0]; Z=lambda k:sum(L[k])
