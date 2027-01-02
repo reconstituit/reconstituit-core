@@ -163,3 +163,17 @@ TikTok: De ce a atacat Trump Cuba? Patru explicații, pe scurt. 🇨🇺 Filmul 
 ### 18, text actualizat (2 ian 2027, 11:36; filmul e unlisted)
 TikTok: De pe acoperiș la autostop, în câteva ore. 🚁 22 decembrie 1989: Ceaușescu pleacă din București cu un elicopter supraîncărcat, iar după-amiaza ajunge pe marginea unei șosele. Cine l-a luat cu mașina? Filmul întreg apare în curând pe YouTube. Caută: Reconstituit și abonează-te, ca să afli când apare! #romania #istorie #1989 #ceausescu #documentar
 Instagram și Facebook: „Dimineața conducea o țară. După-amiaza făcea autostopul. 🚁 …” (trimis în chat)
+
+## 33–35. „AU FURAT LOCOMOTIVA!” (ep. 008; cerute 2 ian 2027, 11:33). Prima scenă: hoții urcă în locomotivă; fără arme; filmul „urmează pe YouTube”, abonare pentru notificare
+**33. LOCO1, povestea furtului** (`ep008_loco_povestea.mp4`)
+TikTok: Au furat o locomotivă ca să fugă din România. 🚂 Mecanicul dormea la 30 de metri, iar locomotiva n-avea aer în frâne. Filmul întreg apare în curând pe YouTube. Caută: Reconstituit și abonează-te, ca să primești notificarea! #romania #istorie #tren #jimbolia #documentar
+Instagram: Șapte oameni, o locomotivă furată și trei kilometri și jumătate până la graniță. 🚂 Jimbolia, anii ’70. Mecanicul dormea la 30 de metri, iar locomotiva n-avea aer în frâne. Au plecat oricum. Filmul întreg apare în curând pe YouTube, pe canalul Reconstituit. Linkul canalului e în bio. Abonează-te, ca să primești notificarea când apare! #romania #istorie #tren #jimbolia #documentar
+Facebook: același text, cu https://www.youtube.com/@reconstituit în loc de „Linkul canalului e în bio”
+**34. LOCO2, mecanicul** (`ep008_loco_mecanicul.mp4`)
+TikTok: Își parca locomotiva la poartă, ca pe o Dacie. Într-o dimineață, a rămas doar șina. 🚂 Filmul întreg apare în curând pe YouTube. Caută: Reconstituit și abonează-te, ca să primești notificarea! #romania #istorie #tren #jimbolia #documentar
+Instagram: Un mecanic din Jimbolia își parca locomotiva la poartă, ca pe o Dacie. Și tot orașul știa. 🚂 Într-o noapte, în timp ce el dormea, șapte oameni au urcat în ea și au pornit spre graniță. Filmul întreg apare în curând pe YouTube, pe canalul Reconstituit. Linkul canalului e în bio. Abonează-te, ca să primești notificarea când apare! #romania #istorie #tren #jimbolia #documentar
+Facebook: același text, cu https://www.youtube.com/@reconstituit în loc de „Linkul canalului e în bio”
+**35. LOCO3, cinci minute** (`ep008_loco_cinci_minute.mp4`)
+TikTok: Aveau cinci minute ca să scape din România. Cu o locomotivă furată. 🚂 Face zgomot, nu poate ocoli și, la început, nu are frâne. Filmul întreg apare în curând pe YouTube. Caută: Reconstituit și abonează-te, ca să primești notificarea! #romania #istorie #tren #jimbolia #documentar
+Instagram: Cinci minute. Atât face o locomotivă furată din Jimbolia până la graniță. 🚂 Face zgomot, nu poate ocoli pe nimeni și, la început, nu are frâne. Au ajuns la stâlp? Filmul întreg apare în curând pe YouTube, pe canalul Reconstituit. Linkul canalului e în bio. Abonează-te, ca să primești notificarea când apare! #romania #istorie #tren #jimbolia #documentar
+Facebook: același text, cu https://www.youtube.com/@reconstituit în loc de „Linkul canalului e în bio”
