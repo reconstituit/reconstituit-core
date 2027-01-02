@@ -152,7 +152,7 @@ def draw(t,s,sid=""):
     q=t-s["t"]
     if o.get("big"):
         c=cue(s,o["big"][2])
-        if t>=c-.03: punch(c-.03,t,W/2,440+o.get("by",0),.5); z=min(330,330*900/tw(o["big"][0],330)); txt(o["big"][0],W/2,520+o.get("by",0),z,RED,1,ol=.09); txt(o["big"][1],W/2,650+o.get("by",0),100,WH); C.restore()
+        if t>=c-.03 and not (o.get("bz") and t>=cue(s,o["bz"])-.05): punch(c-.03,t,W/2,440+o.get("by",0),.5); z=min(330,330*900/tw(o["big"][0],330)); txt(o["big"][0],W/2,520+o.get("by",0),z,RED,1,ol=.09); txt(o["big"][1],W/2,650+o.get("by",0),100,WH); C.restore()
     if o.get("tag") and t<s["t"]+2.0 and t>=2.9: txt(o["tag"],W/2,300,44,WH,eo((t-max(2.9,s["t"]))/.2),f="Barlow Condensed",ol=.16)
     if o.get("ani"):
         for wd,l,xx_ in (("15","15 ANI",300),("12","12 ANI",780)):

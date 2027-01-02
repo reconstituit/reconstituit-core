@@ -156,3 +156,6 @@ Titlu YouTube: De ce a atacat Trump Cuba? Patru explicații #shorts (video asoci
 Instagram: De ce a atacat Trump Cuba? 🇨🇺 Sunt patru explicații, iar una dintre ele a spus-o chiar el. Povestea începe însă mult mai devreme, tot noaptea, în portul Havanei. Filmul întreg e pe YouTube, pe canalul Reconstituit. Linkul e în bio. Abonează-te, ca să nu pierzi următoarea poveste! #cuba #istorie #documentar #havana #reconstituire
 Facebook: același text, cu https://youtu.be/Y6xY_lX9KQQ în loc de „Linkul e în bio”
 TikTok: De ce a atacat Trump Cuba? Patru explicații, pe scurt. 🇨🇺 Filmul întreg e pe YouTube. Caută: Reconstituit #cuba #istorie #documentar #havana #reconstituire
+
+## 30–32. Ceaușescu, trei Short-uri noi (cerute 2 ian 2027, 01:09), trimise proprietarului, neurcate
+`AUTO2` „FĂCEAU AUTOSTOPUL” 52 s · `TREI` „MAI AU 3 ZILE” 54 s · `PRIND` „MĂ DUC SĂ-L PRIND!” 51 s. Trimit la film („urmează pe YouTube”), fără verdict politic. Nu se trimit la Promote pe TikTok. Se refac cu `build.py <EDL>`.
