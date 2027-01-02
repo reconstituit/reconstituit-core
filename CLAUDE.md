@@ -174,6 +174,7 @@ Uneltele vin din canalele anterioare și încă nu au fost rulate aici.
 | 2027-01-02 | **Patru Short-uri Ceaușescu urcate, unlisted (proprietarul, 01:10):** `Bc4sjnNJMuw`, `wjQlIzYuqmA`, `8Y6_J5iQgSs`, `amcHjVywq-g`; video asociat: de pus când ep. 007 e public. **Trei Short-uri noi** (`AUTO2`, `TREI`, `PRIND`, 01:09) trimise lui, neurcate |
 | 2027-01-02 | **Ep. 008 pornit (proprietarul, 01:29): locomotiva furată de la Jimbolia**, repo `reconstituit-ep008`. Nu se urcă nimic până nu vede el filmul |
 | 2027-01-02 | **Ep. 005 PUBLIC (făcut de proprietar, 13:10):** `8LiDsjPK-Wc`. Textele Short-urilor cu avionul, pregătite: `shorts/texte.md` 36, de pus cu acordul lui |
+| 2027-01-02 | **Short-urile cu avionul trimit direct la film (proprietarul, 13:11 și 13:15: „să scrie mare că au fugit cu avionul de stropit pe primul cadru”):** PUBLIC `cNmUpg7h-nE` (EDL `AN2D2`, 58 s), „Au fugit din România cu avionul de stropit #shorts”; unlisted `fqYBXYENPK0` (`AN2C2`, Securitatea până în Australia). Video asociat = ep. 005, AI use = Yes. Descrierile lui `C-Q6U90bj74`, `zjeOJhBg_HA`, `TmtcZqmg67k` au acum linkul filmului. Regulă: titlul primului cadru stă sus, pe cer; jos îl acoperă butoanele aplicației |
 
 ## 6. Lecții de producție (ep. 001)
 - **Z-Image:** cuvântul „hands” în stilul comun aduce mâini rătăcite în cadre fără oameni → două stiluri separate (obiecte / oameni). Pune lacăte, uniforme cu text și puncte portocalii rătăcite. ChatGPT păstrează mai bine același loc de la un cadru la altul.
