@@ -54,7 +54,8 @@ CUT={k:min((x["t0"] for x in SH if x["line"]==k)) for k in tl.CAPETE}  # negrul 
 def fade(n):
     """intrări și ieșiri din negru la capetele părților"""
     k=1.; t=n/FPS
-    if t<1.4: k=min(k,fx.ease(t/1.4))
+    IN=getattr(plan,'INTRARE',1.4)   # INTRARE mică = filmul începe direct pe strigăt
+    if t<IN: k=min(k,fx.ease(t/IN))
     for q in CUT.values():
         dt=(n-q)/FPS
         if -.35<dt<.35: k=min(k,abs(dt)/.35)
